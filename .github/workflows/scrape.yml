@@ -1,0 +1,25 @@
+name: Statybų duomenų tikrinimas
+
+on:
+  workflow_dispatch:
+
+jobs:
+  test-scrape:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Atsisiųsti kodą
+        uses: actions/checkout@v4
+
+      - name: Paruošti Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Įdiegti bibliotekas ir Chromium naršyklę
+        run: |
+          pip install -r requirements.txt
+          playwright install chromium
+          playwright install-deps chromium
+
+      - name: Paleisti bandomąjį nuskaitymą
+        run: python test_scraper.py
