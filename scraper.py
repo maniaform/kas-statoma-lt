@@ -24,42 +24,42 @@ def gauti_pilnus_irasus():
         page.wait_for_timeout(3000)
 
         page.get_by_text("Viešinamų TPD paieška", exact=False).first.dispatch_event("click")
-        page.wait_for_timeout(5000)
+        page.wait_for_timeout(4000)
 
         page.get_by_text("Paskutinis", exact=True).first.dispatch_event("click")
-        page.wait_for_timeout(5000)
+        page.wait_for_timeout(4000)
 
-        # Ištraukiame visus matomus dokumentų numerius (pvz. S-VT-78-26-1829, K-VT-13-26-1852)
+        # Nuskaitome visas eilučių reikšmes tiesiai iš paskutinio puslapio lentelės
+        visas_tekstas = page.inner_text("body")
+        dalys = visas_tekstas.split("Spausdinti")
+        lenteles_tekstas = dalys[-1] if len(dalys) > 1 else visas_tekstas
+
+        # Ištraukiame naujausių dokumentų kodus
         cells = [c.strip() for c in page.locator("vaadin-grid-cell-content").all_inner_texts() if c.strip()]
         kodai = []
         for c in cells:
             if any(pref in c for pref in ["-VT-", "-PD-", "-BP-", "-SP-"]) and len(c) < 25 and c not in kodai:
                 kodai.append(c)
 
-        # Imame paskutinius 25 naujausius dokumentus (nuo pačios apačios į viršų)
-        naujausi_kodai = list(reversed(kodai[-25:]))
-        print(f"Rasta naujausių dokumentų kodų: {len(naujausi_kodai)}")
+        naujausi_kodai = list(reversed(kodai[-12:]))
+        print(f"Rasta naujausių kodų: {len(naujausi_kodai)}")
 
+        # Greitai atidarome tik paskutinius 12 įrašų su griežtu 3 sek. limitu
         for kodas in naujausi_kodai:
             try:
                 cell_el = page.get_by_text(kodas, exact=True).first
-                cell_el.scroll_into_view_if_needed()
-                cell_el.dblclick()
-                page.wait_for_timeout(2000)
-
-                # Skaitome atsidariusios kortelės tekstą
-                visas_tekstas = page.inner_text("body")
-                # Atkerpame dalį po lentelės, kur atsidaro detalios kortelės laukai
-                dalys = visas_tekstas.split("Spausdinti")
-                korteles_tekstas = dalys[-1][:2500] if len(dalys) > 1 else visas_tekstas[-2500:]
-
-                raw_items.append({
-                    "code": kodas,
-                    "raw_text": korteles_tekstas
-                })
+                cell_el.dblclick(timeout=3000, force=True)
+                page.wait_for_timeout(1500)
+                tekstas_po = page.inner_text("body")
+                kortele = tekstas_po.split("Spausdinti")[-1][:2200]
+                raw_items.append({"code": kodas, "raw_text": kortele})
                 print(f"Nuskaityta kortelė: {kodas}")
             except Exception as e:
-                print(f"Nepavyko atidaryti {kodas}: {e}")
+                print(f"Praleista kortelė {kodas}: {str(e)[:80]}")
+
+        # Jei kortelių atidaryti nepavyko, perduodame visą lentelės tekstą bent jau iš bendro sąrašo
+        if not raw_items:
+            raw_items.append({"code": "SARASAS", "raw_text": lenteles_tekstas[:6000]})
 
         browser.close()
     return raw_items
@@ -70,21 +70,20 @@ def analizuoti_su_di(raw_items):
         return []
 
     rezultatai = []
-    # Apdorojame po 5 įrašus vienoje užklausoje, kad neviršytume žetonų limito
-    for i in range(0, len(raw_items), 5):
-        grupe = raw_items[i:i+5]
+    for i in range(0, len(raw_items), 4):
+        grupe = raw_items[i:i+4]
         prompt = (
             "Tu esi Lietuvos teritorijų planavimo ir statybų duomenų analitikas. "
-            "Iš pateiktų neapdorotų valstybinio registro (TPDRIS) kortelių tekstų ištrauk tikslią informaciją kiekvienam dokumentui. "
-            "Grąžink TIK validų JSON objektą su raktu 'projects' (masyvas). Kiekvienas elementas privalo turėti šiuos tikslius laukus:\n"
+            "Iš pateiktų valstybinio registro (TPDRIS) tekstų ištrauk informaciją apie naujausius 2026 m. projektus. "
+            "Grąžink TIK validų JSON objektą su raktu 'projects' (masyvas). Kiekvienas elementas privalo turėti šiuos laukus:\n"
             "- 'code': dokumento numeris (pvz. 'K-VT-13-26-1852')\n"
-            "- 'title': trumpas, aiškus, pilnas objekto pavadinimas lietuvių kalba (be trumpinimų)\n"
-            "- 'municipality': tiksli savivaldybė (pvz. 'Vilniaus m. sav.', 'Vilniaus r. sav.', 'Kauno m. sav.', 'Telšių r. sav.' ir pan.)\n"
+            "- 'title': aiškus objekto pavadinimas lietuvių kalba\n"
+            "- 'municipality': savivaldybė (pvz. 'Vilniaus m. sav.', 'Vilniaus r. sav.', 'Kauno m. sav.', 'Telšių r. sav.' ir pan.)\n"
             "- 'address': tikslus adresas, kaimas, gatvė ar mikrorajonas paieškai žemėlapyje\n"
             "- 'category': viena iš šių 4 kategorijų: 'Daugiabučiai ir kvartalai', 'Komerciniai ir pramoniniai', 'Keliai ir infrastruktūra', 'Sklypų planavimas'\n"
             "- 'stage': planavimo etapas ir būsena (pvz. 'Parengiamasis etapas • Vykstantis')\n"
             "- 'date': data formatu YYYY-MM-DD\n"
-            "- 'summary': 2 aiškūs, žmogiški sakiniai gyventojui, kas tiksliai šioje vietoje planuojama keisti ar statyti.\n\n"
+            "- 'summary': 2 aiškūs sakiniai gyventojui, kas šioje vietoje planuojama keisti ar statyti.\n\n"
             f"Duomenys:\n{json.dumps(grupe, ensure_ascii=False)}"
         )
 
@@ -98,27 +97,23 @@ def analizuoti_su_di(raw_items):
                     "temperature": 0.1,
                     "response_format": {"type": "json_object"}
                 },
-                timeout=45
+                timeout=30
             )
             if r.ok:
-                content = r.json()["choices"]["message"]["content"]
+                content = r.json()["choices"][0]["message"]["content"]
                 parsed = json.loads(content)
                 rezultatai.extend(parsed.get("projects", []))
-                print(f"DI apdorojo grupę {i//5 + 1}")
+                print(f"DI apdorojo grupę {i//4 + 1}")
             else:
-                print("Groq API klaida:", r.status_code, r.text[:300])
+                print("Groq API klaida:", r.status_code, r.text[:200])
         except Exception as e:
             print("Klaida jungiantis prie Groq:", e)
-        time.sleep(2)
+        time.sleep(1)
 
     return rezultatai
 
 def main():
     raw_items = gauti_pilnus_irasus()
-    if not raw_items:
-        print("Nepavyko surinkti įrašų.")
-        return
-
     projects = analizuoti_su_di(raw_items)
     if not projects:
         print("DI negrąžino rezultatų.")
