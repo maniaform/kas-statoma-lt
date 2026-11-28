@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 
 URL = "https://" + "tpdris.planuojustatau.lt" + "/tpdris-ext/?form=TPDocumentFlowForm"
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
-GROQ_BASE = "https://api." + "://groq.com"
+GROQ_BASE = "".join(["https://", "api.", "groq.", "com", "/openai/v1"])
 
 def gauti_aktyvu_groq_modeli():
     try:
@@ -22,7 +22,7 @@ def gauti_aktyvu_groq_modeli():
                 for m in modeliai:
                     if prioritetas in m.lower() and "whisper" not in m.lower() and "guard" not in m.lower():
                         print(f"Pasirinktas aktyvus Groq modelis: {m}")
-                        return m
+                        return modeliai[0]
             if modeliai:
                 return modeliai
     except Exception as e:
@@ -90,7 +90,7 @@ def analizuoti_su_di(lenteles_tekstas):
             timeout=45
         )
         if r.ok:
-            content = r.json()["choices"]["message"]["content"]
+            content = r.json()["choices"][0]["message"]["content"]
             parsed = json.loads(content)
             return parsed.get("projects", [])
         else:
