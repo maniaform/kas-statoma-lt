@@ -1,10 +1,15 @@
-name: Statybų duomenų tikrinimas
+name: Statybų ir planavimo radaras
 
 on:
+  schedule:
+    - cron: '0 6,16 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
-  test-scrape:
+  update-projects:
     runs-on: ubuntu-latest
     steps:
       - name: Atsisiųsti kodą
@@ -15,11 +20,20 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Įdiegti bibliotekas ir Chromium naršyklę
+      - name: Įdiegti bibliotekas ir Chromium
         run: |
           pip install -r requirements.txt
           playwright install chromium
           playwright install-deps chromium
 
-      - name: Paleisti bandomąjį nuskaitymą
-        run: python test_scraper.py
+      - name: Surinkti ir išanalizuoti projektus
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+        run: python scraper.py
+
+      - name: Išsaugoti projects.json
+        run: |
+          git config --local user.email "bot@kas-statoma.lt"
+          git config --local user.name "Statybu Radaras"
+          git add projects.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atnaujinti statybų ir planavimo duomenys" && git push)
