@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="lt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kas statoma šalia manęs? | Planuojamos statybos ir projektai Lietuvoje</title>
+    <meta name="description" content="Kasdien atnaujinamas visos Lietuvos planuojamų statybų, daugiabučių, prekybos centrų ir teritorijų planavimo radaras. Sužinokite, kas planuojama jūsų kaimynystėje.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="container header-inner">
+            <div class="logo">🏗️ Kas <span>statoma</span> Lietuvoje?</div>
+            <div class="update-badge" id="last-updated">Kraunama...</div>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="hero-box">
+            <h1 class="hero-title">Sužinokite, kas planuojama jūsų kaimynystėje</h1>
+            <p class="hero-sub">Automatiškai sekame valstybinį teritorijų planavimo registrą (TPDRIS) visose Lietuvos savivaldybėse ir paverčiame sudėtingus dokumentus į aiškias santraukas gyventojams.</p>
+            
+            <div class="filters-grid">
+                <select id="municipality-filter" class="filter-select">
+                    <option value="ALL">🇱🇹 Visos Lietuvos savivaldybės</option>
+                </select>
+                <input type="text" id="search-input" class="filter-input" placeholder="🔍 Ieškoti pagal gatvę, mikrorajoną, kaimą (pvz., Pilaitė, Savanorių)...">
+            </div>
+        </section>
+
+        <div class="category-tabs" id="category-tabs">
+            <button class="cat-btn active" data-cat="ALL">Visi objektai</button>
+            <button class="cat-btn" data-cat="Daugiabučiai ir kvartalai">🏢 Daugiabučiai ir kvartalai</button>
+            <button class="cat-btn" data-cat="Komerciniai ir pramoniniai">🏬 Komerciniai ir pramoniniai</button>
+            <button class="cat-btn" data-cat="Keliai ir infrastruktūra">🛣️ Keliai ir infrastruktūra</button>
+            <button class="cat-btn" data-cat="Sklypų planavimas">📐 Sklypų planavimas</button>
+        </div>
+
+        <div class="stats-line" id="stats-line">Rodomi naujausi projektai...</div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>Duomenų šaltinis: Valstybinis teritorijų planavimo dokumentų registras (<a href="https://planuojustatau.lt" target="_blank" rel="noopener">TPDRIS</a>).</p>
+            <p style="margin-top: 8px;">Taip pat sekite: <a href="https://vercel.app" target="_blank">Kuro kainos Lietuvoje</a> • <a href="https://vercel.app" target="_blank">EV įkrovimo kainos</a></p>
+        </div>
+    </footer>
+
+    <script>
+        let allProjects = [];
+        let selectedCategory = 'ALL';
+
+        async function loadProjects() {
+            try {
+                const res = await fetch('projects.json?v=' + Date.now());
+                const data = await res.json();
+                allProjects = data.projects || [];
+                document.getElementById('last-updated').textContent = `Atnaujinta: ${data.updated_at || 'šiandien'}`;
+
+                populateMunicipalities();
+                renderProjects();
+            } catch (e) {
+                document.getElementById('projects-grid').innerHTML = '<p>Nepavyko užkrauti projektų duomenų.</p>';
+            }
+        }
+
+        function populateMunicipalities() {
+            const select = document.getElementById('municipality-filter');
+            const munis = [...new Set(allProjects.map(p => p.municipality).filter(Boolean))].sort();
+            munis.forEach(m => {
+                const opt = document.createElement('option');
+                opt.value = m;
+                opt.textContent = `📍 ${m}`;
+                select.appendChild(opt);
+            });
+        }
+
+        function getCatClass(cat) {
+            if (!cat) return '';
+            if (cat.includes('Daugiabučiai')) return 'cat-apt';
+            if (cat.includes('Komerciniai')) return 'cat-com';
+            if (cat.includes('Keliai')) return 'cat-road';
+            return '';
+        }
+
+        function renderProjects() {
+            const muni = document.getElementById('municipality-filter').value;
+            const query = document.getElementById('search-input').value.toLowerCase().trim();
+
+            const filtered = allProjects.filter(p => {
+                const matchMuni = muni === 'ALL' || p.municipality === muni;
+                const matchCat = selectedCategory === 'ALL' || p.category === selectedCategory;
+                const textBlob = `${p.title} ${p.address} ${p.municipality} ${p.summary} ${p.code}`.toLowerCase();
+                const matchQuery = !query || textBlob.includes(query);
+                return matchMuni && matchCat && matchQuery;
+            });
+
+            document.getElementById('stats-line').textContent = `Rasta projektų: ${filtered.length}`;
+
+            const grid = document.getElementById('projects-grid');
+            if (filtered.length === 0) {
+                grid.innerHTML = '<p style="color: var(--text-muted); padding: 20px;">Pagal pasirinktus filtrus projektų nerasta.</p>';
+                return;
+            }
+
+            grid.innerHTML = filtered.map(p => {
+                const mapQuery = encodeURIComponent(`${p.address || ''}, ${p.municipality || ''}, Lietuva`);
+                const mapUrl = `https://google.com{mapQuery}`;
+                const tpdrisUrl = `https://planuojustatau.lt/tpdris-ext/?form=TPDocumentFlowForm`;
+
+                return `
+                    <article class="project-card">
+                        <div>
+                            <div class="card-top">
+                                <span class="cat-badge ${getCatClass(p.category)}">${p.category || 'Teritorijų planavimas'}</span>
+                                <span class="code-badge">${p.code}</span>
+                            </div>
+                            <h2 class="project-title">${p.title}</h2>
+                            <div class="project-loc">📍 ${p.municipality} • ${p.address}</div>
+                            <p class="project-summary">${p.summary}</p>
+                        </div>
+                        <div class="card-footer">
+                            <div class="meta-row">
+                                <span>📋 ${p.stage || 'Vykstantis'}</span>
+                                <span>📅 ${p.date || ''}</span>
+                            </div>
+                            <div class="action-links">
+                                <a href="${mapUrl}" target="_blank" rel="noopener" class="btn-link btn-map">🗺️ Vieta žemėlapyje</a>
+                                <a href="${tpdrisUrl}" target="_blank" rel="noopener" class="btn-link">📄 TPDRIS registras ↗</a>
+                            </div>
+                        </div>
+                    </article>
+                `;
+            }).join('');
+        }
+
+        document.getElementById('municipality-filter').addEventListener('change', renderProjects);
+        document.getElementById('search-input').addEventListener('input', renderProjects);
+
+        document.querySelectorAll('.cat-btn').forEach(btn => {
+            btn.addEventListener('click', () => {
+                document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                selectedCategory = btn.dataset.cat;
+                renderProjects();
+            });
+        });
+
+        loadProjects();
+    </script>
+</body>
+</html>
