@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-28 18:47",
-  "total_count": 11,
+  "updated_at": "2026-11-28 18:57",
+  "total_count": 21,
   "projects": [
     {
       "code": "S-VT-41-26-1830",
@@ -10,97 +10,197 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-27",
-      "summary": "Vilniaus rajono Rokantiškių seniūnijoje rengiamas teritorijos planavimo dokumentas. Tai leis geriau organizuoti vietos infrastruktūrą ir žemės naudojimą."
+      "summary": "Vilniaus rajono Šatrininkų seniūnijoje rengiamas teritorijos planavimo projektas. Tai leis aiškiau apibrėžti sklypų paskirtis ir ribas."
     },
     {
       "code": "S-VT-78-26-1829",
-      "title": "Baltininkų kaimo žemės sklypo planavimas",
+      "title": "Baltininkų kaimo teritorijos planavimas",
       "municipality": "Telšių r. sav.",
       "address": "Baltininkų k., Luokės sen.",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Planuojama išspręsti Baltininkų kaime esančio žemės sklypo naudojimo klausimus. Šis projektas padės aiškiai apibrėžti teritorijos ribas ir paskirtį."
+      "summary": "Planuojama išspręsti Baltininkų kaimo teritorijos žemės naudojimo klausimus. Projektas siekia suvienodinti sklypų ribas ir gerinti vietos infrastruktūrą."
+    },
+    {
+      "code": "K-VT-19-26-1858",
+      "title": "Žemės sklypo M. Krupavičiaus g. 81, Kaune, detalaus plano sprendiniai",
+      "municipality": "Kauno m. sav.",
+      "address": "M. Krupavičiaus g. 81",
+      "category": "Sklypų planavimas",
+      "stage": "Rengimo etapas • Vykstantis",
+      "date": "2026-11-26",
+      "summary": "Planuojama išplėtoti detaliąjį planą konkrečiam sklypui Kauno centre. Tai leis nustatyti tikslius statybos ir naudojimo reikalavimus šiai teritorijai."
+    },
+    {
+      "code": "S-VT-41-26-1862",
+      "title": "Žemės sklypo detalaus plano sprendiniai",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Kadastro Nr. 4132/0200:480",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-26",
+      "summary": "Vilniaus rajone planuojamas detalusis planas konkrečiam žemės sklypui. Tai leis tiksliai apibrėžti statybos galimybes šioje vietoje."
+    },
+    {
+      "code": "S-VT-49-26-1866",
+      "title": "Žemės ūkio paskirties žemės sklypo detalaus plano sprendiniai",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Kadastro Nr. 49...",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-26",
+      "summary": "Vilniaus rajone rengiamas detalusis planas žemės ūkio paskirties sklypui. Tai gali leisti keisti sklypo naudojimo būdą arba statyti ūkinės paskirties pastatus."
+    },
+    {
+      "code": "K-VT-66-26-1867",
+      "title": "Žemės sklypo Panevėžyje detalaus plano sprendiniai",
+      "municipality": "Panevėžio m. sav.",
+      "address": "Kadastro Nr. 6655/0002:274",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-26",
+      "summary": "Panevėžyje planuojamas detalusis planas konkrečiam sklypui. Dokumentas apibrėš statybos ir naudojimo reikalavimus."
+    },
+    {
+      "code": "K-VT-55-26-1868",
+      "title": "Žemės sklypų detalaus plano sprendiniai",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Kadastro Nr. 5558/0014:122, 5558/0014...",
+      "category": "Sklypų planavimas",
+      "stage": "Rengimo etapas • Vykstantis",
+      "date": "2026-11-26",
+      "summary": "Vilniaus rajone rengiamas detalusis planas keliems žemės sklypams. Tai leis tiksliai apibrėžti statybos galimybes šioje teritorijoje."
+    },
+    {
+      "code": "K-VT-27-26-1859",
+      "title": "Sklypo Sūkurio g. detalaus plano sprendiniai",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Sūkurio g.",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-25",
+      "summary": "Vilniuje rengiamas detalusis planas sklypui Sūkurio gatvėje. Dokumentas apibrėš galimus statinius ir teritorijos naudojimo būdą."
+    },
+    {
+      "code": "K-VT-25-26-1860",
+      "title": "Monciškių gyvenvietės detalaus išplanavimo projektas",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Monciškiai",
+      "category": "Daugiabučiai ir kvartalai",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-25",
+      "summary": "Monciškių kaimo teritorijoje planuojamas detalusis išplanavimas. Tai padės tvarkingai išdėstyti būstus ir infrastruktūrą gyvenvietėje."
+    },
+    {
+      "code": "K-VT-29-26-1861",
+      "title": "Teritorijos K. Korsako g. 34, Šiauliuose, detalaus plano sprendiniai",
+      "municipality": "Šiaulių m. sav.",
+      "address": "K. Korsako g. 34",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-25",
+      "summary": "Šiauliuose rengiamas detalusis planas sklypui K. Korsako gatvėje. Planas nustatys statybos ribas ir naudojimo paskirtį."
+    },
+    {
+      "code": "K-VT-13-26-1863",
+      "title": "Žvėryno rajono detaliojo plano sprendinių koregavimas",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Žvėrynas",
+      "category": "Daugiabučiai ir kvartalai",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-25",
+      "summary": "Vilniaus Žvėryno rajone koreguojami esamo detaliajo plano sprendiniai. Pakeitimai gali paveikti statybos intensyvumą ir teritorijos naudojimą."
+    },
+    {
+      "code": "S-VT-42-26-1865",
+      "title": "Elektrėnų savivaldybės Jokūbiškių II smėlio ir žvyrų karjero teritorijos planas",
+      "municipality": "Elektrėnų r. sav.",
+      "address": "Jokūbiškiai",
+      "category": "Komerciniai ir pramoniniai",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-25",
+      "summary": "Elektrėnų rajone planuojama Jokūbiškių II karjero teritorija. Planas reglamentuos pramoninę veiklą ir teritorijos atkūrimą."
     },
     {
       "code": "S-VT-41-26-1835",
-      "title": "Ragūnų kaimo žemės sklypo planavimas",
+      "title": "Ragūnų kaimo žemės sklypų planavimas",
       "municipality": "Vilniaus r. sav.",
       "address": "Nemenčinės sen., Ragūnų k.",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-24",
-      "summary": "Vilniaus rajone, Ragūnų kaime, rengiamas žemės sklypo planavimo projektas. Tai padės aiškiai apibrėžti teritorijos ribas ir paskirtį."
+      "summary": "Vilniaus rajono Nemenčinės seniūnijoje Ragūnų kaime rengiamas žemės sklypų planavimo projektas. Siekiama aiškiai apibrėžti sklypų ribas ir paskirtis."
     },
     {
       "code": "K-VT-55-26-1839",
       "title": "Gargžduose esančio žemės sklypo planavimas",
-      "municipality": "Telšių r. sav.",
+      "municipality": "Nežinoma",
       "address": "Gargždai",
       "category": "Sklypų planavimas",
       "stage": "Rengimo etapas • Vykstantis",
       "date": "2026-11-24",
-      "summary": "Gargžduose rengiamas konkretaus žemės sklypo planavimo projektas. Dokumentas aiškiai apibrėš teritorijos ribas ir paskirtį."
+      "summary": "Gargžduose planuojama išspręsti konkretaus žemės sklypo naudojimo klausimus. Projektas apima sklypo ribų ir paskirties nustatymą."
     },
     {
       "code": "K-VT-52-26-1841",
       "title": "Kauno rajono savivaldybės tarybos sprendimo įgyvendinimas",
       "municipality": "Kauno r. sav.",
-      "address": "Kauno rajonas",
-      "category": "Sklypų planavimas",
+      "address": "Kauno r. sav.",
+      "category": "Keliai ir infrastruktūra",
       "stage": "Rengimo etapas • Vykstantis",
       "date": "2026-11-24",
-      "summary": "Kauno rajono savivaldybė įgyvendina 2011 m. priimtą sprendimą dėl teritorijų planavimo. Projektas atnaujins esamus planavimo dokumentus."
+      "summary": "Kauno rajono savivaldybės tarybos sprendimu planuojama infrastruktūros plėtra. Projektas siekia gerinti susisiekimą ir viešąsias paslaugas."
     },
     {
       "code": "S-VT-49-26-1832",
-      "title": "Guronių kaimo žemės sklypo planavimas",
+      "title": "Guronių kaimo žemės sklypų planavimas",
       "municipality": "Kaišiadorių r. sav.",
       "address": "Guronių k., Palomenės sen.",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-23",
-      "summary": "Kaišiadorių rajone, Guronių kaime, planuojama išspręsti konkretaus žemės sklypo statusą. Projektas padės aiškiai apibrėžti teritorijos naudojimo taisykles."
+      "summary": "Kaišiadorių rajone Guronių kaime planuojama tvarkyti žemės sklypų ribas. Projektas padės išspręsti neaiškumus dėl žemės naudojimo."
     },
     {
       "code": "K-VT-52-26-1836",
       "title": "Akademijos dalies teritorijos planavimas",
       "municipality": "Kauno r. sav.",
       "address": "Akademijos dalis",
-      "category": "Sklypų planavimas",
+      "category": "Daugiabučiai ir kvartalai",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-23",
-      "summary": "Kauno rajone, Akademijos dalyje, planuojama išspręsti teritorijos naudojimo klausimus. Projektas padės aiškiai apibrėžti žemės sklypų paskirtį."
+      "summary": "Kauno rajone Akademijos dalyje planuojama nauja gyvenamųjų namų statyba. Projektas apima kvartalo išplanavimą ir infrastruktūros kūrimą."
     },
     {
       "code": "K-VT-52-26-1838",
-      "title": "Kauno rajono savivaldybės administracijos direktyva dėl planavimo",
+      "title": "Kauno rajono savivaldybės administracijos teritorijos planavimas",
       "municipality": "Kauno r. sav.",
-      "address": "Kauno rajonas",
-      "category": "Sklypų planavimas",
+      "address": "Kauno r. sav.",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-23",
-      "summary": "Kauno rajono savivaldybė rengia administracinį aktą, susijusį su teritorijų planavimu. Dokumentas nustatys naujas taisykles vietos plėtrai."
+      "summary": "Kauno rajono savivaldybės administracijos teritorijoje rengiamas planavimo projektas. Tai leis geriau organizuoti viešąsias paslaugas ir infrastruktūrą."
     },
     {
       "code": "S-VT-39-26-1840",
       "title": "Kaimo plėtros žemėtvarkos projektas",
-      "municipality": "Vilniaus r. sav.",
-      "address": "Kaimo plėtros zona",
+      "municipality": "Nežinoma",
+      "address": "Nežinoma",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-23",
-      "summary": "Rengiamas kaimo plėtros žemėtvarkos projektas, siekiant optimizuoti žemės naudojimą. Tai padės geriau išnaudoti turimus išteklius."
+      "summary": "Rengiamas kaimo plėtros žemėtvarkos projektas. Jis siekia optimizuoti žemės naudojimą ir gerinti kaimo infrastruktūrą."
     },
     {
       "code": "K-VT-52-26-1842",
-      "title": "Kauno rajono savivaldybės administracijos direktyva dėl planavimo",
+      "title": "Kauno rajono savivaldybės administracijos teritorijos planavimas",
       "municipality": "Kauno r. sav.",
-      "address": "Kauno rajonas",
-      "category": "Sklypų planavimas",
+      "address": "Kauno r. sav.",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-23",
-      "summary": "Kauno rajono savivaldybė rengia administracinį aktą, susijusį su teritorijų planavimu. Dokumentas nustatys naujas taisykles vietos plėtrai."
+      "summary": "Kauno rajono savivaldybės administracijos teritorijoje rengiamas planavimo projektas. Tai leis geriau organizuoti viešąsias paslaugas ir infrastruktūrą."
     },
     {
       "code": "K-VT-00-26-1831",
@@ -110,7 +210,7 @@
       "category": "Komerciniai ir pramoniniai",
       "stage": "Baigiamasis etapas • Pabaigtas",
       "date": "2026-11-20",
-      "summary": "Užbaigtas Vilniaus verbų etnokultūros teritorijos planavimo projektas. Dokumentas nustato galutinę teritorijos paskirtį ir naudojimo sąlygas."
+      "summary": "Užbaigtas Vilniaus verbų etnokultūros teritorijos planavimo projektas. Dokumentai paruošti tolesniam patvirtinimui ir įgyvendinimui."
     }
   ]
 }
