@@ -1,0 +1,116 @@
+{
+  "updated_at": "2026-11-28 18:47",
+  "total_count": 11,
+  "projects": [
+    {
+      "code": "S-VT-41-26-1830",
+      "title": "Rokantiškių seniūnijos teritorijos planavimas",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Šatrininkų sen., Rokantiškių sen.",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-27",
+      "summary": "Vilniaus rajono Rokantiškių seniūnijoje rengiamas teritorijos planavimo dokumentas. Tai leis geriau organizuoti vietos infrastruktūrą ir žemės naudojimą."
+    },
+    {
+      "code": "S-VT-78-26-1829",
+      "title": "Baltininkų kaimo žemės sklypo planavimas",
+      "municipality": "Telšių r. sav.",
+      "address": "Baltininkų k., Luokės sen.",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-26",
+      "summary": "Planuojama išspręsti Baltininkų kaime esančio žemės sklypo naudojimo klausimus. Šis projektas padės aiškiai apibrėžti teritorijos ribas ir paskirtį."
+    },
+    {
+      "code": "S-VT-41-26-1835",
+      "title": "Ragūnų kaimo žemės sklypo planavimas",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Nemenčinės sen., Ragūnų k.",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-24",
+      "summary": "Vilniaus rajone, Ragūnų kaime, rengiamas žemės sklypo planavimo projektas. Tai padės aiškiai apibrėžti teritorijos ribas ir paskirtį."
+    },
+    {
+      "code": "K-VT-55-26-1839",
+      "title": "Gargžduose esančio žemės sklypo planavimas",
+      "municipality": "Telšių r. sav.",
+      "address": "Gargždai",
+      "category": "Sklypų planavimas",
+      "stage": "Rengimo etapas • Vykstantis",
+      "date": "2026-11-24",
+      "summary": "Gargžduose rengiamas konkretaus žemės sklypo planavimo projektas. Dokumentas aiškiai apibrėš teritorijos ribas ir paskirtį."
+    },
+    {
+      "code": "K-VT-52-26-1841",
+      "title": "Kauno rajono savivaldybės tarybos sprendimo įgyvendinimas",
+      "municipality": "Kauno r. sav.",
+      "address": "Kauno rajonas",
+      "category": "Sklypų planavimas",
+      "stage": "Rengimo etapas • Vykstantis",
+      "date": "2026-11-24",
+      "summary": "Kauno rajono savivaldybė įgyvendina 2011 m. priimtą sprendimą dėl teritorijų planavimo. Projektas atnaujins esamus planavimo dokumentus."
+    },
+    {
+      "code": "S-VT-49-26-1832",
+      "title": "Guronių kaimo žemės sklypo planavimas",
+      "municipality": "Kaišiadorių r. sav.",
+      "address": "Guronių k., Palomenės sen.",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-23",
+      "summary": "Kaišiadorių rajone, Guronių kaime, planuojama išspręsti konkretaus žemės sklypo statusą. Projektas padės aiškiai apibrėžti teritorijos naudojimo taisykles."
+    },
+    {
+      "code": "K-VT-52-26-1836",
+      "title": "Akademijos dalies teritorijos planavimas",
+      "municipality": "Kauno r. sav.",
+      "address": "Akademijos dalis",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-23",
+      "summary": "Kauno rajone, Akademijos dalyje, planuojama išspręsti teritorijos naudojimo klausimus. Projektas padės aiškiai apibrėžti žemės sklypų paskirtį."
+    },
+    {
+      "code": "K-VT-52-26-1838",
+      "title": "Kauno rajono savivaldybės administracijos direktyva dėl planavimo",
+      "municipality": "Kauno r. sav.",
+      "address": "Kauno rajonas",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-23",
+      "summary": "Kauno rajono savivaldybė rengia administracinį aktą, susijusį su teritorijų planavimu. Dokumentas nustatys naujas taisykles vietos plėtrai."
+    },
+    {
+      "code": "S-VT-39-26-1840",
+      "title": "Kaimo plėtros žemėtvarkos projektas",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Kaimo plėtros zona",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-23",
+      "summary": "Rengiamas kaimo plėtros žemėtvarkos projektas, siekiant optimizuoti žemės naudojimą. Tai padės geriau išnaudoti turimus išteklius."
+    },
+    {
+      "code": "K-VT-52-26-1842",
+      "title": "Kauno rajono savivaldybės administracijos direktyva dėl planavimo",
+      "municipality": "Kauno r. sav.",
+      "address": "Kauno rajonas",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas • Vykstantis",
+      "date": "2026-11-23",
+      "summary": "Kauno rajono savivaldybė rengia administracinį aktą, susijusį su teritorijų planavimu. Dokumentas nustatys naujas taisykles vietos plėtrai."
+    },
+    {
+      "code": "K-VT-00-26-1831",
+      "title": "Vilniaus verbų etnokultūros teritorijos planavimas",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilnius",
+      "category": "Komerciniai ir pramoniniai",
+      "stage": "Baigiamasis etapas • Pabaigtas",
+      "date": "2026-11-20",
+      "summary": "Užbaigtas Vilniaus verbų etnokultūros teritorijos planavimo projektas. Dokumentas nustato galutinę teritorijos paskirtį ir naudojimo sąlygas."
+    }
+  ]
+}
