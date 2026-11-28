@@ -2,8 +2,7 @@ from playwright.sync_api import sync_playwright
 
 URL = "https://" + "tpdris.planuojustatau.lt" + "/tpdris-ext/?form=TPDocumentFlowForm"
 
-def nuskaityti_tpdris():
-    print("Paleidžiama naršyklė...")
+def testuoti_naujausius():
     with sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         context = browser.new_context(
@@ -13,31 +12,35 @@ def nuskaityti_tpdris():
         )
         page = context.new_page()
         page.goto(URL, wait_until="networkidle", timeout=60000)
+        page.wait_for_timeout(3000)
+
+        page.get_by_text("Viešinamų TPD paieška", exact=False).first.dispatch_event("click")
+        page.wait_for_timeout(5000)
+
+        # Spaudžiame ant 'Planavimo pradžios data' 2 kartus, kad surūšiuotų nuo naujausių
+        data_col = page.get_by_text("Planavimo pradžios data", exact=True).first
+        data_col.dispatch_event("click")
+        page.wait_for_timeout(3000)
+        data_col.dispatch_event("click")
         page.wait_for_timeout(4000)
 
-        print("Spaudžiama 'Viešinamų TPD paieška' per JS...")
-        el = page.get_by_text("Viešinamų TPD paieška", exact=False).first
-        el.dispatch_event("click")
-        page.wait_for_timeout(6000)
-
-        print("--- TEKSTAS PO PASPAUDIMO ---")
+        print("--- SURŪŠIUOTA NUO NAUJAUSIŲ ---")
         print(page.inner_text("body")[:2000])
 
-        # Ieškome visų matomų mygtukų puslapyje
-        mygtukai = page.locator("vaadin-button, button").all_inner_texts()
-        print("Matomi mygtukai:", mygtukai)
+        # Bandome paspausti ant pirmosios eilutės kodo (pvz. K-VT-... arba S-VT-...)
+        cells = page.locator("vaadin-grid-cell-content").all_inner_texts()
+        kodu_sarasas = [c.strip() for c in cells if "-VT-" in c or "-PD-" in c or "-BP-" in c]
+        print("Rasti dokumentų kodai:", kodu_sarasas[:5])
 
-        for zodis in ["Ieškoti", "Filtruoti", "Rodyti"]:
-            btn = page.get_by_text(zodis, exact=False)
-            if btn.count() > 0:
-                print(f"Spaudžiamas mygtukas '{zodis}'...")
-                btn.first.dispatch_event("click")
-                page.wait_for_timeout(6000)
-                print("--- REZULTATŲ LENTELĖ ---")
-                print(page.inner_text("body")[:3000])
-                break
+        if kodu_sarasas:
+            pirmas_kodas = kodu_sarasas[0]
+            print(f"Atidaromas dokumentas: {pirmas_kodas}")
+            page.get_by_text(pirmas_kodas, exact=True).first.dblclick()
+            page.wait_for_timeout(5000)
+            print("--- PILNA DOKUMENTO KORTELĖ ---")
+            print(page.inner_text("body")[:3000])
 
         browser.close()
 
 if __name__ == "__main__":
-    nuskaityti_tpdris()
+    testuoti_naujausius()
