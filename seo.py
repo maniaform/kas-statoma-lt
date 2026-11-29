@@ -127,3 +127,6 @@ def generuoti_seo():
 
 if __name__ == "__main__":
     generuoti_seo()
+
+if __name__ == "__main__":
+    generuoti_seo()
