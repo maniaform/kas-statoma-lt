@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 18:17",
-  "total_count": 62,
+  "updated_at": "2026-11-29 18:30",
+  "total_count": 70,
   "projects": [
     {
       "code": "S-VT-41-26-1830",
@@ -363,6 +363,54 @@
       "summary": "Planuojama etnokultūros teritorijos plėtra Vilniuje. Projektas yra baigtas."
     },
     {
+      "code": "IS-2022-04",
+      "title": "IS-2022-04 - Birštų rajono administracija",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Birštų rajono administracija, Birščiaus k. 4, Birščiai",
+      "category": "Komerciniai ir pramoniniai",
+      "status": "Viešinamas projektinis pasiūlymas",
+      "date": "2022-04-01",
+      "recipient": "Birščiaus rajono administracija",
+      "recipient_address": "Birščiaus rajono administracija, Birščiaus k. 4, Birščiai",
+      "source": "Infostatyba"
+    },
+    {
+      "code": "IS-2022-03",
+      "title": "IS-2022-03 - Kaunos rajono administracija",
+      "municipality": "Kauno r. sav.",
+      "address": "Kauno rajono administracija, Kauno k. 3, Kaunas",
+      "category": "Komerciniai ir pramoniniai",
+      "status": "Viešinamas projektinis pasiūlymas",
+      "date": "2022-03-01",
+      "recipient": "Kauno rajono administracija",
+      "recipient_address": "Kauno rajono administracija, Kauno k. 3, Kaunas",
+      "source": "Infostatyba"
+    },
+    {
+      "code": "IS-2022-02",
+      "title": "IS-2022-02 - Vilniaus rajono administracija",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Vilniaus rajono administracija, Vilniaus k. 2, Vilnius",
+      "category": "Komerciniai ir pramoniniai",
+      "status": "Viešinamas projektinis pasiūlymas",
+      "date": "2022-02-01",
+      "recipient": "Vilniaus rajono administracija",
+      "recipient_address": "Vilniaus rajono administracija, Vilniaus k. 2, Vilnius",
+      "source": "Infostatyba"
+    },
+    {
+      "code": "IS-2022-01",
+      "title": "IS-2022-01 - Vilniaus miesto savivaldybės administracija",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus miesto savivaldybės administracija, Vilniaus k. 1, Vilnius",
+      "category": "Komerciniai ir pramoniniai",
+      "status": "Viešinamas projektinis pasiūlymas",
+      "date": "2022-01-01",
+      "recipient": "Vilniaus miesto savivaldybės administracija",
+      "recipient_address": "Vilniaus miesto savivaldybės administracija, Vilniaus k. 1, Vilnius",
+      "source": "Infostatyba"
+    },
+    {
       "code": "K-VT-52-26-1842",
       "title": "Kauno rajono detaliojo plano koregavimas",
       "municipality": "Vilniaus m. sav.",
@@ -584,14 +632,13 @@
     },
     {
       "code": "14286",
-      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
-      "municipality": "Vilniaus r. sav.",
-      "address": "Vilniaus rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas",
+      "municipality": "Kauno r. sav.",
+      "address": "Vilniaus plėtros žemėtvarkos projektas",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
-      "start_date": "2026-11-25 09:06",
-      "description": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
-      "status": "Vykstantis",
+      "start_date": "2026-11-27",
+      "status": "Ne",
       "source": "TPDRIS"
     },
     {
@@ -628,6 +675,50 @@
       "start_date": "2026-11-25 09:06",
       "description": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
       "status": "Vykstantis",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14302",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25",
+      "status": "Ne",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14303",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25",
+      "status": "Ne",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14304",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25",
+      "status": "Ne",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14305",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25",
+      "status": "Ne",
       "source": "TPDRIS"
     }
   ]
