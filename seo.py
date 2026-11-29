@@ -1,10 +1,28 @@
 import os
 import re
+import glob
 import json
 from urllib.parse import quote
 from datetime import datetime
 
 BASE_URL = "https://kas-statoma-lt-mu.vercel.app/"
+
+KATEGORIJOS_TVARKA = [
+    ("Daugiabučiai ir kvartalai", "daugiabuciai-ir-kvartalai.html"),
+    ("Komerciniai ir pramoniniai", "komerciniai-ir-pramoniniai.html"),
+    ("Keliai ir infrastruktūra", "keliai-ir-infrastruktura.html"),
+    ("Sklypų planavimas", "sklypu-planavimas.html"),
+]
+
+def normalizuoti_kategorija(raw_cat):
+    c = (raw_cat or "").lower()
+    if any(w in c for w in ["daugiabu", "kvartal", "gyvenam", "nam", "sodyb"]):
+        return "Daugiabučiai ir kvartalai"
+    if any(w in c for w in ["komerc", "pramon", "sandėl", "sandel", "gamyb", "prekyb", "administrac"]):
+        return "Komerciniai ir pramoniniai"
+    if any(w in c for w in ["keli", "infrastrukt", "gatv", "sankryž", "sankryz", "vandentiek", "tinkl", "komunikac"]):
+        return "Keliai ir infrastruktūra"
+    return "Sklypų planavimas"
 
 def slugify(text):
     lt_map = str.maketrans("ąčęėįšųūžĄČĘĖĮŠŲŪŽ", "aceeisuuzACEEISUUZ")
@@ -18,12 +36,13 @@ def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at)
         map_q = quote(f"{p.get('address', '')}, {p.get('municipality', '')}, Lietuva")
         map_url = f"https://google.com{map_q}"
         tpdris_url = "https://planuojustatau.lt"
+        kat_pav = normalizuoti_kategorija(p.get("category"))
 
         korteles.append(f"""
         <article class="project-card">
             <div>
                 <div class="card-top">
-                    <span class="cat-badge">{p.get('category', 'Planavimas')}</span>
+                    <span class="cat-badge">{kat_pav}</span>
                     <span class="code-badge">{p.get('code', '')}</span>
                 </div>
                 <h2 class="project-title">{p.get('title', '')}</h2>
@@ -95,14 +114,24 @@ def generuoti_seo():
     os.makedirs("savivaldybes", exist_ok=True)
     os.makedirs("paskirtis", exist_ok=True)
 
+    # Išvalome senus netikslius failus iš aplanko 'paskirtis'
+    for senas_failas in glob.glob("paskirtis/*.html"):
+        os.remove(senas_failas)
+
     pagal_sav = {}
-    pagal_kat = {}
+    pagal_kat = {kat: [] for kat, _ in KATEGORIJOS_TVARKA}
 
     for p in projects:
         m = p.get("municipality") or "Kita savivaldybė"
-        k = p.get("category") or "Sklypų planavimas"
+        k = normalizuoti_kategorija(p.get("category"))
+        p["category"] = k
         pagal_sav.setdefault(m, []).append(p)
-        pagal_kat.setdefault(k, []).append(p)
+        pagal_kat[k].append(p)
+
+    # Išsaugome suvienodintas kategorijas atgal į projects.json, kad veiktų ir pagrindinio puslapio filtrai
+    data["projects"] = projects
+    with open("projects.json", "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
 
     sitemap_urls = [f"{BASE_URL}/"]
     sav_nuorodos = []
@@ -117,7 +146,7 @@ def generuoti_seo():
             f'<a href="{failas}" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">{sav} ({len(sarasas)})</a>'
         )
 
-        kategorijos = list({x.get("category", "Planavimas") for x in sarasas})
+        kategorijos = list({x.get("category", "Sklypų planavimas") for x in sarasas})
         pirmas = next(iter(sarasas), {})
         naujausia_data = pirmas.get("date", today_iso)
         santrauka = (
@@ -133,10 +162,10 @@ def generuoti_seo():
             updated_at
         )
 
-    # 2. Generuojame paskirties (kategorijų) puslapius
-    for kat, sarasas in sorted(pagal_kat.items()):
-        slug = slugify(kat)
-        failas = f"paskirtis/{slug}.html"
+    # 2. Generuojame tik 4 tvarkingus paskirties puslapius
+    for kat, failo_pav in KATEGORIJOS_TVARKA:
+        sarasas = pagal_kat.get(kat, [])
+        failas = f"paskirtis/{failo_pav}"
         sitemap_urls.append(f"{BASE_URL}/{failas}")
         kat_nuorodos.append(
             f'<a href="{failas}" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">{kat} ({len(sarasas)})</a>'
@@ -147,8 +176,8 @@ def generuoti_seo():
         naujausia_data = pirmas.get("date", today_iso)
         santrauka = (
             f"Visos Lietuvos projektų suvestinė pagal paskirtį: <strong>{kat}</strong>. "
-            f"Duomenų bazėje šiuo metu yra <strong>{len(sarasas)}</strong> registruotų objektų (naujausias: {naujausia_data}) "
-            f"šiose savivaldybėse: {', '.join(savivaldybes_sarasas[:8])}."
+            f"Duomenų bazėje šiuo metu yra <strong>{len(sarasas)}</strong> registruotų objektų (naujausias: {naujausia_data})"
+            + (f" šiose savivaldybėse: {', '.join(savivaldybes_sarasas[:8])}." if savivaldybes_sarasas else ".")
         )
         sukurti_puslapi(
             failas,
@@ -175,7 +204,7 @@ def generuoti_seo():
         with open("index.html", "w", encoding="utf-8") as f:
             f.write(idx_html)
 
-    # 4. Generuojame bendrą sitemap.xml
+    # 4. Generuojame bendrą sitemap.xml ir robots.txt
     xml_items = "\n".join([f"  <url><loc>{u}</loc><lastmod>{today_iso}</lastmod></url>" for u in sitemap_urls])
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://sitemaps.org">\n{xml_items}\n</urlset>')
@@ -183,7 +212,10 @@ def generuoti_seo():
     with open("robots.txt", "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")
 
-    print(f"Sugeneruoti {len(pagal_sav)} savivaldybių ir {len(pagal_kat)} paskirties puslapiai!")
+    print(f"Sugeneruoti {len(pagal_sav)} savivaldybių ir {len(KATEGORIJOS_TVARKA)} paskirties puslapiai!")
+
+if __name__ == "__main__":
+    generuoti_seo()
 
 if __name__ == "__main__":
     generuoti_seo()
