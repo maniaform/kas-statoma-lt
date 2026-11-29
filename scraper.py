@@ -6,7 +6,7 @@ from datetime import datetime
 from playwright.sync_api import sync_playwright
 
 TPDRIS_URL = "".join(["https://", "tpdris.", "planuojustatau.", "lt", "/tpdris-ext/?form=TPDocumentFlowForm"])
-INFOSTATYBA_URL = "".join(["https://", "www.", "planuojustatau.", "lt", "/info-statyba/viesinami-projektiniai-pasiulymai"])
+INFOSTATYBA_URL = "".join(["https://", "www.", "planuojustatau.", "lt", "/eptp/"])
 GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "").strip()
 GROQ_BASE = "".join(["https://", "api.", "groq.", "com", "/openai/v1"])
 
@@ -48,7 +48,6 @@ def gauti_duomenis_is_saltiniu():
         )
         page = context.new_page()
 
-        # 1. Nuskaitome TPDRIS (teritorijų planavimas)
         try:
             page.goto(TPDRIS_URL, wait_until="networkidle", timeout=60000)
             page.wait_for_timeout(3000)
@@ -61,16 +60,18 @@ def gauti_duomenis_is_saltiniu():
         except Exception as e:
             print("TPDRIS nuskaitymo pastaba:", e)
 
-        # 2. Nuskaitome Infostatyba (viešinami projektiniai pasiūlymai)
         try:
             page.goto(INFOSTATYBA_URL, wait_until="networkidle", timeout=60000)
-            page.wait_for_timeout(5000)
-            for frame in page.frames:
-                txt = frame.inner_text("body")
-                if len(txt) > 500 and ("projektin" in txt.lower() or "savivaldyb" in txt.lower() or "statinio" in txt.lower()):
-                    infostatyba_tekstas += "\n" + txt
-            if not infostatyba_tekstas:
-                infostatyba_tekstas = page.inner_text("body")
+            page.wait_for_timeout(3000)
+            nuoroda = page.get_by_text("Su statyba susijusių dokumentų paieška", exact=False).first
+            if nuoroda.count() > 0:
+                nuoroda.dispatch_event("click")
+                page.wait_for_timeout(5000)
+                ieskoti_btn = page.get_by_text("Ieškoti", exact=True).first
+                if ieskoti_btn.count() > 0:
+                    ieskoti_btn.dispatch_event("click")
+                    page.wait_for_timeout(5000)
+            infostatyba_tekstas = page.inner_text("body")
             print(f"Infostatyba teksto ilgis: {len(infostatyba_tekstas)}")
         except Exception as e:
             print("Infostatyba nuskaitymo pastaba:", e)
@@ -78,8 +79,7 @@ def gauti_duomenis_is_saltiniu():
         browser.close()
 
     return tpdris_cells, infostatyba_tekstas
-
-def kviesti_groq(modelis, prompt):
+    def kviesti_groq(modelis, prompt):
     try:
         r = requests.post(
             f"{GROQ_BASE}/chat/completions",
@@ -95,7 +95,7 @@ def kviesti_groq(modelis, prompt):
             data = r.json()
             choices = data.get("choices") or []
             if choices:
-                content = choices.get("message", {}).get("content", "")
+                content = choices[0].get("message", {}).get("content", "")
                 start = content.find("{")
                 end = content.rfind("}") + 1
                 if start != -1 and end > start:
@@ -182,9 +182,6 @@ def main():
     with open("projects.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
     print(f"Sėkmingai išsaugota {len(visi_projektai)} projektų į projects.json!")
-
-if __name__ == "__main__":
-    main()
 
 if __name__ == "__main__":
     main()
