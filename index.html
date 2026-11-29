@@ -97,9 +97,65 @@
             <p style="margin-top: 8px;">Taip pat sekite: <a href="https://benzinas-lt.vercel.app/" target="_blank" rel="noopener">Kuro kainos Lietuvoje</a> • <a href="https://ev-kainos-lt.vercel.app/" target="_blank" rel="noopener">EV įkrovimo kainos</a></p>
         </div>
     </footer>
-        <script>
+    <script>
         let allProjects = [];
+        let currentFiltered = [];
         let selectedCategory = 'ALL';
+
+        function normalizeLt(str) {
+            if (!str) return '';
+            return str.toString().toLowerCase()
+                .replace(/ą/g, 'a').replace(/č/g, 'c').replace(/ę/g, 'e')
+                .replace(/ė/g, 'e').replace(/į/g, 'i').replace(/š/g, 's')
+                .replace(/ų/g, 'u').replace(/ū/g, 'u').replace(/ž/g, 'z');
+        }
+
+        function formatProjectDisplay(p) {
+            let rawTitle = p.title || 'Teritorijų planavimo projektas';
+            let rawAddr = p.address || '';
+            let muni = p.municipality || '';
+
+            const kadRegex = /(?:kad\.?\s*nr\.?|kadastrinis\s*nr\.?)\s*([\d\-\:\/]+)/i;
+            const kadMatch = rawTitle.match(kadRegex) || rawAddr.match(kadRegex);
+            const kadNr = kadMatch ? `Kad. Nr. ${kadMatch[1]}` : '';
+
+            let cleanTitle = rawTitle
+                .replace(/\(?\s*(?:kad\.?\s*nr\.?|kadastrinis\s*nr\.?)\s*[\d\-\:\/]+\s*\)?/gi, '')
+                .replace(/\s+/g, ' ')
+                .trim();
+
+            if (cleanTitle.length > 115) {
+                cleanTitle = cleanTitle.slice(0, 112).trim() + '...';
+            }
+
+            let cleanAddr = rawAddr
+                .replace(/\(?\s*(?:kad\.?\s*nr\.?|kadastrinis\s*nr\.?)\s*[\d\-\:\/]+\s*\)?/gi, '')
+                .replace(/\s+/g, ' ')
+                .trim();
+
+            if (muni && cleanAddr) {
+                const muniEscaped = muni.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+                cleanAddr = cleanAddr.replace(new RegExp(muniEscaped + '[,\\s\\.]*', 'gi'), '').trim();
+                const shortMuni = muni.replace(/\s*(m\.|r\.)?\s*sav\.?/gi, '').trim();
+                if (shortMuni.length > 3) {
+                    cleanAddr = cleanAddr.replace(new RegExp('^' + shortMuni + '(?:oje|e|yje|iuose|uose)?[,\\s\\.]*', 'i'), '').trim();
+                }
+            }
+
+            let locParts = [];
+            if (muni) locParts.push(muni);
+            if (cleanAddr && cleanAddr.length > 2 && cleanAddr.toLowerCase() !== muni.toLowerCase()) {
+                locParts.push(cleanAddr);
+            }
+            if (kadNr) locParts.push(kadNr);
+
+            const cleanLocLine = locParts.join(' • ') || 'Lietuva';
+
+            const detailsText = (p.details && p.details.trim().length > 5) ? p.details.trim() : 'Detali informacija ruošiama.';
+            const summaryText = (p.summary && p.summary.trim().length > 5) ? p.summary.trim() : detailsText;
+
+            return { cleanTitle, cleanLocLine, summaryText, detailsText };
+        }
 
         async function loadProjects() {
             try {
@@ -125,7 +181,7 @@
             });
         }
 
-        function buildCleanMapUrl(p) {
+                function buildCleanMapUrl(p) {
             let text = `${p.address || ''} ${p.title || ''}`;
             let clean = text
                 .replace(/\.\.\./g, ' ')
@@ -165,16 +221,16 @@
             return u.toString();
         }
 
-        let currentFiltered = [];
-
         function openProjectModal(idx) {
             const p = currentFiltered[idx];
             if (!p) return;
+            const fmt = formatProjectDisplay(p);
             const src = p.source || 'TPDRIS';
+
             document.getElementById('modal-source').textContent = `Šaltinis: ${src} • Kodas: ${p.code || '—'}`;
-            document.getElementById('modal-title').textContent = p.title || '';
-            document.getElementById('modal-loc').textContent = `📍 ${p.municipality || ''} • ${p.address || ''}`;
-            document.getElementById('modal-details').textContent = p.details || p.summary || 'Detali informacija ruošiama.';
+            document.getElementById('modal-title').textContent = fmt.cleanTitle;
+            document.getElementById('modal-loc').textContent = `📍 ${fmt.cleanLocLine}`;
+            document.getElementById('modal-details').textContent = fmt.detailsText;
             document.getElementById('modal-stage').textContent = `📋 Etapas: ${p.stage || 'Vykstantis'}`;
             document.getElementById('modal-date').textContent = `📅 Data: ${p.date || ''}`;
             document.getElementById('modal-map-btn').href = buildCleanMapUrl(p);
@@ -190,13 +246,14 @@
 
         function renderProjects() {
             const muni = document.getElementById('municipality-filter').value;
-            const query = document.getElementById('search-input').value.toLowerCase().trim();
+            const rawQuery = document.getElementById('search-input').value.trim();
+            const normQuery = normalizeLt(rawQuery);
 
             const filtered = allProjects.filter(p => {
                 const matchMuni = muni === 'ALL' || p.municipality === muni;
                 const matchCat = selectedCategory === 'ALL' || p.category === selectedCategory;
-                const textBlob = `${p.title} ${p.address} ${p.municipality} ${p.summary} ${p.code}`.toLowerCase();
-                const matchQuery = !query || textBlob.includes(query);
+                const blob = normalizeLt(`${p.title} ${p.address} ${p.municipality} ${p.summary} ${p.details} ${p.code}`);
+                const matchQuery = !normQuery || blob.includes(normQuery);
                 return matchMuni && matchCat && matchQuery;
             });
 
@@ -210,6 +267,7 @@
             }
 
             grid.innerHTML = filtered.map((p, idx) => {
+                const fmt = formatProjectDisplay(p);
                 const mapUrl = buildCleanMapUrl(p);
                 const sourceName = p.source || 'TPDRIS';
                 const isApt = (p.category || '').includes('Daugiabučiai');
@@ -222,9 +280,9 @@
                                 <span class="cat-badge ${isApt ? 'cat-apt' : ''}">${p.category || 'Sklypų planavimas'}</span>
                                 <span class="code-badge">${p.code || ''}</span>
                             </div>
-                            <h2 class="project-title">${p.title || ''}</h2>
-                            <div class="project-loc">📍 ${p.municipality || ''} • ${p.address || ''}</div>
-                            <p class="project-summary">${p.summary || ''}</p>
+                            <h2 class="project-title">${fmt.cleanTitle}</h2>
+                            <div class="project-loc">📍 ${fmt.cleanLocLine}</div>
+                            <p class="project-summary">${fmt.summaryText}</p>
                         </div>
                         <div class="card-footer">
                             <div class="meta-row">
@@ -243,6 +301,7 @@
 
         document.getElementById('municipality-filter').addEventListener('change', renderProjects);
         document.getElementById('search-input').addEventListener('input', renderProjects);
+
         document.querySelectorAll('.cat-btn').forEach(btn => {
             btn.addEventListener('click', () => {
                 document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
