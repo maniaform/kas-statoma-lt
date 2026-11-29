@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 15:43",
-  "total_count": 58,
+  "updated_at": "2026-11-29 18:17",
+  "total_count": 62,
   "projects": [
     {
       "code": "S-VT-41-26-1830",
@@ -581,6 +581,54 @@
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 7:20",
       "valid": true
+    },
+    {
+      "code": "14286",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Vilniaus rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "description": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "status": "Vykstantis",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14287",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Vilniaus rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "description": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "status": "Vykstantis",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14288",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Vilniaus rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "description": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "status": "Vykstantis",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14289",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Vilniaus rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "description": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "status": "Vykstantis",
+      "source": "TPDRIS"
     }
   ]
 }
