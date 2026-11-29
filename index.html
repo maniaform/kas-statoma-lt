@@ -72,6 +72,25 @@
         </section>
     </main>
 
+    <!-- Iššokantis detalios informacijos langas -->
+    <div id="project-modal" style="display:none; position:fixed; inset:0; background:rgba(10,15,24,0.82); z-index:999; align-items:center; justify-content:center; padding:20px; backdrop-filter:blur(4px);">
+        <div style="background:#243042; border:1px solid #384860; border-top:4px solid #f97316; border-radius:18px; max-width:680px; width:100%; max-height:88vh; overflow-y:auto; padding:28px; position:relative; box-shadow:0 20px 50px rgba(0,0,0,0.6);">
+            <button onclick="closeModal()" style="position:absolute; top:18px; right:18px; background:#17202e; border:1px solid #384860; color:#cbd5e1; width:34px; height:34px; border-radius:50%; font-size:1.1rem; cursor:pointer;">✕</button>
+            <div id="modal-source" style="font-size:0.75rem; font-weight:800; color:#10b981; text-transform:uppercase; margin-bottom:6px;"></div>
+            <h2 id="modal-title" style="font-size:1.35rem; font-weight:800; color:#ffffff; margin-bottom:10px; line-height:1.35;"></h2>
+            <div id="modal-loc" style="font-size:0.9rem; font-weight:600; color:#f97316; margin-bottom:16px;"></div>
+            <div style="background:#17202e; border-left:3px solid #10b981; padding:16px; border-radius:12px; color:#e2e8f0; font-size:0.94rem; line-height:1.65; margin-bottom:18px;" id="modal-details"></div>
+            <div style="display:flex; justify-content:space-between; font-size:0.82rem; color:#94a3b8; margin-bottom:20px; padding-bottom:14px; border-bottom:1px solid #384860;">
+                <span id="modal-stage"></span>
+                <span id="modal-date"></span>
+            </div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+                <a id="modal-map-btn" href="#" target="_blank" rel="noopener" class="btn-link btn-map" style="padding:11px 16px;">🗺️ Atidaryti vietą žemėlapyje</a>
+                <a id="modal-reg-btn" href="#" target="_blank" rel="noopener" class="btn-link" style="padding:11px 16px;">📄 Oficialus registras (atsarginė nuoroda) ↗</a>
+            </div>
+        </div>
+    </div>
+    
     <footer class="footer">
         <div class="container">
             <p>Duomenų šaltiniai: Valstybinis teritorijų planavimo dokumentų registras (<a href="https://planuojustatau.lt" target="_blank" rel="noopener">TPDRIS</a>) ir IS <a href="https://planuojustatau.lt" target="_blank" rel="noopener">Infostatyba</a>.</p>
