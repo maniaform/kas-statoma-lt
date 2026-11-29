@@ -113,7 +113,7 @@ def analizuoti_su_di(tpdris_cells, infostatyba_tekstas):
     visi_projektai = []
 
     instrukcija = (
-        "Grąžink TIK validų JSON objektą su raktu 'projects' (masyvas). Laukai kiekvienam objektui:\n"
+        "Grąžink TIK validų JSON objektą su raktu 'projects' (masyvas). Kiekvienas masyvo elementas PRIVALO būti JSON objektas su šiais laukais:\n"
         "- 'code': dokumento ar projekto numeris (jei nėra, sugeneruok trumpą kodą pvz. 'IS-2026-01')\n"
         "- 'title': aiškus objekto pavadinimas lietuvių kalba\n"
         "- 'municipality': savivaldybė (pvz. 'Vilniaus m. sav.', 'Kauno m. sav.')\n"
@@ -130,18 +130,20 @@ def analizuoti_su_di(tpdris_cells, infostatyba_tekstas):
             continue
         tekstas = "\n".join(dalis)[:2200]
         gauti = kviesti_groq(modelis, f"Iš TPDRIS registro lentelės ištrauk projektus.\n{instrukcija}Duomenys:\n{tekstas}")
-        for x in gauti:
+        tvarkingi = [x for x in gauti if isinstance(x, dict) and x.get("title")]
+        for x in tvarkingi:
             x["source"] = "TPDRIS"
-        visi_projektai.extend(gauti)
-        print(f"TPDRIS dalis {idx + 1}: ištraukta {len(gauti)} projektų")
+        visi_projektai.extend(tvarkingi)
+        print(f"TPDRIS dalis {idx + 1}: ištraukta {len(tvarkingi)} projektų")
         time.sleep(22)
 
     if len(infostatyba_tekstas.strip()) > 300:
         gauti_is = kviesti_groq(modelis, f"Iš Infostatyba viešinamų projektinių pasiūlymų puslapio ištrauk naujausius statybų projektus.\n{instrukcija}Duomenys:\n{infostatyba_tekstas[:2500]}")
-        for x in gauti_is:
+        tvarkingi_is = [x for x in gauti_is if isinstance(x, dict) and x.get("title")]
+        for x in tvarkingi_is:
             x["source"] = "Infostatyba"
-        visi_projektai.extend(gauti_is)
-        print(f"Infostatyba: ištraukta {len(gauti_is)} projektinių pasiūlymų")
+        visi_projektai.extend(tvarkingi_is)
+        print(f"Infostatyba: ištraukta {len(tvarkingi_is)} projektinių pasiūlymų")
 
     return visi_projektai
 
