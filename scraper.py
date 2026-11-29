@@ -28,9 +28,10 @@ def gauti_aktyvu_groq_modeli():
         print("Nepavyko gauti modelių sąrašo:", e)
     return "allam-2-7b"
 
-def gauti_duomenis_is_saltiniu():
+def gauti_detalius_duomenis():
     print("Paleidžiama naršyklė abiems šaltiniams...")
-    tpdris_cells = []
+    tpdris_korteles = []
+    tpdris_sarasas = ""
     infostatyba_tekstas = ""
 
     with sync_playwright() as p:
@@ -49,8 +50,31 @@ def gauti_duomenis_is_saltiniu():
             page.wait_for_timeout(4000)
             page.get_by_text("Paskutinis", exact=True).first.dispatch_event("click")
             page.wait_for_timeout(4000)
-            tpdris_cells = [c.strip() for c in page.locator("vaadin-grid-cell-content").all_inner_texts() if c.strip()]
-            print(f"TPDRIS langelių: {len(tpdris_cells)}")
+
+            cells = [c.strip() for c in page.locator("vaadin-grid-cell-content").all_inner_texts() if c.strip()]
+            tpdris_sarasas = "\n".join(cells)
+
+            # Ištraukiame naujausių dokumentų kodus ir atidarome po vieną kortelę
+            kodai = []
+            for c in cells:
+                if any(pref in c for pref in ["-VT-", "-PD-", "-BP-", "-SP-"]) and len(c) < 25 and c not in kodai:
+                    kodai.append(c)
+
+            naujausi = list(reversed(kodai[-12:]))
+            print(f"Bandome atidaryti detalias korteles ({len(naujausi)} vnt.)...")
+
+            for kodas in naujausi:
+                try:
+                    el = page.get_by_text(kodas, exact=True).first
+                    el.dblclick(timeout=2500, force=True)
+                    page.wait_for_timeout(1200)
+                    visas = page.inner_text("body")
+                    dalys = visas.split("Spausdinti")
+                    korteles_txt = dalys[-1][:2000] if len(dalys) > 1 else visas[-2000:]
+                    tpdris_korteles.append(f"KODAS: {kodas}\n{korteles_txt}")
+                except Exception:
+                    pass
+            print(f"Sėkmingai atidaryta detalių kortelių: {len(tpdris_korteles)}")
         except Exception as e:
             print("TPDRIS nuskaitymo pastaba:", e)
 
@@ -72,7 +96,7 @@ def gauti_duomenis_is_saltiniu():
 
         browser.close()
 
-    return tpdris_cells, infostatyba_tekstas
+    return tpdris_korteles, tpdris_sarasas, infostatyba_tekstas
 
 def kviesti_groq(modelis, prompt):
     try:
@@ -82,7 +106,7 @@ def kviesti_groq(modelis, prompt):
             json={
                 "model": modelis,
                 "messages": [{"role": "user", "content": prompt}],
-                "temperature": 0.1,
+                "temperature": 0.15,
                 "response_format": {"type": "json_object"}
             },
             timeout=45
@@ -93,18 +117,15 @@ def kviesti_groq(modelis, prompt):
             if choices:
                 pirmas = next(iter(choices), {})
                 content = pirmas.get("message", {}).get("content", "")
-                start = content.find("{")
-                end = content.rfind("}") + 1
-                if start != -1 and end > start:
-                    parsed = json.loads(content[start:end])
-                    return parsed.get("projects", [])
+                parsed = json.loads(content)
+                return parsed.get("projects", [])
         else:
             print("Groq API klaida:", r.status_code, r.text[:200])
     except Exception as e:
         print("Klaida jungiantis prie Groq:", e)
     return []
-    
-def analizuoti_su_di(tpdris_cells, infostatyba_tekstas):
+
+def analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas):
     if not GROQ_API_KEY:
         print("ĮSPĖJIMAS: Nerastas GROQ_API_KEY!")
         return []
@@ -113,43 +134,50 @@ def analizuoti_su_di(tpdris_cells, infostatyba_tekstas):
     visi_projektai = []
 
     instrukcija = (
-        "Grąžink TIK validų JSON objektą su raktu 'projects' (masyvas). Kiekvienas masyvo elementas PRIVALO būti JSON objektas su šiais laukais:\n"
-        "- 'code': dokumento ar projekto numeris (jei nėra, sugeneruok trumpą kodą pvz. 'IS-2026-01')\n"
-        "- 'title': aiškus objekto pavadinimas lietuvių kalba\n"
+        "Grąžink TIK validų JSON objektą su raktu 'projects' (masyvas). Kiekvienas elementas PRIVALO būti JSON objektas su šiais laukais:\n"
+        "- 'code': dokumento ar projekto numeris\n"
+        "- 'title': pilnas, aiškus objekto pavadinimas lietuvių kalba\n"
         "- 'municipality': savivaldybė (pvz. 'Vilniaus m. sav.', 'Kauno m. sav.')\n"
-        "- 'address': tikslus adresas, gatvė ar kaimas\n"
+        "- 'address': tikslus adresas, gatvė, kaimas ar mikrorajonas\n"
         "- 'category': viena iš: 'Daugiabučiai ir kvartalai', 'Komerciniai ir pramoniniai', 'Keliai ir infrastruktūra', 'Sklypų planavimas'\n"
-        "- 'stage': etapas ir būsena (pvz. 'Viešinamas projektinis pasiūlymas')\n"
+        "- 'stage': etapas ir būsena\n"
         "- 'date': data YYYY-MM-DD\n"
-        "- 'summary': 1-2 trumpi sakiniai gyventojui, kas čia bus statoma ar planuojama.\n\n"
+        "- 'summary': išsamus 4–5 sakinių aprašymas gyventojui apie tai, kas tiksliai planuojama šioje vietoje, kokia objekto paskirtis, kokie pokyčiai numatomi kaimynystėje ir koks dabartinis projekto etapas.\n"
+        "- 'details': išsami struktūrizuota santrauka iššokančiam langui (6–8 sakiniai: nurodyk tikslų dokumento kodą, planavimo tikslus, galimus institucijų reikalavimus ar derinimų eigą, svarbias datas bei ką tai reiškia vietos gyventojams).\n\n"
     )
 
-    dalys = [tpdris_cells[1:110], tpdris_cells[110:220]]
-    for idx, dalis in enumerate(dalys):
-        if not dalis:
-            continue
-        tekstas = "\n".join(dalis)[:2200]
-        gauti = kviesti_groq(modelis, f"Iš TPDRIS registro lentelės ištrauk projektus.\n{instrukcija}Duomenys:\n{tekstas}")
+    # Apdorojame detalias korteles po 3 vnt., kad tilptų į limitus
+    if tpdris_korteles:
+        for i in range(0, min(len(tpdris_korteles), 9), 3):
+            blokas = "\n---\n".join(tpdris_korteles[i:i+3])[:2600]
+            gauti = kviesti_groq(modelis, f"Iš TPDRIS detalių kortelių suformuok išsamius aprašymus.\n{instrukcija}Duomenys:\n{blokas}")
+            tvarkingi = [x for x in gauti if isinstance(x, dict) and x.get("title")]
+            for x in tvarkingi:
+                x["source"] = "TPDRIS"
+            visi_projektai.extend(tvarkingi)
+            print(f"TPDRIS detalios kortelės (grupė {i//3 + 1}): {len(tvarkingi)} vnt.")
+            time.sleep(22)
+    elif tpdris_sarasas:
+        gauti = kviesti_groq(modelis, f"Iš TPDRIS lentelės suformuok išsamius projektų aprašymus.\n{instrukcija}Duomenys:\n{tpdris_sarasas[:2400]}")
         tvarkingi = [x for x in gauti if isinstance(x, dict) and x.get("title")]
         for x in tvarkingi:
             x["source"] = "TPDRIS"
         visi_projektai.extend(tvarkingi)
-        print(f"TPDRIS dalis {idx + 1}: ištraukta {len(tvarkingi)} projektų")
         time.sleep(22)
 
     if len(infostatyba_tekstas.strip()) > 300:
-        gauti_is = kviesti_groq(modelis, f"Iš Infostatyba viešinamų projektinių pasiūlymų puslapio ištrauk naujausius statybų projektus.\n{instrukcija}Duomenys:\n{infostatyba_tekstas[:2500]}")
+        gauti_is = kviesti_groq(modelis, f"Iš Infostatyba dokumentų paieškos puslapio ištrauk naujausius statybų projektus.\n{instrukcija}Duomenys:\n{infostatyba_tekstas[:2500]}")
         tvarkingi_is = [x for x in gauti_is if isinstance(x, dict) and x.get("title")]
         for x in tvarkingi_is:
             x["source"] = "Infostatyba"
         visi_projektai.extend(tvarkingi_is)
-        print(f"Infostatyba: ištraukta {len(tvarkingi_is)} projektinių pasiūlymų")
+        print(f"Infostatyba: ištraukta {len(tvarkingi_is)} projektų")
 
     return visi_projektai
 
 def main():
-    tpdris_cells, infostatyba_tekstas = gauti_duomenis_is_saltiniu()
-    nauji_projects = analizuoti_su_di(tpdris_cells, infostatyba_tekstas)
+    tpdris_korteles, tpdris_sarasas, infostatyba_tekstas = gauti_detalius_duomenis()
+    nauji_projects = analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas)
     if not nauji_projects:
         print("DI negrąžino rezultatų.")
         return
