@@ -5,7 +5,7 @@ import json
 from urllib.parse import quote
 from datetime import datetime
 
-BASE_URL = "https://kas-statoma-lt-mu.vercel.app/"
+BASE_URL = "https://vercel.app"
 
 KATEGORIJOS_TVARKA = [
     ("Daugiabučiai ir kvartalai", "daugiabuciai-ir-kvartalai.html"),
@@ -13,6 +13,77 @@ KATEGORIJOS_TVARKA = [
     ("Keliai ir infrastruktūra", "keliai-ir-infrastruktura.html"),
     ("Sklypų planavimas", "sklypu-planavimas.html"),
 ]
+
+SAVIVALDYBES_MAP = [
+    ("Vilniaus m. sav.", ["vilniaus m", "vilniuje", "pilait", "šnipišk", "antakaln", "žvėryn", "lazdyn", "justinišk", "pašilaič", "fabijonišk", "naujamiest", "senamiest", "perkūnkiem", "bajor", "jeruzal", "verk", "grigišk", "naujoji vilnia", "paner"]),
+    ("Vilniaus r. sav.", ["vilniaus r", "vilniaus raj", "avižien", "rieš", "nemėž", "rudamin", "pagir", "skaidišk", "šatrinink", "nemenčin", "maišiagal", "zujūn", "suderv", "bezdoni", "kalvel", "lavorišk", "marijampolio", "medinink", "paberž", "rukaini", "sužioni"]),
+    ("Kauno m. sav.", ["kauno m", "kaune", "šilain", "eigul", "dainav", "aleksot", "žaliakaln", "petrašiūn", "panemun", "vilijampol", "šanc", "fred", "romain", "sargėn", "vaišvydav"]),
+    ("Kauno r. sav.", ["kauno r", "kauno raj", "kaunų r", "garliav", "akademij", "domeikav", "ramuč", "ringaud", "noreikišk", "karmėlav", "raudondvar", "kulautuv", "vilkij", "ežerėl", "babt", "čekišk", "lapi", "neveron", "samyl", "taurakiem", "užliedž", "vandžiogal", "zapyšk"]),
+    ("Klaipėdos m. sav.", ["klaipėdos m", "klaipėdoje", "melrag", "girul", "smiltyn"]),
+    ("Klaipėdos r. sav.", ["klaipėdos r", "klaipėdos raj", "gargžd", "priekul", "dovil", "sendvar", "kretingal", "veiviržėn", "endriejav", "judrėn", "daupar", "agluonėn", "vėžaič"]),
+    ("Šiaulių m. sav.", ["šiaulių m", "šiauliuose", "šiaurės m", "šiaurės sav", "gubernij", "medely", "rekyv"]),
+    ("Šiaulių r. sav.", ["šiaulių r", "šiaulių raj", "kuršėn", "kuž", "ginkūn", "kair", "bubi", "gruzdž", "meškuič", "raudėn", "šakyn"]),
+    ("Panevėžio m. sav.", ["panevėžio m", "panevėžyje"]),
+    ("Panevėžio r. sav.", ["panevėžio r", "panevėžio raj", "ramygal", "krekenav", "naujamiest", "velž", "paįstr", "smilg", "miežišk", "raguv", "vadokl"]),
+    ("Alytaus m. sav.", ["alytaus m", "alytuje"]),
+    ("Alytaus r. sav.", ["alytaus r", "alytaus raj", "daug", "simn", "butrimon", "alov", "krokialauk", "miroslav", "nemunait", "pivašiūn", "pun"]),
+    ("Marijampolės sav.", ["marijampol"]),
+    ("Palangos m. sav.", ["palang", "šventoji", "šventosios", "nemirset"]),
+    ("Neringos sav.", ["nering", "nid", "juodkrant", "preil", "pervalk"]),
+    ("Druskininkų sav.", ["druskinink", "viečiūn", "leipaling"]),
+    ("Birštono sav.", ["biršton"]),
+    ("Visagino sav.", ["visagin"]),
+    ("Elektrėnų sav.", ["elektrėn", "vievi"]),
+    ("Kalvarijos sav.", ["kalvarij"]),
+    ("Kazlų Rūdos sav.", ["kazlų rūd"]),
+    ("Pagėgių sav.", ["pagėg"]),
+    ("Rietavo sav.", ["rietav"]),
+    ("Akmenės r. sav.", ["akmen", "naujoji akmen", "vent", "papil"]),
+    ("Anykščių r. sav.", ["anykšč", "kavarsk", "troškūn"]),
+    ("Biržų r. sav.", ["birž", "vabalnink"]),
+    ("Ignalinos r. sav.", ["ignalin", "dūkšt"]),
+    ("Jonavos r. sav.", ["jonav", "rukl", "užusal"]),
+    ("Joniškio r. sav.", ["jonišk", "žagar"]),
+    ("Jurbarko r. sav.", ["jurbark", "smalinink"]),
+    ("Kaišiadorių r. sav.", ["kaišiador", "rumšišk", "žiežmar", "palomen", "guron"]),
+    ("Kėdainių r. sav.", ["kėdain", "dotnuv", "josvain", "krak"]),
+    ("Kelmės r. sav.", ["kelm", "tytuvėn", "užvent"]),
+    ("Kretingos r. sav.", ["kreting", "salant", "darbėn", "vydmant"]),
+    ("Kupiškio r. sav.", ["kupišk", "subač"]),
+    ("Lazdijų r. sav.", ["lazdij", "veisiej"]),
+    ("Mažeikių r. sav.", ["mažeik", "sed", "viekšn"]),
+    ("Molėtų r. sav.", ["molėt", "giedraič"]),
+    ("Pakruojo r. sav.", ["pakruoj", "linkuv"]),
+    ("Pasvalio r. sav.", ["pasval", "joniškėl"]),
+    ("Plungės r. sav.", ["plung", "platel", "kul"]),
+    ("Prienų r. sav.", ["prien", "jiezn", "balbierišk"]),
+    ("Radviliškio r. sav.", ["radvilišk", "šeduv", "baisogal"]),
+    ("Raseinių r. sav.", ["rasein", "ariogal"]),
+    ("Rokiškio r. sav.", ["rokišk", "obeli", "pandėl"]),
+    ("Skuodo r. sav.", ["skuod", "mosėd"]),
+    ("Šakių r. sav.", ["šak", "kudirkos naumiest", "gelgaudišk"]),
+    ("Šalčininkų r. sav.", ["šalčinink", "eišišk", "baltosios vok"]),
+    ("Šilalės r. sav.", ["šilal", "kvėdar", "laukuv"]),
+    ("Šilutės r. sav.", ["šilut", "rusn", "švėkšn"]),
+    ("Širvintų r. sav.", ["širvint", "kernav"]),
+    ("Švenčionių r. sav.", ["švenčion", "pabrad"]),
+    ("Tauragės r. sav.", ["taurag", "skaudvil"]),
+    ("Telšių r. sav.", ["telš", "varn", "luok", "baltinink"]),
+    ("Trakų r. sav.", ["trak", "lentvar", "rūdišk", "aukštadvar"]),
+    ("Ukmergės r. sav.", ["ukmerg"]),
+    ("Utenos r. sav.", ["uten"]),
+    ("Varėnos r. sav.", ["varėn", "merkin"]),
+    ("Vilkaviškio r. sav.", ["vilkavišk", "kybart", "virbal"]),
+    ("Zarasų r. sav.", ["zaras", "duset"]),
+]
+
+def normalizuoti_savivaldybe(p):
+    tekstas = f"{p.get('municipality', '')} {p.get('address', '')} {p.get('title', '')}".lower()
+    for oficialus_pav, raktazodziai in SAVIVALDYBES_MAP:
+        for kw in raktazodziai:
+            if kw in tekstas:
+                return oficialus_pav
+    return "Kitos Lietuvos savivaldybės"
 
 def normalizuoti_kategorija(raw_cat):
     c = (raw_cat or "").lower()
@@ -61,7 +132,6 @@ def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at)
             </div>
         </article>
         """)
-
     html = f"""<!DOCTYPE html>
 <html lang="lt">
 <head>
@@ -114,21 +184,20 @@ def generuoti_seo():
     os.makedirs("savivaldybes", exist_ok=True)
     os.makedirs("paskirtis", exist_ok=True)
 
-    # Išvalome senus netikslius failus iš aplanko 'paskirtis'
-    for senas_failas in glob.glob("paskirtis/*.html"):
+    for senas_failas in glob.glob("savivaldybes/*.html") + glob.glob("paskirtis/*.html"):
         os.remove(senas_failas)
 
     pagal_sav = {}
     pagal_kat = {kat: [] for kat, _ in KATEGORIJOS_TVARKA}
 
     for p in projects:
-        m = p.get("municipality") or "Kita savivaldybė"
+        m = normalizuoti_savivaldybe(p)
         k = normalizuoti_kategorija(p.get("category"))
+        p["municipality"] = m
         p["category"] = k
         pagal_sav.setdefault(m, []).append(p)
         pagal_kat[k].append(p)
 
-    # Išsaugome suvienodintas kategorijas atgal į projects.json, kad veiktų ir pagrindinio puslapio filtrai
     data["projects"] = projects
     with open("projects.json", "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
@@ -137,7 +206,6 @@ def generuoti_seo():
     sav_nuorodos = []
     kat_nuorodos = []
 
-    # 1. Generuojame savivaldybių puslapius
     for sav, sarasas in sorted(pagal_sav.items()):
         slug = slugify(sav)
         failas = f"savivaldybes/{slug}.html"
@@ -162,7 +230,6 @@ def generuoti_seo():
             updated_at
         )
 
-    # 2. Generuojame tik 4 tvarkingus paskirties puslapius
     for kat, failo_pav in KATEGORIJOS_TVARKA:
         sarasas = pagal_kat.get(kat, [])
         failas = f"paskirtis/{failo_pav}"
@@ -188,7 +255,6 @@ def generuoti_seo():
             updated_at
         )
 
-    # 3. Atnaujiname nuorodas pagrindiniame index.html
     if os.path.exists("index.html"):
         with open("index.html", "r", encoding="utf-8") as f:
             idx_html = f.read()
@@ -204,7 +270,6 @@ def generuoti_seo():
         with open("index.html", "w", encoding="utf-8") as f:
             f.write(idx_html)
 
-    # 4. Generuojame bendrą sitemap.xml ir robots.txt
     xml_items = "\n".join([f"  <url><loc>{u}</loc><lastmod>{today_iso}</lastmod></url>" for u in sitemap_urls])
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://sitemaps.org">\n{xml_items}\n</urlset>')
@@ -212,10 +277,7 @@ def generuoti_seo():
     with open("robots.txt", "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")
 
-    print(f"Sugeneruoti {len(pagal_sav)} savivaldybių ir {len(KATEGORIJOS_TVARKA)} paskirties puslapiai!")
-
-if __name__ == "__main__":
-    generuoti_seo()
+    print(f"Sugeneruoti {len(pagal_sav)} oficialių savivaldybių ir {len(KATEGORIJOS_TVARKA)} paskirties puslapiai!")
 
 if __name__ == "__main__":
     generuoti_seo()
