@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-11-29 18:46",
-  "total_count": 78,
+  "updated_at": "2026-11-29 23:59",
+  "total_count": 79,
   "projects": [
     {
       "code": "S-VT-41-26-1830",
-      "title": "Vilniaus r. sav., Šatrininkų sen., Rokantiškių teritorijos planavimas",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Šilutės",
       "municipality": "Vilniaus r. sav.",
-      "address": "Šatrininkų sen., Rokantiškės",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Šilutės",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-27",
@@ -54,13 +54,14 @@
     },
     {
       "code": "14318",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Panevės",
+      "title": "Žemės sklypo naujausios kampų planas",
       "municipality": "Kitos Lietuvos savivaldybės",
-      "address": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Panevės",
+      "address": "Nenurodyta",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis",
       "date": "2026-11-26 10:40",
-      "source": "TPDRIS"
+      "source": "TPDRIS",
+      "summary": "Kauno rajone planuojamas naujausios kampų skl. planas. Projektas vykdomas."
     },
     {
       "code": "S-VT-78-26-1829",
@@ -799,6 +800,23 @@
       "start_date": "2026-11-25 09:06",
       "summary": "Parengiamasis etapas",
       "source": "TPDRIS"
+    },
+    {
+      "code": "REG64991393",
+      "title": "TPD rengimo pradžios ir planavimo tikslų projektas (Nr. REG64991393; 2026-11-27)",
+      "description": "TPD rengimo pradžios ir planavimo tikslų projektas (Nr. REG64991393; 2026-11-27)",
+      "status": "Galiojantis",
+      "author": "Dokumento autorius",
+      "document_type": "Dokumento tipas",
+      "document_number": "Dokumento numeris",
+      "submission_date": "2026-11-27",
+      "contact": {
+        "phone": "Tel. +370 700 15100",
+        "email": "agentura@ssva.lt"
+      },
+      "source": "TPDRIS",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "category": "Sklypų planavimas"
     }
   ]
 }
