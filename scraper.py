@@ -79,6 +79,7 @@ def gauti_duomenis_is_saltiniu():
         browser.close()
 
     return tpdris_cells, infostatyba_tekstas
+
 def kviesti_groq(modelis, prompt):
     try:
         r = requests.post(
