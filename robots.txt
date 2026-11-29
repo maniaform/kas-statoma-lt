@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kas-statoma-lt-mu.vercel.app//sitemap.xml
