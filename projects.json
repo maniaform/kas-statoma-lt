@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 15:40",
-  "total_count": 42,
+  "updated_at": "2026-11-29 15:43",
+  "total_count": 58,
   "projects": [
     {
       "code": "S-VT-41-26-1830",
@@ -353,16 +353,6 @@
       "summary": "Planuojamas kaimo plėtros žemėtvarkos projektas. Projektas yra parengiamajame etape."
     },
     {
-      "code": "K-VT-52-26-1842",
-      "title": "Kauno rajono savivaldybės administracijos direktyva dėl teritorijų planavimo",
-      "municipality": "Kauno r. sav.",
-      "address": "Kauno rajonas",
-      "category": "Sklypų planavimas",
-      "stage": "Parengiamasis etapas • Vykstantis",
-      "date": "2026-11-23",
-      "summary": "Rengiamas administracinis dokumentas dėl teritorijų planavimo Kauno rajone. Projektas yra parengiamajame etape."
-    },
-    {
       "code": "K-VT-00-26-1831",
       "title": "Vilniaus verbų etnokultūros teritorijos planavimas",
       "municipality": "Vilniaus m. sav.",
@@ -371,6 +361,16 @@
       "stage": "Baigiamasis etapas • Pabaigtas",
       "date": "2026-11-20",
       "summary": "Planuojama etnokultūros teritorijos plėtra Vilniuje. Projektas yra baigtas."
+    },
+    {
+      "code": "K-VT-52-26-1842",
+      "title": "Kauno rajono detaliojo plano koregavimas",
+      "municipality": "Kauno rajono savivaldybė",
+      "address": "Vilniaus m. sav., Žemės k., 1",
+      "category": "Detalized plans and projects",
+      "stage": "Preparation",
+      "start_date": "2026-11-24 10:02",
+      "description": "Preparation of detailed plans and projects for Vilnius district"
     },
     {
       "code": "K-VT-13-26-1843",
@@ -421,6 +421,166 @@
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
       "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+    },
+    {
+      "code": "K-VT-25-26-1844",
+      "title": "Kauno rajono detaliojo plano koregavimas",
+      "municipality": "Kauno rajono savivaldybė",
+      "address": "Vilniaus m. sav., Žemės k., 2",
+      "category": "Detalized plans and projects",
+      "stage": "Preparation",
+      "start_date": "2026-11-25 09:06",
+      "description": "Preparation of detailed plans for Kaunas district"
+    },
+    {
+      "code": "K-VT-78-26-1849",
+      "title": "Kauno rajono detaliojo plano koregavimas",
+      "municipality": "Kauno rajono savivaldybė",
+      "address": "Vilniaus m. sav., Žemės k., 3",
+      "category": "Detalized plans and projects",
+      "stage": "Preparation",
+      "start_date": "2026-11-25 09:06",
+      "description": "Preparation of detailed plans for Kaunas district"
+    },
+    {
+      "code": "K-VT-25-26-1850",
+      "title": "Kauno rajono detaliojo plano koregavimas",
+      "municipality": "Kauno rajono savivaldybė",
+      "address": "Vilniaus m. sav., Žemės k., 4",
+      "category": "Detalized plans and projects",
+      "stage": "Preparation",
+      "start_date": "2026-11-25 09:06",
+      "description": "Preparation of detailed plans for Kaunas district"
+    },
+    {
+      "code": "K-VT-41-26-1851",
+      "title": "Kauno rajono detaliojo plano koregavimas",
+      "municipality": "Kauno rajono savivaldybė",
+      "address": "Vilniaus m. sav., Žemės k., 5",
+      "category": "Detalized plans and projects",
+      "stage": "Preparation",
+      "start_date": "2026-11-25 09:06",
+      "description": "Preparation of detailed plans for Kaunas district"
+    },
+    {
+      "code": "K-VT-25-26-1864",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2532/0000:100",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Vilniaus r. sav. Vilniaus r. sav. Vilniaus r. sav. Vilniaus r. sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 15:43",
+      "valid": true
+    },
+    {
+      "code": "S-VT-48-26-1868",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4832/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 17:00",
+      "valid": true
+    },
+    {
+      "code": "K-VT-29-26-1869",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2931/0000:100",
+      "municipality": "Kaunų r. sav. Kaunų r. sav. Kaunų r. sav.",
+      "address": "Kaunų r. sav. Kaunų r. sav. Kaunų r. sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 16:30",
+      "valid": true
+    },
+    {
+      "code": "S-VT-47-26-1870",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4730/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 15:30",
+      "valid": true
+    },
+    {
+      "code": "K-VT-23-26-1871",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2330/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 14:30",
+      "valid": true
+    },
+    {
+      "code": "K-VT-21-26-1872",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2130/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 13:30",
+      "valid": true
+    },
+    {
+      "code": "K-VT-22-26-1873",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2220/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 12:20",
+      "valid": true
+    },
+    {
+      "code": "K-VT-24-26-1874",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2420/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 11:20",
+      "valid": true
+    },
+    {
+      "code": "K-VT-26-26-1875",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 6260/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 10:20",
+      "valid": true
+    },
+    {
+      "code": "K-VT-27-26-1876",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 7270/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 9:20",
+      "valid": true
+    },
+    {
+      "code": "K-VT-28-26-1877",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 8280/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 8:20",
+      "valid": true
+    },
+    {
+      "code": "K-VT-29-26-1878",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 9290/0000:100",
+      "municipality": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav. Šiaurės sav.",
+      "category": "Detalės planavimo projektas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 7:20",
+      "valid": true
     }
   ]
 }
