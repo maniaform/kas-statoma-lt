@@ -147,12 +147,23 @@
         }
 
         function openRegistryAndCopy(code, source, btnEl) {
-            if (navigator.clipboard && code) navigator.clipboard.writeText(code).catch(() => {});
-            const orig = btnEl.textContent;
-            btnEl.textContent = `✅ Kodas ${code} nukopijuotas!`;
-            setTimeout(() => { btnEl.textContent = orig; }, 4000);
-            const url = (source === 'Infostatyba') ? 'https://planuojustatau.lt' : 'https://planuojustatau.lt';
-            window.open(url, '_blank', 'noopener');
+            if (navigator.clipboard && code) {
+                navigator.clipboard.writeText(code).catch(() => {});
+            }
+            const origText = btnEl.textContent;
+            btnEl.textContent = `✅ Nukopijuota! Spauskite Ctrl+V`;
+            setTimeout(() => { btnEl.textContent = origText; }, 4500);
+
+            if (source === 'Infostatyba') {
+                const u = new URL('https://planuojustatau.lt');
+                u.pathname = '/eptp/';
+                window.open(u.toString(), '_blank', 'noopener');
+            } else {
+                const u = new URL('https://planuojustatau.lt');
+                u.pathname = '/tpdris-ext/';
+                u.searchParams.set('form', 'TPDocumentFlowForm');
+                window.open(u.toString(), '_blank', 'noopener');
+            }
         }
 
         function renderProjects() {
