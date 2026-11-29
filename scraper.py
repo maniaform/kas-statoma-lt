@@ -17,12 +17,22 @@ def gauti_aktyvu_groq_modeli():
             timeout=15
         )
         if r.ok:
-            modeliai = [m["id"] for m in r.json().get("data", [])]
-            for prioritetas in ["llama-3.1-8b", "llama3-8b", "gemma2-9b", "llama-3.3-70b"]:
-                for m in modeliai:
-                    if prioritetas in m.lower() and "whisper" not in m.lower() and "guard" not in m.lower() and "safeguard" not in m.lower():
-                        print(f"Pasirinktas aktyvus Groq modelis: {m}")
-                        return m
+            visi = [m["id"] for m in r.json().get("data", [])]
+            print("Prieinami Groq modeliai paskyroje:", visi)
+            # Atfiltruojame tik pokalbių/teksto modelius (be garso whisper ir apsaugos guard modelių)
+            teksto_modeliai = [
+                m for m in visi
+                if not any(x in m.lower() for x in ["whisper", "guard", "safeguard", "tts", "vision", "embed"])
+            ]
+            if teksto_modeliai:
+                # Pirmenybę teikiame mažesniems/greitesniems modeliams (8b, 7b, 9b, 20b), kad neviršytume limitų
+                for dydis in ["8b", "9b", "7b", "14b", "20b", "32b", "70b"]:
+                    for m in teksto_modeliai:
+                        if dydis in m.lower():
+                            print(f"Pasirinktas aktyvus Groq modelis: {m}")
+                            return m
+                print(f"Pasirinktas pirmas aktyvus modelis: {teksto_modeliai[0]}")
+                return teksto_modeliai[0]
     except Exception as e:
         print("Nepavyko gauti modelių sąrašo:", e)
     return "llama-3.1-8b-instant"
@@ -60,16 +70,16 @@ def analizuoti_su_di(cells):
     modelis = gauti_aktyvu_groq_modeli()
     visi_projektai = []
 
-    # Padalijame langelius į 2 dalis (po ~150 langelių), kad neviršytume 2000 TPM limito
-    dalys = [cells[1:160], cells[160:]]
+    # Padalijame langelius į 3 mažas dalis (po ~105 langelius), kad neviršytume jokių OTPM/TPM limitų
+    dalys = [cells[1:108], cells[108:215], cells[215:]]
 
     for idx, dalis in enumerate(dalys):
         if not dalis:
             continue
         tekstas = "\n".join(dalis)
         prompt = (
-            "Iš pateiktos Lietuvos teritorijų planavimo registro (TPDRIS) lentelės ištrauk naujausius projektus. "
-            "Grąžink TIK JSON objektą su raktu 'projects' (masyvas). Laukai kiekvienam objektui:\n"
+            "Iš pateiktos Lietuvos teritorijų planavimo registro (TPDRIS) lentelės ištrauk visus projektus. "
+            "Grąžink TIK validų JSON objektą su raktu 'projects' (masyvas). Laukai kiekvienam objektui:\n"
             "- 'code': dokumento numeris (pvz. 'K-VT-52-26-1883')\n"
             "- 'title': aiškus objekto pavadinimas lietuvių kalba\n"
             "- 'municipality': savivaldybė (pvz. 'Vilniaus m. sav.', 'Vilniaus r. sav.', 'Kauno m. sav.', 'Telšių r. sav.' ir pan.)\n"
@@ -77,8 +87,8 @@ def analizuoti_su_di(cells):
             "- 'category': viena iš: 'Daugiabučiai ir kvartalai', 'Komerciniai ir pramoniniai', 'Keliai ir infrastruktūra', 'Sklypų planavimas'\n"
             "- 'stage': etapas ir būsena (pvz. 'Parengiamasis etapas • Vykstantis')\n"
             "- 'date': data YYYY-MM-DD\n"
-            "- 'summary': 2 aiškūs sakiniai gyventojui, kas čia planuojama.\n\n"
-            f"Duomenys:\n{tekstas[:3200]}"
+            "- 'summary': 1-2 trumpi sakiniai gyventojui, kas čia planuojama.\n\n"
+            f"Duomenys:\n{tekstas[:2200]}"
         )
 
         try:
@@ -104,11 +114,9 @@ def analizuoti_su_di(cells):
         except Exception as e:
             print(f"Klaida jungiantis prie Groq (dalis {idx + 1}):", e)
 
-        if idx == 0:
+        if idx < 2:
             time.sleep(15)
 
-    # Surūšiuojame nuo naujausios datos į senesnę
-    visi_projektai.sort(key=lambda x: x.get("date", ""), reverse=True)
     return visi_projektai
 
 def main():
@@ -122,7 +130,6 @@ def main():
         print("DI negrąžino rezultatų.")
         return
 
-    # Nuskaitome jau esamą projects.json istoriją, kad neprarastume ankstesnių projektų
     esami_pagal_koda = {}
     if os.path.exists("projects.json"):
         try:
@@ -134,7 +141,6 @@ def main():
         except Exception as e:
             print("Nepavyko perskaityti seno projects.json:", e)
 
-    # Atnaujiname arba pridedame naujus projektus
     for p in nauji_projects:
         if p.get("code"):
             esami_pagal_koda[p["code"]] = p
