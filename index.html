@@ -4,28 +4,19 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kas statoma šalia manęs? | Planuojamos statybos ir projektai Lietuvoje</title>
-    <meta name="description" content="Kasdien atnaujinamas visos Lietuvos planuojamų statybų, daugiabučių, prekybos centrų ir teritorijų planavimo radaras (TPDRIS ir Infostatyba).">
-    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Puslapio antraštė, filtras, kategorijų mygtukai ir SEO sekcijos (pilną kodą rasite GitHub saugykloje) -->
-    <header class="header">
-        <div class="container header-inner">
-            <div class="logo">🏗️ Kas <span class="green">statoma</span> <span class="orange">Lietuvoje?</span></div>
-            <div class="update-badge" id="last-updated">Kraunama...</div>
-        </div>
+    <header>
+        <h1>🏗️ Kas statoma Lietuvoje?</h1>
     </header>
-    <main class="container">
-        <section class="hero-box">
-            <h1 class="hero-title">Sužinokite, kas planuojama jūsų kaimynystėje</h1>
-            <p class="hero-sub">Automatiškai sekame valstybinius registrus (TPDRIS ir Infostatyba) visose 60 Lietuvos savivaldybių...</p>
-            <div class="filters-grid">
-                <select id="municipality-filter" class="filter-select">
-                    <option value="ALL">🇱🇹 Visos Lietuvos savivaldybės</option>
-                </select>
-                <input type="text" id="search-input" class="filter-input" placeholder="🔍 Ieškoti pagal gatvę, mikrorajoną...">
-            </div>
+    <main>
+        <section>
+            <h1>Sužinokite, kas planuojama jūsų kaimynystėje</h1>
+            <p>Automatiškai sekame valstybinius registrus visose Lietuvos savivaldybėse.</p>
         </section>
+    </main>
+</body>
+</html>
         <div class="category-tabs" id="category-tabs">
             <button class="cat-btn active" data-cat="ALL">Visi objektai</button>
             <button class="cat-btn" data-cat="Daugiabučiai ir kvartalai">🏢 Daugiabučiai ir kvartalai</button>
@@ -33,11 +24,35 @@
             <button class="cat-btn" data-cat="Keliai ir infrastruktūra">🛣️ Keliai ir infrastruktūra</button>
             <button class="cat-btn" data-cat="Sklypų planavimas">📐 Sklypų planavimas</button>
         </div>
+
         <div class="stats-line" id="stats-line">Rodomi naujausi projektai...</div>
+
         <div class="projects-grid" id="projects-grid"></div>
+
+        <section class="seo-section">
+            <h3 class="seo-title">🏗️ Planuojamos statybos pagal objekto paskirtį:</h3>
+            <div class="seo-links-wrap">
+                <!-- SEO_KAT_START -->
+                <!-- SEO_KAT_END -->
+            </div>
+        </section>
+
+        <section class="seo-section" style="margin-bottom: 40px;">
+            <h3 class="seo-title">📍 Planuojamos statybos pagal savivaldybę:</h3>
+            <div class="seo-links-wrap">
+                <!-- SEO_SAV_START -->
+                <!-- SEO_SAV_END -->
+            </div>
+        </section>
     </main>
 
-       <script>
+    <footer class="footer">
+        <div class="container">
+            <p>Duomenų šaltiniai: Valstybinis teritorijų planavimo dokumentų registras (<a href="https://planuojustatau.lt" target="_blank" rel="noopener">TPDRIS</a>) ir IS <a href="https://planuojustatau.lt" target="_blank" rel="noopener">Infostatyba</a>.</p>
+            <p style="margin-top: 8px;">Taip pat sekite: <a href="https://benzinas-lt.vercel.app/" target="_blank" rel="noopener">Kuro kainos Lietuvoje</a> • <a href="https://ev-kainos-lt.vercel.app/" target="_blank" rel="noopener">EV įkrovimo kainos</a></p>
+        </div>
+    </footer>
+        <script>
         let allProjects = [];
         let selectedCategory = 'ALL';
 
@@ -50,7 +65,7 @@
                 populateMunicipalities();
                 renderProjects();
             } catch (e) {
-                document.getElementById('projects-grid').innerHTML = '<p style="color:#94a3b8;">Nepavyko užkrauti projektų duomenų.</p>';
+                document.getElementById('projects-grid').innerHTML = '<p style="color:#cbd5e1;">Nepavyko užkrauti projektų duomenų.</p>';
             }
         }
 
@@ -66,27 +81,49 @@
         }
 
         function buildCleanMapUrl(p) {
-            let addr = (p.address || '').replace(/\.\.\./g, '').replace(/žemės sklyp[oųa]s?/gi, '').trim();
-            let muni = (p.municipality || '').replace('Kitos Lietuvos savivaldybės', '').replace('m. sav.', '').replace('r. sav.', '').replace('sav.', '').trim();
+            let addr = (p.address || '')
+                .replace(/\.\.\./g, '')
+                .replace(/žemės sklyp[oųa]s?/gi, '')
+                .replace(/kad\.?\s*nr\.?[\s\d\-\:]+/gi, '')
+                .replace(/teritorij[a-ž]+/gi, '')
+                .replace(/\s+/g, ' ')
+                .trim();
+
+            let muni = (p.municipality || '')
+                .replace('Kitos Lietuvos savivaldybės', '')
+                .replace('m. sav.', '')
+                .replace('r. sav.', '')
+                .replace('sav.', '')
+                .trim();
+
             let queryParts = [];
-            if (addr && addr.length > 2) queryParts.push(addr);
-            if (muni && !addr.toLowerCase().includes(muni.toLowerCase().slice(0, 5))) queryParts.push(muni);
+            if (addr && addr.length > 3) queryParts.push(addr);
+            if (muni && (!addr || !addr.toLowerCase().includes(muni.toLowerCase().slice(0, 5)))) {
+                queryParts.push(muni);
+            }
+
+            if (queryParts.length === 0) {
+                return 'https://planuojustatau.lt';
+            }
+
             queryParts.push('Lietuva');
             return 'https://google.com' + encodeURIComponent(queryParts.join(', '));
         }
 
         function openRegistryAndCopy(code, source, btnEl) {
-            if (navigator.clipboard && code) navigator.clipboard.writeText(code).catch(() => {});
+            if (navigator.clipboard && code) {
+                navigator.clipboard.writeText(code).catch(() => {});
+            }
             const origText = btnEl.textContent;
             btnEl.textContent = `✅ Kodas ${code} nukopijuotas!`;
-            setTimeout(() => { btnEl.textContent = origText; }, 3500);
+            setTimeout(() => { btnEl.textContent = origText; }, 4000);
+
             const url = (source === 'Infostatyba')
                 ? 'https://planuojustatau.lt'
                 : 'https://planuojustatau.lt';
             window.open(url, '_blank', 'noopener');
         }
-
-        function renderProjects() {
+                function renderProjects() {
             const muni = document.getElementById('municipality-filter').value;
             const query = document.getElementById('search-input').value.toLowerCase().trim();
 
@@ -101,7 +138,7 @@
             document.getElementById('stats-line').textContent = `Rasta projektų: ${filtered.length}`;
             const grid = document.getElementById('projects-grid');
             if (filtered.length === 0) {
-                grid.innerHTML = '<p style="color: #94a3b8; padding: 20px;">Pagal pasirinktus filtrus projektų nerasta.</p>';
+                grid.innerHTML = '<p style="color: #cbd5e1; padding: 20px;">Pagal pasirinktus filtrus projektų nerasta.</p>';
                 return;
             }
 
