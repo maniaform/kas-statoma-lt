@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 18:30",
-  "total_count": 70,
+  "updated_at": "2026-11-29 18:40",
+  "total_count": 74,
   "projects": [
     {
       "code": "S-VT-41-26-1830",
@@ -21,6 +21,16 @@
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-27",
       "summary": "Planuojamas Pilaitės rajono šiaurinės dalies detalusis planas. Projektas vykdomas."
+    },
+    {
+      "code": "14315",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 6655/0002:274, Panevės",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 6655/0002:274, Panevės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-26 10:40",
+      "source": "TPDRIS",
+      "category": "Sklypų planavimas"
     },
     {
       "code": "S-VT-78-26-1829",
@@ -143,6 +153,26 @@
       "valid": true
     },
     {
+      "code": "14314",
+      "title": "Žvėrybos savivaldybės Jokūbiškų I detalės žemės sklypos ir kadros Nr. 4232/0001:480, Jokūbiškų I",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 4232/0001:480, Jokūbiškų I",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 17:29",
+      "source": "TPDRIS",
+      "category": "Sklypų planavimas"
+    },
+    {
+      "code": "14316",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 4232/0001:480, Jokščiai",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 4232/0001:480, Jokščiai",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 17:29",
+      "source": "TPDRIS",
+      "category": "Sklypų planavimas"
+    },
+    {
       "code": "K-VT-29-26-1862",
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2931/0000:290",
       "municipality": "Vilniaus m. sav.",
@@ -171,6 +201,16 @@
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 15:43",
       "valid": true
+    },
+    {
+      "code": "14317",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 6655/0002:274, Šiaurė",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 6655/0002:274, Šiaurė",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 14:30",
+      "source": "TPDRIS",
+      "category": "Sklypų planavimas"
     },
     {
       "code": "K-VT-27-26-1859",
@@ -632,13 +672,12 @@
     },
     {
       "code": "14286",
-      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas",
-      "municipality": "Kauno r. sav.",
-      "address": "Vilniaus plėtros žemėtvarkos projektas",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav., Šeškės k., Vilniaus raj.",
       "category": "Sklypų planavimas",
-      "stage": "Parengiamasis etapas",
-      "start_date": "2026-11-27",
-      "status": "Ne",
+      "stage": "Parengiamasis",
+      "start_date": "2026-11-25 09:06",
       "source": "TPDRIS"
     },
     {
@@ -679,46 +718,42 @@
     },
     {
       "code": "14302",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
-      "municipality": "Kitos Lietuvos savivaldybės",
-      "address": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav., Šeškės k., Vilniaus raj.",
       "category": "Sklypų planavimas",
-      "stage": "Parengiamasis etapas",
-      "start_date": "2026-11-25",
-      "status": "Ne",
+      "stage": "Parengiamasis",
+      "start_date": "2026-11-25 09:06",
       "source": "TPDRIS"
     },
     {
       "code": "14303",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
-      "municipality": "Kitos Lietuvos savivaldybės",
-      "address": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav., Šeškės k., Kaunos r. sav.",
       "category": "Sklypų planavimas",
-      "stage": "Parengiamasis etapas",
-      "start_date": "2026-11-25",
-      "status": "Ne",
+      "stage": "Parengiamasis",
+      "start_date": "2026-11-25 09:06",
       "source": "TPDRIS"
     },
     {
       "code": "14304",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
-      "municipality": "Kitos Lietuvos savivaldybės",
-      "address": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav., Šeškės k., Vilniaus r. sav.",
       "category": "Sklypų planavimas",
-      "stage": "Parengiamasis etapas",
-      "start_date": "2026-11-25",
-      "status": "Ne",
+      "stage": "Parengiamasis",
+      "start_date": "2026-11-25 09:06",
       "source": "TPDRIS"
     },
     {
       "code": "14305",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
-      "municipality": "Kitos Lietuvos savivaldybės",
-      "address": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 78)",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav., Šeškės k., Kauno r. sav.",
       "category": "Sklypų planavimas",
-      "stage": "Parengiamasis etapas",
-      "start_date": "2026-11-25",
-      "status": "Ne",
+      "stage": "Parengiamasis",
+      "start_date": "2026-11-25 09:06",
       "source": "TPDRIS"
     }
   ]
