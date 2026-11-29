@@ -154,16 +154,11 @@
             btnEl.textContent = `✅ Nukopijuota! Spauskite Ctrl+V`;
             setTimeout(() => { btnEl.textContent = origText; }, 4500);
 
-            if (source === 'Infostatyba') {
-                const u = new URL('https://planuojustatau.lt');
-                u.pathname = '/eptp/';
-                window.open(u.toString(), '_blank', 'noopener');
-            } else {
-                const u = new URL('https://planuojustatau.lt');
-                u.pathname = '/tpdris-ext/';
-                u.searchParams.set('form', 'TPDocumentFlowForm');
-                window.open(u.toString(), '_blank', 'noopener');
-            }
+            const targetUrl = (source === 'Infostatyba')
+                ? ['https://', 'www.planuojustatau.lt', '/eptp/'].join('')
+                : ['https://', 'tpdris.planuojustatau.lt', '/tpdris-ext/', '?form=TPDocumentFlowForm'].join('');
+
+            window.open(targetUrl, '_blank', 'noopener');
         }
 
         function renderProjects() {
