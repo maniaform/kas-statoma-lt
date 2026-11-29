@@ -54,7 +54,6 @@ def gauti_detalius_duomenis():
             cells = [c.strip() for c in page.locator("vaadin-grid-cell-content").all_inner_texts() if c.strip()]
             tpdris_sarasas = "\n".join(cells)
 
-            # Ištraukiame naujausių dokumentų kodus ir atidarome po vieną kortelę
             kodai = []
             for c in cells:
                 if any(pref in c for pref in ["-VT-", "-PD-", "-BP-", "-SP-"]) and len(c) < 25 and c not in kodai:
@@ -125,20 +124,19 @@ def kviesti_groq(modelis, prompt):
         print("Klaida jungiantis prie Groq:", e)
     return []
 
-def analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas):
+def analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas, modelis):
     if not GROQ_API_KEY:
         print("ĮSPĖJIMAS: Nerastas GROQ_API_KEY!")
         return []
 
-    modelis = gauti_aktyvu_groq_modeli()
     visi_projektai = []
 
     instrukcija = (
         "Grąžink TIK validų JSON objektą su raktu 'projects' (masyvas). Kiekvienas elementas PRIVALO būti JSON objektas su šiais laukais:\n"
         "- 'code': dokumento ar projekto numeris\n"
-        "- 'title': pilnas, aiškus objekto pavadinimas lietuvių kalba\n"
+        "- 'title': trumpas, aiškus objekto esmės pavadinimas lietuvių kalba BE kadastrinio numerio ir BE savivaldybės dubliavimo (gali būti išskirtinė detalė, pvz. 'prie Neries')\n"
         "- 'municipality': savivaldybė (pvz. 'Vilniaus m. sav.', 'Kauno m. sav.')\n"
-        "- 'address': tikslus adresas, gatvė, kaimas ar mikrorajonas\n"
+        "- 'address': tikslus adresas, gatvė, kaimas ar mikrorajonas ir kadastrinis numeris (jei yra)\n"
         "- 'category': viena iš: 'Daugiabučiai ir kvartalai', 'Komerciniai ir pramoniniai', 'Keliai ir infrastruktūra', 'Sklypų planavimas'\n"
         "- 'stage': etapas ir būsena\n"
         "- 'date': data YYYY-MM-DD\n"
@@ -146,7 +144,6 @@ def analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas):
         "- 'details': išsami struktūrizuota santrauka iššokančiam langui (6–8 sakiniai: nurodyk tikslų dokumento kodą, planavimo tikslus, galimus institucijų reikalavimus ar derinimų eigą, svarbias datas bei ką tai reiškia vietos gyventojams).\n\n"
     )
 
-    # Apdorojame detalias korteles po 3 vnt., kad tilptų į limitus
     if tpdris_korteles:
         for i in range(0, min(len(tpdris_korteles), 9), 3):
             blokas = "\n---\n".join(tpdris_korteles[i:i+3])[:2600]
@@ -172,15 +169,50 @@ def analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas):
             x["source"] = "Infostatyba"
         visi_projektai.extend(tvarkingi_is)
         print(f"Infostatyba: ištraukta {len(tvarkingi_is)} projektų")
+        time.sleep(22)
 
     return visi_projektai
 
+def praturtinti_esamus(visi_projektai, modelis):
+    truksta = [p for p in visi_projektai if len((p.get("summary") or "").strip()) < 180 or not p.get("details")]
+    if not truksta:
+        return visi_projektai
+
+    print(f"Rasta {len(truksta)} projektų su trumpais aprašymais. Praturtiname pirmus 10...")
+    pagal_koda = {p["code"]: p for p in visi_projektai if p.get("code")}
+
+    for i in range(0, min(len(truksta), 10), 5):
+        grupe = truksta[i:i+5]
+        prompt = (
+            "Atnaujink pateiktus Lietuvos statybų/planavimo projektus. Grąžink TIK JSON su raktu 'projects' (masyvas). "
+            "Kiekvienam objektui grąžink:\n"
+            "- 'code': tas pats dokumento kodas\n"
+            "- 'title': trumpas, aiškus objekto esmės pavadinimas BE kadastrinio numerio ir BE savivaldybės dubliavimo (pvz. 'Daugiabučio gyvenamojo namo statyba prie Neries')\n"
+            "- 'address': tikslus adresas ir kadastrinis numeris (jei yra)\n"
+            "- 'summary': išsamus 4–5 sakinių aprašymas gyventojui, kas tiksliai planuojama, kokia paskirtis ir ką tai reiškia aplinkiniams\n"
+            "- 'details': išsami 6–8 sakinių detalios kortelės santrauka su visomis žinomomis detalėmis, etapu ir procedūromis.\n\n"
+            f"Projektai:\n{json.dumps(grupe, ensure_ascii=False)}"
+        )
+        atnaujinti = kviesti_groq(modelis, prompt)
+        for item in atnaujinti:
+            if isinstance(item, dict) and item.get("code") in pagal_koda:
+                k = item["code"]
+                if item.get("title"):
+                    pagal_koda[k]["title"] = item["title"]
+                if item.get("address"):
+                    pagal_koda[k]["address"] = item["address"]
+                if item.get("summary"):
+                    pagal_koda[k]["summary"] = item["summary"]
+                if item.get("details"):
+                    pagal_koda[k]["details"] = item["details"]
+        time.sleep(22)
+
+    return list(pagal_koda.values())
+
 def main():
+    modelis = gauti_aktyvu_groq_modeli()
     tpdris_korteles, tpdris_sarasas, infostatyba_tekstas = gauti_detalius_duomenis()
-    nauji_projects = analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas)
-    if not nauji_projects:
-        print("DI negrąžino rezultatų.")
-        return
+    nauji_projects = analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas, modelis)
 
     esami_pagal_koda = {}
     if os.path.exists("projects.json"):
@@ -198,6 +230,11 @@ def main():
             esami_pagal_koda[p["code"]] = p
 
     visi_projektai = list(esami_pagal_koda.values())
+    if not visi_projektai:
+        print("Nepavyko surinkti jokių projektų.")
+        return
+
+    visi_projektai = praturtinti_esamus(visi_projektai, modelis)
     visi_projektai.sort(key=lambda x: x.get("date", ""), reverse=True)
 
     output = {
@@ -212,3 +249,4 @@ def main():
 
 if __name__ == "__main__":
     main()
+    
