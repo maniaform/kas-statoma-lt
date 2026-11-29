@@ -3,7 +3,7 @@ import re
 import json
 from datetime import datetime
 
-BASE_URL = "https://kas-statoma-lt-mu.vercel.app/"
+BASE_URL = "https://vercel.app"
 
 def slugify(text):
     lt_map = str.maketrans("ąčęėįšųūžĄČĘĖĮŠŲŪŽ", "aceeisuuzACEEISUUZ")
@@ -40,9 +40,9 @@ def generuoti_seo():
             f'<a href="{failas}" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">{sav} ({len(sarasas)})</a>'
         )
 
-        # Unikali duomenų santrauka kiekvienam puslapiui (kad Google greičiau indeksuotų)
         kategorijos = list({x.get("category", "Planavimas") for x in sarasas})
-        naujausia_data = sarasas[0].get("date", today_iso)
+        pirmas_irasas = next(iter(sarasas), {})
+        naujausia_data = pirmas_irasas.get("date", today_iso)
         santrauka_tekst = (
             f"Šiame puslapyje pateikiami naujausi valstybinio registro (TPDRIS) teritorijų planavimo ir statybų projektai vietovėje <strong>{sav}</strong>. "
             f"Šiuo metu duomenų bazėje užfiksuota <strong>{len(sarasas)}</strong> akt. projektų (naujausias įrašas: {naujausia_data}), "
@@ -107,7 +107,6 @@ def generuoti_seo():
         with open(failas, "w", encoding="utf-8") as f:
             f.write(html)
 
-    # Įrašome nuorodas į pagrindinį index.html
     if os.path.exists("index.html"):
         with open("index.html", "r", encoding="utf-8") as f:
             idx_html = f.read()
@@ -117,7 +116,6 @@ def generuoti_seo():
             with open("index.html", "w", encoding="utf-8") as f:
                 f.write(idx_html)
 
-    # Generuojame sitemap.xml ir robots.txt
     xml_items = "\n".join([f"  <url><loc>{u}</loc><lastmod>{today_iso}</lastmod></url>" for u in sitemap_urls])
     with open("sitemap.xml", "w", encoding="utf-8") as f:
         f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://sitemaps.org">\n{xml_items}\n</urlset>')
