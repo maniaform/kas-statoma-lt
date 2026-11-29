@@ -82,7 +82,8 @@ def kviesti_groq(modelis, prompt):
             json={
                 "model": modelis,
                 "messages": [{"role": "user", "content": prompt}],
-                "temperature": 0.1
+                "temperature": 0.1,
+                "response_format": {"type": "json_object"}
             },
             timeout=45
         )
