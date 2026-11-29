@@ -79,7 +79,7 @@ def gauti_duomenis_is_saltiniu():
         browser.close()
 
     return tpdris_cells, infostatyba_tekstas
-    def kviesti_groq(modelis, prompt):
+def kviesti_groq(modelis, prompt):
     try:
         r = requests.post(
             f"{GROQ_BASE}/chat/completions",
@@ -95,7 +95,8 @@ def gauti_duomenis_is_saltiniu():
             data = r.json()
             choices = data.get("choices") or []
             if choices:
-                content = choices[0].get("message", {}).get("content", "")
+                pirmas = next(iter(choices), {})
+                content = pirmas.get("message", {}).get("content", "")
                 start = content.find("{")
                 end = content.rfind("}") + 1
                 if start != -1 and end > start:
@@ -106,7 +107,7 @@ def gauti_duomenis_is_saltiniu():
     except Exception as e:
         print("Klaida jungiantis prie Groq:", e)
     return []
-
+    
 def analizuoti_su_di(tpdris_cells, infostatyba_tekstas):
     if not GROQ_API_KEY:
         print("ĮSPĖJIMAS: Nerastas GROQ_API_KEY!")
