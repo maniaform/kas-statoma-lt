@@ -104,8 +104,11 @@ def slugify(text):
 def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at):
     korteles = []
     for p in sarasas:
-        map_q = quote(f"{p.get('address', '')}, {p.get('municipality', '')}, Lietuva")
-        map_url = f"https://google.com{map_q}"
+        raw_loc = p.get("address") or p.get("title") or ""
+        clean_loc = re.sub(r"(\.\.\.|žemės sklyp[oųa]s?|detaliojo plano.*|projektiniai pasiūlymai.*)", " ", raw_loc, flags=re.IGNORECASE).strip()
+        muni_clean = (p.get("municipality") or "").replace("Kitos Lietuvos savivaldybės", "").replace("m. sav.", "").replace("r. sav.", "rajonas").strip()
+        q_str = ", ".join([x for x in [clean_loc[:80], muni_clean, "Lietuva"] if x])
+        map_url = f"https://google.com{quote(q_str)}"
         tpdris_url = "https://planuojustatau.lt"
         kat_pav = normalizuoti_kategorija(p.get("category"))
 
