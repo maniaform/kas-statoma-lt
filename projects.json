@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 18:40",
-  "total_count": 74,
+  "updated_at": "2026-11-29 18:46",
+  "total_count": 78,
   "projects": [
     {
       "code": "S-VT-41-26-1830",
@@ -24,13 +24,43 @@
     },
     {
       "code": "14315",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 6655/0002:274, Panevės",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 6655/0002:274, Panevės",
       "municipality": "Kitos Lietuvos savivaldybės",
-      "address": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 6655/0002:274, Panevės",
-      "stage": "Parengiamasis etapas",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 6655/0002:274, Panevės",
+      "category": "Komerciniai ir pramoniniai",
+      "stage": "Parengiamasis",
       "date": "2026-11-26 10:40",
-      "source": "TPDRIS",
-      "category": "Sklypų planavimas"
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14316",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Šilutės",
+      "municipality": "Šilutės r. sav.",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Šilutės",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis",
+      "date": "2026-11-26 10:40",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14317",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 6655/0002:274, Panevės",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 6655/0002:274, Panevės",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis",
+      "date": "2026-11-26 10:40",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14318",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Panevės",
+      "municipality": "Kitos Lietuvos savivaldybės",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Panevės",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis",
+      "date": "2026-11-26 10:40",
+      "source": "TPDRIS"
     },
     {
       "code": "S-VT-78-26-1829",
@@ -154,23 +184,13 @@
     },
     {
       "code": "14314",
-      "title": "Žvėrybos savivaldybės Jokūbiškų I detalės žemės sklypos ir kadros Nr. 4232/0001:480, Jokūbiškų I",
-      "municipality": "Kitos Lietuvos savivaldybės",
-      "address": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 4232/0001:480, Jokūbiškų I",
-      "stage": "Parengiamasis etapas",
-      "date": "2026-11-25 17:29",
-      "source": "TPDRIS",
-      "category": "Sklypų planavimas"
-    },
-    {
-      "code": "14316",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 4232/0001:480, Jokščiai",
-      "municipality": "Kitos Lietuvos savivaldybės",
-      "address": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 4232/0001:480, Jokščiai",
-      "stage": "Parengiamasis etapas",
-      "date": "2026-11-25 17:29",
-      "source": "TPDRIS",
-      "category": "Sklypų planavimas"
+      "title": "Žvėrybos savivaldybės Jokūbiškų I detaliojo plano sprendimas",
+      "municipality": "Šilutės r. sav.",
+      "address": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Šilutės",
+      "category": "Komerciniai ir pramoniniai",
+      "stage": "Parengiamasis",
+      "date": "2026-11-25 17:11",
+      "source": "TPDRIS"
     },
     {
       "code": "K-VT-29-26-1862",
@@ -201,16 +221,6 @@
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 15:43",
       "valid": true
-    },
-    {
-      "code": "14317",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 6655/0002:274, Šiaurė",
-      "municipality": "Kitos Lietuvos savivaldybės",
-      "address": "Žemės ūkio paskirties žemės sklypo, kadro Nr. 6655/0002:274, Šiaurė",
-      "stage": "Parengiamasis etapas",
-      "date": "2026-11-25 14:30",
-      "source": "TPDRIS",
-      "category": "Sklypų planavimas"
     },
     {
       "code": "K-VT-27-26-1859",
@@ -672,12 +682,13 @@
     },
     {
       "code": "14286",
-      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52)",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Šeškės k., Vilniaus raj.",
+      "address": "Vilniaus m. sav., Šiaurės raj. sav., Šiaurės raj. sav.",
       "category": "Sklypų planavimas",
-      "stage": "Parengiamasis",
+      "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
+      "summary": "Parengiamasis etapas",
       "source": "TPDRIS"
     },
     {
@@ -754,6 +765,39 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis",
       "start_date": "2026-11-25 09:06",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14292",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52)",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav., Šiaurės raj. sav., Šiaurės raj. sav.",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "summary": "Parengiamasis etapas",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14293",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52)",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav., Šiaurės raj. sav., Šiaurės raj. sav.",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "summary": "Parengiamasis etapas",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "14294",
+      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52)",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav., Šiaurės raj. sav., Šiaurės raj. sav.",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "summary": "Parengiamasis etapas",
       "source": "TPDRIS"
     }
   ]
