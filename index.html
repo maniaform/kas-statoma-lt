@@ -106,14 +106,46 @@
         }
 
         function buildCleanMapUrl(p) {
-            let addr = (p.address || '').replace(/\.\.\./g, '').replace(/žemės sklyp[oųa]s?/gi, '').replace(/kad\.?\s*nr\.?[\s\d\-\:]+/gi, '').replace(/\s+/g, ' ').trim();
-            let muni = (p.municipality || '').replace('Kitos Lietuvos savivaldybės', '').replace('m. sav.', '').replace('r. sav.', '').replace('sav.', '').trim();
-            let parts = [];
-            if (addr && addr.length > 3) parts.push(addr);
-            if (muni && (!addr || !addr.toLowerCase().includes(muni.toLowerCase().slice(0, 5)))) parts.push(muni);
-            if (parts.length === 0) return 'https://planuojustatau.lt';
-            parts.push('Lietuva');
-            return 'https://google.com' + encodeURIComponent(parts.join(', '));
+            let rawLoc = (p.address && p.address.length > 3 && !p.address.toLowerCase().includes('nenurodyt'))
+                ? p.address
+                : (p.title || '');
+
+            let cleanLoc = rawLoc
+                .replace(/\.\.\./g, ' ')
+                .replace(/žemės sklyp[oųa]s?/gi, ' ')
+                .replace(/kad\.?\s*nr\.?[\s\d\-\:\/]+/gi, ' ')
+                .replace(/detaliojo plano.*/gi, ' ')
+                .replace(/teritorij[a-ž]+/gi, ' ')
+                .replace(/projektiniai pasiūlymai.*/gi, ' ')
+                .replace(/statybos.*/gi, ' ')
+                .replace(/rekonstravimo.*/gi, ' ')
+                .replace(/[,;]+/g, ' ')
+                .replace(/\s+/g, ' ')
+                .trim();
+
+            let muni = (p.municipality || '')
+                .replace('Kitos Lietuvos savivaldybės', '')
+                .replace('Vilniaus m. sav.', 'Vilnius')
+                .replace('Kauno m. sav.', 'Kaunas')
+                .replace('Klaipėdos m. sav.', 'Klaipėda')
+                .replace('Šiaulių m. sav.', 'Šiauliai')
+                .replace('Panevėžio m. sav.', 'Panevėžys')
+                .replace('Alytaus m. sav.', 'Alytus')
+                .replace('Palangos m. sav.', 'Palanga')
+                .replace('r. sav.', 'rajonas')
+                .replace('sav.', '')
+                .trim();
+
+            let queryParts = [];
+            if (cleanLoc.length > 3) {
+                queryParts.push(cleanLoc.slice(0, 80));
+            }
+            if (muni && (!cleanLoc || !cleanLoc.toLowerCase().includes(muni.toLowerCase().slice(0, 5)))) {
+                queryParts.push(muni);
+            }
+            queryParts.push('Lietuva');
+
+            return 'https://google.com' + encodeURIComponent(queryParts.join(', '));
         }
 
         function openRegistryAndCopy(code, source, btnEl) {
