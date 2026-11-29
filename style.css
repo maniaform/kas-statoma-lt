@@ -1,17 +1,16 @@
 @import url('https://googleapis.com');
 
 :root {
-    --bg-page: #f1f5f9;
-    --bg-card: #ffffff;
-    --bg-dark: #0f172a;
-    --text-main: #0f172a;
-    --text-muted: #475569;
-    --border-light: #cbd5e1;
-    --accent-amber: #f59e0b;
-    --accent-blue: #2563eb;
-    --accent-emerald: #10b981;
-    --shadow-sm: 0 2px 6px -1px rgba(15, 23, 42, 0.06);
-    --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+    --bg-page: #0b0f17;
+    --bg-card: #131a26;
+    --bg-card-hover: #182130;
+    --bg-header: #080b11;
+    --text-main: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border-dark: #232f42;
+    --accent-orange: #f97316;
+    --accent-green: #10b981;
+    --shadow-md: 0 12px 28px -6px rgba(0, 0, 0, 0.45);
 }
 
 * {
@@ -36,10 +35,10 @@ body {
 
 /* --- VIRŠUTINĖ JUOSTA --- */
 .header {
-    background: var(--bg-dark);
+    background: var(--bg-header);
     color: #ffffff;
     padding: 18px 0;
-    border-bottom: 3px solid var(--accent-amber);
+    border-bottom: 2px solid var(--accent-green);
     position: sticky;
     top: 0;
     z-index: 50;
@@ -60,25 +59,26 @@ body {
     display: flex;
     align-items: center;
     gap: 10px;
+    color: #ffffff;
 }
 
-.logo span {
-    color: var(--accent-amber);
-}
+.logo span.green { color: var(--accent-green); }
+.logo span.orange { color: var(--accent-orange); }
 
 .update-badge {
     font-size: 0.78rem;
     color: #cbd5e1;
-    background: #1e293b;
+    background: #131a26;
     padding: 6px 14px;
     border-radius: 99px;
-    border: 1px solid #334155;
+    border: 1px solid var(--border-dark);
 }
 
 /* --- HERO IR PAIEŠKOS JUOSTA --- */
 .hero-box {
-    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-    color: #ffffff;
+    background: linear-gradient(135deg, #131a26 0%, #0f1722 100%);
+    border: 1px solid var(--border-dark);
+    border-left: 4px solid var(--accent-orange);
     border-radius: 18px;
     padding: 28px;
     margin: 24px 0;
@@ -90,12 +90,13 @@ body {
     font-weight: 800;
     letter-spacing: -0.02em;
     margin-bottom: 8px;
+    color: #ffffff;
 }
 
 .hero-sub {
-    color: #94a3b8;
+    color: var(--text-muted);
     font-size: 0.95rem;
-    max-width: 720px;
+    max-width: 760px;
     margin-bottom: 20px;
 }
 
@@ -113,8 +114,8 @@ body {
     width: 100%;
     padding: 12px 16px;
     border-radius: 10px;
-    border: 1px solid #334155;
-    background: #0f172a;
+    border: 1px solid var(--border-dark);
+    background: #0b0f17;
     color: #ffffff;
     font-size: 0.94rem;
     font-weight: 500;
@@ -123,7 +124,7 @@ body {
 .filter-input::placeholder { color: #64748b; }
 .filter-input:focus, .filter-select:focus {
     outline: none;
-    border-color: var(--accent-amber);
+    border-color: var(--accent-green);
 }
 
 /* --- KATEGORIJŲ MYGTUKAI --- */
@@ -136,7 +137,7 @@ body {
 
 .cat-btn {
     background: var(--bg-card);
-    border: 1px solid var(--border-light);
+    border: 1px solid var(--border-dark);
     color: var(--text-muted);
     padding: 8px 16px;
     border-radius: 99px;
@@ -147,21 +148,21 @@ body {
 }
 
 .cat-btn:hover {
-    border-color: var(--text-main);
-    color: var(--text-main);
+    border-color: var(--accent-orange);
+    color: #ffffff;
 }
 
 .cat-btn.active {
-    background: var(--bg-dark);
-    color: #ffffff;
-    border-color: var(--bg-dark);
+    background: var(--accent-green);
+    color: #06281e;
+    border-color: var(--accent-green);
 }
 
 /* --- PROJEKTŲ KORTELĖS --- */
 .stats-line {
     font-size: 0.88rem;
     font-weight: 600;
-    color: var(--text-muted);
+    color: var(--accent-green);
     margin-bottom: 16px;
 }
 
@@ -174,19 +175,20 @@ body {
 
 .project-card {
     background: var(--bg-card);
-    border: 1px solid var(--border-light);
+    border: 1px solid var(--border-dark);
     border-radius: 16px;
     padding: 22px;
-    box-shadow: var(--shadow-sm);
+    box-shadow: var(--shadow-md);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    transition: transform 0.2s, box-shadow 0.2s;
+    transition: transform 0.2s, border-color 0.2s, background-color 0.2s;
 }
 
 .project-card:hover {
     transform: translateY(-3px);
-    box-shadow: var(--shadow-md);
+    background: var(--bg-card-hover);
+    border-color: var(--accent-orange);
 }
 
 .card-top {
@@ -202,51 +204,64 @@ body {
     font-weight: 800;
     padding: 4px 10px;
     border-radius: 6px;
-    background: #fef3c7;
-    color: #92400e;
+    background: rgba(249, 115, 22, 0.16);
+    color: #fb923c;
+    border: 1px solid rgba(249, 115, 22, 0.35);
 }
 
-.cat-badge.cat-apt { background: #dbeafe; color: #1e40af; }
-.cat-badge.cat-com { background: #ede9fe; color: #5b21b6; }
-.cat-badge.cat-road { background: #d1fae5; color: #065f46; }
+.cat-badge.cat-apt {
+    background: rgba(16, 185, 129, 0.16);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.35);
+}
 
 .code-badge {
     font-family: 'JetBrains Mono', monospace;
     font-size: 0.75rem;
     font-weight: 700;
-    color: var(--text-muted);
-    background: #f1f5f9;
+    color: #cbd5e1;
+    background: #0b0f17;
+    border: 1px solid var(--border-dark);
     padding: 3px 8px;
     border-radius: 6px;
 }
 
+.source-tag {
+    font-size: 0.7rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: var(--accent-green);
+    margin-bottom: 6px;
+}
+
 .project-title {
-    font-size: 1.08rem;
+    font-size: 1.06rem;
     font-weight: 800;
-    color: var(--text-main);
+    color: #ffffff;
     margin-bottom: 8px;
-    line-height: 1.35;
+    line-height: 1.38;
 }
 
 .project-loc {
     font-size: 0.85rem;
     font-weight: 600;
-    color: var(--accent-blue);
+    color: var(--accent-orange);
     margin-bottom: 12px;
 }
 
 .project-summary {
     font-size: 0.88rem;
-    color: var(--text-muted);
-    background: #f8fafc;
+    color: #cbd5e1;
+    background: #0b0f17;
     padding: 12px;
     border-radius: 10px;
-    border-left: 3px solid var(--accent-amber);
+    border-left: 3px solid var(--accent-green);
     margin-bottom: 16px;
 }
 
 .card-footer {
-    border-top: 1px solid #e2e8f0;
+    border-top: 1px solid var(--border-dark);
     padding-top: 12px;
     display: flex;
     flex-direction: column;
@@ -271,22 +286,78 @@ body {
     text-decoration: none;
     font-size: 0.8rem;
     font-weight: 700;
-    padding: 8px 10px;
+    padding: 9px 10px;
     border-radius: 8px;
-    background: #f1f5f9;
-    color: var(--text-main);
-    transition: background 0.2s;
+    background: rgba(249, 115, 22, 0.14);
+    color: #fb923c;
+    border: 1px solid rgba(249, 115, 22, 0.35);
+    cursor: pointer;
+    transition: all 0.2s;
 }
 
-.btn-link:hover { background: #e2e8f0; }
-.btn-map { background: #eff6ff; color: #1d4ed8; }
-.btn-map:hover { background: #dbeafe; }
+.btn-link:hover {
+    background: var(--accent-orange);
+    color: #ffffff;
+}
+
+.btn-map {
+    background: rgba(16, 185, 129, 0.14);
+    color: #34d399;
+    border: 1px solid rgba(16, 185, 129, 0.35);
+}
+
+.btn-map:hover {
+    background: var(--accent-green);
+    color: #06281e;
+}
+
+/* --- SEO NUORODŲ BLOKAI --- */
+.seo-section {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border-dark);
+}
+
+.seo-title {
+    font-size: 1rem;
+    font-weight: 800;
+    margin-bottom: 12px;
+    color: var(--text-muted);
+}
+
+.seo-links-wrap {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    font-size: 0.82rem;
+}
+
+.seo-links-wrap a {
+    padding: 6px 12px;
+    background: var(--bg-card);
+    border: 1px solid var(--border-dark);
+    border-radius: 8px;
+    text-decoration: none;
+    color: #e2e8f0;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.seo-links-wrap a:hover {
+    border-color: var(--accent-green);
+    color: var(--accent-green);
+}
 
 .footer {
-    background: var(--bg-dark);
-    color: #94a3b8;
+    background: var(--bg-header);
+    border-top: 1px solid var(--border-dark);
+    color: var(--text-muted);
     text-align: center;
     padding: 28px 20px;
     font-size: 0.84rem;
+    margin-top: 40px;
 }
-.footer a { color: var(--accent-amber); text-decoration: none; }
+
+.footer a {
+    color: var(--accent-orange);
+    text-decoration: none;
+}
