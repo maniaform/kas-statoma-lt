@@ -115,7 +115,7 @@ def analizuoti_su_di(cells):
             print(f"Klaida jungiantis prie Groq (dalis {idx + 1}):", e)
 
         if idx < 2:
-            time.sleep(15)
+            time.sleep(30)
 
     return visi_projektai
 
