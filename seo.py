@@ -3,7 +3,7 @@ import re
 import json
 from datetime import datetime
 
-BASE_URL = "https://vercel.app"
+BASE_URL = "https://kas-statoma-lt-mu.vercel.app/"
 
 def slugify(text):
     lt_map = str.maketrans("ąčęėįšųūžĄČĘĖĮŠŲŪŽ", "aceeisuuzACEEISUUZ")
