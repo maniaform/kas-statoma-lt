@@ -99,13 +99,14 @@ def analizuoti_su_di(cells):
                     "model": modelis,
                     "messages": [{"role": "user", "content": prompt}],
                     "temperature": 0.1,
-                    "response_format": {"type": "json_object"}
                 },
                 timeout=45
             )
             if r.ok:
                 content = r.json()["choices"][0]["message"]["content"]
-                parsed = json.loads(content)
+                start = content.find("{")
+                end = content.rfind("}") + 1
+                parsed = json.loads(content[start:end]) if start != -1 else {}
                 gauti = parsed.get("projects", [])
                 visi_projektai.extend(gauti)
                 print(f"Dalis {idx + 1}: DI ištraukė {len(gauti)} projektų")
