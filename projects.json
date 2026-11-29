@@ -87,7 +87,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4732/0000:470",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus m. sav. Vilniaus k. 4732/0000:470",
-      "category": "Komerciniai ir pramonės",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 17:30",
       "valid": true
@@ -97,7 +97,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 3931/0000:390",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus m. sav. Vilniaus k. 3931/0000:390",
-      "category": "Komerciniai ir pramonės",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 17:30",
       "valid": true
@@ -107,7 +107,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4442/0000:440",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus m. sav. Vilniaus k. 4442/0000:440",
-      "category": "Komerciniai ir pramonės",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 17:30",
       "valid": true
@@ -117,7 +117,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 222/0000:220",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus m. sav. Vilniaus k. 222/0000:220",
-      "category": "Komerciniai ir pramonės",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 17:30",
       "valid": true
@@ -127,7 +127,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 303/0000:30",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus m. sav. Vilniaus k. 303/0000:30",
-      "category": "Komerciniai ir pramonės",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 17:30",
       "valid": true
@@ -137,7 +137,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 432/0000:43",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus m. sav. Vilniaus k. 432/0000:43",
-      "category": "Komerciniai ir pramonės",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 17:30",
       "valid": true
@@ -147,7 +147,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2931/0000:290",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus m. sav. Vilniaus k. 2931/0000:290",
-      "category": "Komerciniai ir pramonės",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 17:00",
       "valid": true
@@ -157,7 +157,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4832/0000:480",
       "municipality": "Šiaurės m. sav.",
       "address": "Šiaurės m. sav. Šiaurės k. 4832/0000:480",
-      "category": "Komerciniai ir pramonės",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 16:50",
       "valid": true
@@ -167,7 +167,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 5032/0000:580",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus m. sav. Vilniaus k. 5032/0000:580",
-      "category": "Komerciniai ir pramonės",
+      "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 15:43",
       "valid": true
@@ -367,7 +367,7 @@
       "title": "Kauno rajono detaliojo plano koregavimas",
       "municipality": "Kauno rajono savivaldybė",
       "address": "Vilniaus m. sav., Žemės k., 1",
-      "category": "Detalized plans and projects",
+      "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-24 10:02",
       "description": "Preparation of detailed plans and projects for Vilnius district"
@@ -377,7 +377,7 @@
       "title": "Kauno rajono detaliojo plano koregavimas",
       "municipality": "Kauno rajono savivaldybė",
       "address": "Vilniaus k. 1, Vilnius",
-      "category": "Detalioji plana",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
       "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
@@ -387,7 +387,7 @@
       "title": "Vilniaus rajono detaliojo plano koregavimas",
       "municipality": "Vilniaus rajono savivaldybė",
       "address": "Vilniaus k. 1, Vilnius",
-      "category": "Detalioji plana",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
       "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
@@ -397,7 +397,7 @@
       "title": "Kauno rajono detaliojo plano koregavimas",
       "municipality": "Kauno rajono savivaldybė",
       "address": "Vilniaus k. 1, Vilnius",
-      "category": "Detalioji plana",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
       "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
@@ -407,7 +407,7 @@
       "title": "Vilniaus rajono detaliojo plano koregavimas",
       "municipality": "Vilniaus rajono savivaldybė",
       "address": "Vilniaus k. 1, Vilnius",
-      "category": "Detalioji plana",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
       "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
@@ -417,7 +417,7 @@
       "title": "Vilniaus rajono detaliojo plano koregavimas",
       "municipality": "Vilniaus rajono savivaldybė",
       "address": "Vilniaus k. 1, Vilnius",
-      "category": "Detalioji planas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
       "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
@@ -427,7 +427,7 @@
       "title": "Kauno rajono detaliojo plano koregavimas",
       "municipality": "Kauno rajono savivaldybė",
       "address": "Vilniaus m. sav., Žemės k., 2",
-      "category": "Detalized plans and projects",
+      "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-25 09:06",
       "description": "Preparation of detailed plans for Kaunas district"
@@ -437,7 +437,7 @@
       "title": "Kauno rajono detaliojo plano koregavimas",
       "municipality": "Kauno rajono savivaldybė",
       "address": "Vilniaus m. sav., Žemės k., 3",
-      "category": "Detalized plans and projects",
+      "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-25 09:06",
       "description": "Preparation of detailed plans for Kaunas district"
@@ -447,7 +447,7 @@
       "title": "Kauno rajono detaliojo plano koregavimas",
       "municipality": "Kauno rajono savivaldybė",
       "address": "Vilniaus m. sav., Žemės k., 4",
-      "category": "Detalized plans and projects",
+      "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-25 09:06",
       "description": "Preparation of detailed plans for Kaunas district"
@@ -457,7 +457,7 @@
       "title": "Kauno rajono detaliojo plano koregavimas",
       "municipality": "Kauno rajono savivaldybė",
       "address": "Vilniaus m. sav., Žemės k., 5",
-      "category": "Detalized plans and projects",
+      "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-25 09:06",
       "description": "Preparation of detailed plans for Kaunas district"
@@ -467,7 +467,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2532/0000:100",
       "municipality": "Vilniaus r. sav.",
       "address": "Vilniaus r. sav. Vilniaus r. sav. Vilniaus r. sav. Vilniaus r. sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 15:43",
       "valid": true
@@ -477,7 +477,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4832/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav. Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 17:00",
       "valid": true
@@ -487,7 +487,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2931/0000:100",
       "municipality": "Kaunų r. sav. Kaunų r. sav. Kaunų r. sav.",
       "address": "Kaunų r. sav. Kaunų r. sav. Kaunų r. sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 16:30",
       "valid": true
@@ -497,7 +497,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4730/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 15:30",
       "valid": true
@@ -507,7 +507,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2330/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 14:30",
       "valid": true
@@ -517,7 +517,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2130/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 13:30",
       "valid": true
@@ -527,7 +527,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2220/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 12:20",
       "valid": true
@@ -537,7 +537,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2420/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 11:20",
       "valid": true
@@ -547,7 +547,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 6260/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 10:20",
       "valid": true
@@ -557,7 +557,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 7270/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 9:20",
       "valid": true
@@ -567,7 +567,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 8280/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 8:20",
       "valid": true
@@ -577,7 +577,7 @@
       "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 9290/0000:100",
       "municipality": "Šiaurės sav. Šiaurės sav.",
       "address": "Šiaurės sav. Šiaurės sav.",
-      "category": "Detalės planavimo projektas",
+      "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 7:20",
       "valid": true
