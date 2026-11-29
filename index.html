@@ -107,8 +107,6 @@
 
         function buildCleanMapUrl(p) {
             let text = `${p.address || ''} ${p.title || ''}`;
-            
-            // Ištraukiame tik miestą, kaimą, seniūniją ar gatvę (be kadastrinių numerių ir biurokratijos)
             let clean = text
                 .replace(/\.\.\./g, ' ')
                 .replace(/kad\.?\s*nr\.?[\s\d\-\:\/\.]+/gi, ' ')
@@ -136,15 +134,15 @@
                 .trim();
 
             let parts = [];
-            if (clean.length > 3) {
-                parts.push(clean.slice(0, 65));
-            }
-            if (muni && (!clean || !clean.toLowerCase().includes(muni.toLowerCase().slice(0, 5)))) {
-                parts.push(muni);
-            }
+            if (clean.length > 3) parts.push(clean.slice(0, 65));
+            if (muni && (!clean || !clean.toLowerCase().includes(muni.toLowerCase().slice(0, 5)))) parts.push(muni);
             parts.push('Lietuva');
 
-            return 'https://google.com' + encodeURIComponent(parts.join(', '));
+            const u = new URL('https://google.com');
+            u.pathname = '/maps/search/';
+            u.searchParams.set('api', '1');
+            u.searchParams.set('query', parts.join(', '));
+            return u.toString();
         }
 
         function openRegistryAndCopy(code, source, btnEl) {
