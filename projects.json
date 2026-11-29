@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28 18:57",
+  "updated_at": "2026-11-29 15:08",
   "total_count": 21,
   "projects": [
     {
@@ -30,7 +30,7 @@
       "category": "Sklypų planavimas",
       "stage": "Rengimo etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Planuojama išplėtoti detaliąjį planą konkrečiam sklypui Kauno centre. Tai leis nustatyti tikslius statybos ir naudojimo reikalavimus šiai teritorijai."
+      "summary": "Planuojama išplėtoti detaliųjį planą konkrečiam sklypui Kauno centre. Tai leis nustatyti tikslius statybos ir naudojimo reikalavimus šiam plotui."
     },
     {
       "code": "S-VT-41-26-1862",
@@ -40,7 +40,7 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Vilniaus rajone planuojamas detalusis planas konkrečiam žemės sklypui. Tai leis tiksliai apibrėžti statybos galimybes šioje vietoje."
+      "summary": "Vilniaus rajone planuojamas detalusis planas konkrečiam žemės sklypui. Dokumentas apibrėš galimus statinius ir teritorijos naudojimo ribas."
     },
     {
       "code": "S-VT-49-26-1866",
@@ -50,7 +50,7 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Vilniaus rajone rengiamas detalusis planas žemės ūkio paskirties sklypui. Tai gali leisti keisti sklypo naudojimo būdą arba statyti ūkinės paskirties pastatus."
+      "summary": "Vilniaus rajone rengiamas detalusis planas žemės ūkio paskirties sklypui. Tai gali leisti keisti naudojimo būdą arba statyti ūkinės paskirties pastatus."
     },
     {
       "code": "K-VT-66-26-1867",
@@ -60,7 +60,7 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Panevėžyje planuojamas detalusis planas konkrečiam sklypui. Dokumentas apibrėš statybos ir naudojimo reikalavimus."
+      "summary": "Panevėžyje planuojamas detalusis planas konkrečiam žemės sklypui. Dokumentas nustatys statybos ir naudojimo reikalavimus."
     },
     {
       "code": "K-VT-55-26-1868",
@@ -70,7 +70,7 @@
       "category": "Sklypų planavimas",
       "stage": "Rengimo etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Vilniaus rajone rengiamas detalusis planas keliems žemės sklypams. Tai leis tiksliai apibrėžti statybos galimybes šioje teritorijoje."
+      "summary": "Vilniaus rajone rengiamas detalusis planas keliems žemės sklypams. Tai apibrėš galimus statinius ir teritorijos naudojimo būdą."
     },
     {
       "code": "K-VT-27-26-1859",
@@ -80,7 +80,7 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-25",
-      "summary": "Vilniuje rengiamas detalusis planas sklypui Sūkurio gatvėje. Dokumentas apibrėš galimus statinius ir teritorijos naudojimo būdą."
+      "summary": "Vilniuje rengiamas detalusis planas sklypui Sūkurio gatvėje. Šis dokumentas apibrėš galimus statinius ir teritorijos naudojimo būdą."
     },
     {
       "code": "K-VT-25-26-1860",
@@ -90,7 +90,7 @@
       "category": "Daugiabučiai ir kvartalai",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-25",
-      "summary": "Monciškių kaimo teritorijoje planuojamas detalusis išplanavimas. Tai padės tvarkingai išdėstyti būstus ir infrastruktūrą gyvenvietėje."
+      "summary": "Planuojama Monciškių gyvenvietės detaliusis išplanavimas. Tai padės tvarkingai išdėstyti būstus ir infrastruktūrą šioje teritorijoje."
     },
     {
       "code": "K-VT-29-26-1861",
@@ -100,7 +100,7 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-25",
-      "summary": "Šiauliuose rengiamas detalusis planas sklypui K. Korsako gatvėje. Planas nustatys statybos ribas ir naudojimo paskirtį."
+      "summary": "Šiauliuose rengiamas detalusis planas teritorijai prie K. Korsako gatvės. Tai nustatys statybos taisykles ir naudojimo paskirtį šiam sklypui."
     },
     {
       "code": "K-VT-13-26-1863",
@@ -110,7 +110,7 @@
       "category": "Daugiabučiai ir kvartalai",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-25",
-      "summary": "Vilniaus Žvėryno rajone koreguojami esamo detaliajo plano sprendiniai. Pakeitimai gali paveikti statybos intensyvumą ir teritorijos naudojimą."
+      "summary": "Vilniaus Žvėryno rajone koreguojami esamo detaliajo plano sprendiniai. Tai gali pakeisti statybos taisykles arba teritorijos naudojimo paskirtį."
     },
     {
       "code": "S-VT-42-26-1865",
@@ -120,7 +120,7 @@
       "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-25",
-      "summary": "Elektrėnų rajone planuojama Jokūbiškių II karjero teritorija. Planas reglamentuos pramoninę veiklą ir teritorijos atkūrimą."
+      "summary": "Elektrėnų rajone planuojama Jokūbiškių II smėlio ir žvyrų karjero teritorija. Tai susiję su pramonine veikla ir žaliavų gavyba."
     },
     {
       "code": "S-VT-41-26-1835",
