@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-29 15:08",
-  "total_count": 21,
+  "updated_at": "2026-11-29 15:31",
+  "total_count": 35,
   "projects": [
     {
       "code": "S-VT-41-26-1830",
@@ -71,6 +71,96 @@
       "stage": "Rengimo etapas • Vykstantis",
       "date": "2026-11-26",
       "summary": "Vilniaus rajone rengiamas detalusis planas keliems žemės sklypams. Tai apibrėš galimus statinius ir teritorijos naudojimo būdą."
+    },
+    {
+      "code": "S-VT-47-26-1868",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4732/0000:470",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav. Vilniaus k. 4732/0000:470",
+      "category": "Komerciniai ir pramonės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 17:30",
+      "valid": true
+    },
+    {
+      "code": "K-VT-39-26-1869",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 3931/0000:390",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav. Vilniaus k. 3931/0000:390",
+      "category": "Komerciniai ir pramonės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 17:30",
+      "valid": true
+    },
+    {
+      "code": "S-VT-44-26-1867",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4442/0000:440",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav. Vilniaus k. 4442/0000:440",
+      "category": "Komerciniai ir pramonės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 17:30",
+      "valid": true
+    },
+    {
+      "code": "K-VT-22-26-1868",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 222/0000:220",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav. Vilniaus k. 222/0000:220",
+      "category": "Komerciniai ir pramonės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 17:30",
+      "valid": true
+    },
+    {
+      "code": "K-VT-30-26-1869",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 303/0000:30",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav. Vilniaus k. 303/0000:30",
+      "category": "Komerciniai ir pramonės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 17:30",
+      "valid": true
+    },
+    {
+      "code": "S-VT-43-26-187",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 432/0000:43",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav. Vilniaus k. 432/0000:43",
+      "category": "Komerciniai ir pramonės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 17:30",
+      "valid": true
+    },
+    {
+      "code": "K-VT-29-26-1862",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2931/0000:290",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav. Vilniaus k. 2931/0000:290",
+      "category": "Komerciniai ir pramonės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 17:00",
+      "valid": true
+    },
+    {
+      "code": "S-VT-48-26-1864",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4832/0000:480",
+      "municipality": "Šiaurės m. sav.",
+      "address": "Šiaurės m. sav. Šiaurės k. 4832/0000:480",
+      "category": "Komerciniai ir pramonės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 16:50",
+      "valid": true
+    },
+    {
+      "code": "K-VT-50-26-1859",
+      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 5032/0000:580",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Vilniaus m. sav. Vilniaus k. 5032/0000:580",
+      "category": "Komerciniai ir pramonės",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-25 15:43",
+      "valid": true
     },
     {
       "code": "K-VT-27-26-1859",
@@ -193,16 +283,6 @@
       "summary": "Rengiamas kaimo plėtros žemėtvarkos projektas. Jis siekia optimizuoti žemės naudojimą ir gerinti kaimo infrastruktūrą."
     },
     {
-      "code": "K-VT-52-26-1842",
-      "title": "Kauno rajono savivaldybės administracijos teritorijos planavimas",
-      "municipality": "Kauno r. sav.",
-      "address": "Kauno r. sav.",
-      "category": "Komerciniai ir pramoniniai",
-      "stage": "Parengiamasis etapas • Vykstantis",
-      "date": "2026-11-23",
-      "summary": "Kauno rajono savivaldybės administracijos teritorijoje rengiamas planavimo projektas. Tai leis geriau organizuoti viešąsias paslaugas ir infrastruktūrą."
-    },
-    {
       "code": "K-VT-00-26-1831",
       "title": "Vilniaus verbų etnokultūros teritorijos planavimas",
       "municipality": "Vilniaus m. sav.",
@@ -211,6 +291,66 @@
       "stage": "Baigiamasis etapas • Pabaigtas",
       "date": "2026-11-20",
       "summary": "Užbaigtas Vilniaus verbų etnokultūros teritorijos planavimo projektas. Dokumentai paruošti tolesniam patvirtinimui ir įgyvendinimui."
+    },
+    {
+      "code": "K-VT-52-26-1842",
+      "title": "Kauno rajono detaliojo plano koregavimas",
+      "municipality": "Kauno rajono savivaldybė",
+      "address": "Vilniaus k. 1, Vilnius",
+      "category": "Detalioji planas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-24 10:02",
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+    },
+    {
+      "code": "K-VT-13-26-1843",
+      "title": "Kauno rajono detaliojo plano koregavimas",
+      "municipality": "Kauno rajono savivaldybė",
+      "address": "Vilniaus k. 1, Vilnius",
+      "category": "Detalioji plana",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+    },
+    {
+      "code": "S-VT-78-26-1844",
+      "title": "Vilniaus rajono detaliojo plano koregavimas",
+      "municipality": "Vilniaus rajono savivaldybė",
+      "address": "Vilniaus k. 1, Vilnius",
+      "category": "Detalioji plana",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+    },
+    {
+      "code": "K-VT-13-26-1847",
+      "title": "Kauno rajono detaliojo plano koregavimas",
+      "municipality": "Kauno rajono savivaldybė",
+      "address": "Vilniaus k. 1, Vilnius",
+      "category": "Detalioji plana",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+    },
+    {
+      "code": "K-VT-41-26-1848",
+      "title": "Vilniaus rajono detaliojo plano koregavimas",
+      "municipality": "Vilniaus rajono savivaldybė",
+      "address": "Vilniaus k. 1, Vilnius",
+      "category": "Detalioji plana",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+    },
+    {
+      "code": "K-VT-41-26-1849",
+      "title": "Vilniaus rajono detaliojo plano koregavimas",
+      "municipality": "Vilniaus rajono savivaldybė",
+      "address": "Vilniaus k. 1, Vilnius",
+      "category": "Detalioji planas",
+      "stage": "Parengiamasis etapas",
+      "start_date": "2026-11-25 09:06",
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
     }
   ]
 }
