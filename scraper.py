@@ -120,20 +120,40 @@ def main():
         print("Nepavyko nuskaityti lentelės.")
         return
 
-    projects = analizuoti_su_di(cells)
-    if not projects:
+    nauji_projects = analizuoti_su_di(cells)
+    if not nauji_projects:
         print("DI negrąžino rezultatų.")
         return
 
+    # Nuskaitome jau esamą projects.json istoriją, kad neprarastume ankstesnių projektų
+    esami_pagal_koda = {}
+    if os.path.exists("projects.json"):
+        try:
+            with open("projects.json", "r", encoding="utf-8") as f:
+                seni_duomenys = json.load(f)
+                for p in seni_duomenys.get("projects", []):
+                    if p.get("code"):
+                        esami_pagal_koda[p["code"]] = p
+        except Exception as e:
+            print("Nepavyko perskaityti seno projects.json:", e)
+
+    # Atnaujiname arba pridedame naujus projektus
+    for p in nauji_projects:
+        if p.get("code"):
+            esami_pagal_koda[p["code"]] = p
+
+    visi_projektai = list(esami_pagal_koda.values())
+    visi_projektai.sort(key=lambda x: x.get("date", ""), reverse=True)
+
     output = {
         "updated_at": datetime.now().strftime("%Y-%m-%d %H:%M"),
-        "total_count": len(projects),
-        "projects": projects
+        "total_count": len(visi_projektai),
+        "projects": visi_projektai
     }
 
     with open("projects.json", "w", encoding="utf-8") as f:
         json.dump(output, f, ensure_ascii=False, indent=2)
-    print(f"Sėkmingai išsaugota {len(projects)} projektų į projects.json!")
+    print(f"Sėkmingai išsaugota {len(visi_projektai)} projektų į projects.json!")
 
 if __name__ == "__main__":
     main()
