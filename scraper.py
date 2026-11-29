@@ -19,17 +19,11 @@ def gauti_aktyvu_groq_modeli():
         )
         if r.ok:
             visi = [m["id"] for m in r.json().get("data", [])]
-            teksto_modeliai = [
-                m for m in visi
-                if not any(x in m.lower() for x in ["whisper", "guard", "safeguard", "tts", "vision", "embed"])
-            ]
-            for dydis in ["8b", "9b", "7b", "14b", "20b", "32b", "70b"]:
-                for m in teksto_modeliai:
-                    if dydis in m.lower():
+            for pageidaujamas in ["allam-2-7b", "llama-3.1-8b", "gemma2-9b", "openai/gpt-oss-20b"]:
+                for m in visi:
+                    if pageidaujamas in m.lower():
                         print(f"Pasirinktas aktyvus Groq modelis: {m}")
                         return m
-            if teksto_modeliai:
-                return next(iter(teksto_modeliai))
     except Exception as e:
         print("Nepavyko gauti modelių sąrašo:", e)
     return "allam-2-7b"
