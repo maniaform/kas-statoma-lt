@@ -165,47 +165,59 @@
             return u.toString();
         }
 
-        function openRegistryAndCopy(code, source, btnEl) {
-            if (navigator.clipboard && code) {
-                navigator.clipboard.writeText(code).catch(() => {});
-            }
-            const origText = btnEl.textContent;
-            btnEl.textContent = `✅ Nukopijuota! Spauskite Ctrl+V`;
-            setTimeout(() => { btnEl.textContent = origText; }, 4500);
+        let currentFiltered = [];
 
-            const targetUrl = (source === 'Infostatyba')
+        function openProjectModal(idx) {
+            const p = currentFiltered[idx];
+            if (!p) return;
+            const src = p.source || 'TPDRIS';
+            document.getElementById('modal-source').textContent = `Šaltinis: ${src} • Kodas: ${p.code || '—'}`;
+            document.getElementById('modal-title').textContent = p.title || '';
+            document.getElementById('modal-loc').textContent = `📍 ${p.municipality || ''} • ${p.address || ''}`;
+            document.getElementById('modal-details').textContent = p.details || p.summary || 'Detali informacija ruošiama.';
+            document.getElementById('modal-stage').textContent = `📋 Etapas: ${p.stage || 'Vykstantis'}`;
+            document.getElementById('modal-date').textContent = `📅 Data: ${p.date || ''}`;
+            document.getElementById('modal-map-btn').href = buildCleanMapUrl(p);
+            document.getElementById('modal-reg-btn').href = (src === 'Infostatyba')
                 ? ['https://', 'www.planuojustatau.lt', '/eptp/'].join('')
                 : ['https://', 'tpdris.planuojustatau.lt', '/tpdris-ext/', '?form=TPDocumentFlowForm'].join('');
+            document.getElementById('project-modal').style.display = 'flex';
+        }
 
-            window.open(targetUrl, '_blank', 'noopener');
+        function closeModal() {
+            document.getElementById('project-modal').style.display = 'none';
         }
 
         function renderProjects() {
             const muni = document.getElementById('municipality-filter').value;
             const query = document.getElementById('search-input').value.toLowerCase().trim();
+
             const filtered = allProjects.filter(p => {
                 const matchMuni = muni === 'ALL' || p.municipality === muni;
                 const matchCat = selectedCategory === 'ALL' || p.category === selectedCategory;
-                const blob = `${p.title} ${p.address} ${p.municipality} ${p.summary} ${p.code}`.toLowerCase();
-                return matchMuni && matchCat && (!query || blob.includes(query));
+                const textBlob = `${p.title} ${p.address} ${p.municipality} ${p.summary} ${p.code}`.toLowerCase();
+                const matchQuery = !query || textBlob.includes(query);
+                return matchMuni && matchCat && matchQuery;
             });
 
+            currentFiltered = filtered;
             document.getElementById('stats-line').textContent = `Rasta projektų: ${filtered.length}`;
             const grid = document.getElementById('projects-grid');
+
             if (filtered.length === 0) {
                 grid.innerHTML = '<p style="color: #cbd5e1; padding: 20px;">Pagal pasirinktus filtrus projektų nerasta.</p>';
                 return;
             }
 
-            grid.innerHTML = filtered.map(p => {
+            grid.innerHTML = filtered.map((p, idx) => {
                 const mapUrl = buildCleanMapUrl(p);
-                const src = p.source || 'TPDRIS';
+                const sourceName = p.source || 'TPDRIS';
                 const isApt = (p.category || '').includes('Daugiabučiai');
-                const safeCode = (p.code || '').replace(/'/g, '');
+
                 return `
                     <article class="project-card">
                         <div>
-                            <div class="source-tag">Šaltinis: ${src}</div>
+                            <div class="source-tag">Šaltinis: ${sourceName}</div>
                             <div class="card-top">
                                 <span class="cat-badge ${isApt ? 'cat-apt' : ''}">${p.category || 'Sklypų planavimas'}</span>
                                 <span class="code-badge">${p.code || ''}</span>
@@ -221,7 +233,7 @@
                             </div>
                             <div class="action-links">
                                 <a href="${mapUrl}" target="_blank" rel="noopener noreferrer" class="btn-link btn-map">🗺️ Vieta žemėlapyje</a>
-                                <button type="button" onclick="openRegistryAndCopy('${safeCode}', '${src}', this)" class="btn-link">📄 Registras (${safeCode}) ↗</button>
+                                <button type="button" onclick="openProjectModal(${idx})" class="btn-link">📄 Išsami informacija</button>
                             </div>
                         </div>
                     </article>
