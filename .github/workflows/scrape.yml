@@ -26,14 +26,16 @@ jobs:
           playwright install chromium
           playwright install-deps chromium
 
-      - name: Surinkti ir išanalizuoti projektus
+      - name: Surinkti projektus ir sugeneruoti SEO
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
-        run: python scraper.py
+        run: |
+          python scraper.py
+          python seo.py
 
-      - name: Išsaugoti projects.json
+      - name: Išsaugoti duomenis ir SEO puslapius
         run: |
           git config --local user.email "bot@kas-statoma.lt"
           git config --local user.name "Statybu Radaras"
-          git add -A projects.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Atnaujinti statybų ir planavimo duomenys" && git push)
+          git add -A
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Atnaujinti statybų duomenys ir SEO" && git push)
