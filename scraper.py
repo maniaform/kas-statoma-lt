@@ -18,14 +18,11 @@ def gauti_aktyvu_groq_modeli():
         )
         if r.ok:
             modeliai = [m["id"] for m in r.json().get("data", [])]
-            # Pirmenybę teikiame greitiems modeliams su aukštu TPM limitu
-            for prioritetas in ["llama-3.1-8b", "llama3-8b", "gemma2-9b", "qwen", "llama-3.3-70b"]:
+            for prioritetas in ["llama-3.1-8b", "llama3-8b", "gemma2-9b", "llama-3.3-70b"]:
                 for m in modeliai:
                     if prioritetas in m.lower() and "whisper" not in m.lower() and "guard" not in m.lower() and "safeguard" not in m.lower():
                         print(f"Pasirinktas aktyvus Groq modelis: {m}")
                         return m
-            if modeliai:
-                return modeliai[0]
     except Exception as e:
         print("Nepavyko gauti modelių sąrašo:", e)
     return "llama-3.1-8b-instant"
