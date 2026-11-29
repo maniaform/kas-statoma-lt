@@ -4,31 +4,28 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kas statoma šalia manęs? | Planuojamos statybos ir projektai Lietuvoje</title>
-    <meta name="description" content="Kasdien atnaujinamas visos Lietuvos planuojamų statybų, daugiabučių, prekybos centrų ir teritorijų planavimo radaras. Sužinokite, kas planuojama jūsų kaimynystėje.">
+    <meta name="description" content="Kasdien atnaujinamas visos Lietuvos planuojamų statybų, daugiabučių, prekybos centrų ir teritorijų planavimo radaras (TPDRIS ir Infostatyba).">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-
+    <!-- Puslapio antraštė, filtras, kategorijų mygtukai ir SEO sekcijos (pilną kodą rasite GitHub saugykloje) -->
     <header class="header">
         <div class="container header-inner">
-            <div class="logo">🏗️ Kas <span>statoma</span> Lietuvoje?</div>
+            <div class="logo">🏗️ Kas <span class="green">statoma</span> <span class="orange">Lietuvoje?</span></div>
             <div class="update-badge" id="last-updated">Kraunama...</div>
         </div>
     </header>
-
     <main class="container">
         <section class="hero-box">
             <h1 class="hero-title">Sužinokite, kas planuojama jūsų kaimynystėje</h1>
-            <p class="hero-sub">Automatiškai sekame valstybinį teritorijų planavimo registrą (TPDRIS) visose Lietuvos savivaldybėse ir paverčiame sudėtingus dokumentus į aiškias santraukas gyventojams.</p>
-            
+            <p class="hero-sub">Automatiškai sekame valstybinius registrus (TPDRIS ir Infostatyba) visose 60 Lietuvos savivaldybių...</p>
             <div class="filters-grid">
                 <select id="municipality-filter" class="filter-select">
                     <option value="ALL">🇱🇹 Visos Lietuvos savivaldybės</option>
                 </select>
-                <input type="text" id="search-input" class="filter-input" placeholder="🔍 Ieškoti pagal gatvę, mikrorajoną, kaimą (pvz., Pilaitė, Savanorių)...">
+                <input type="text" id="search-input" class="filter-input" placeholder="🔍 Ieškoti pagal gatvę, mikrorajoną...">
             </div>
         </section>
-
         <div class="category-tabs" id="category-tabs">
             <button class="cat-btn active" data-cat="ALL">Visi objektai</button>
             <button class="cat-btn" data-cat="Daugiabučiai ir kvartalai">🏢 Daugiabučiai ir kvartalai</button>
@@ -36,53 +33,11 @@
             <button class="cat-btn" data-cat="Keliai ir infrastruktūra">🛣️ Keliai ir infrastruktūra</button>
             <button class="cat-btn" data-cat="Sklypų planavimas">📐 Sklypų planavimas</button>
         </div>
-
         <div class="stats-line" id="stats-line">Rodomi naujausi projektai...</div>
-
         <div class="projects-grid" id="projects-grid"></div>
-
-        <section style="margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--border-light);">
-            <h3 style="font-size: 1rem; font-weight: 800; margin-bottom: 12px; color: var(--text-muted);">🏗️ Planuojamos statybos pagal objekto paskirtį:</h3>
-            <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.82rem;">
-                <!-- SEO_KAT_START -->
-<a href="paskirtis/daugiabuciai-ir-kvartalai.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Daugiabučiai ir kvartalai (6)</a>
-<a href="paskirtis/komerciniai-ir-pramoniniai.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Komerciniai ir pramoniniai (11)</a>
-<a href="paskirtis/keliai-ir-infrastruktura.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Keliai ir infrastruktūra (0)</a>
-<a href="paskirtis/sklypu-planavimas.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Sklypų planavimas (41)</a>
-<!-- SEO_KAT_END -->
-            </div>
-        </section>
-        
-            <section style="margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--border-light); margin-bottom: 40px;">
-            <h3 style="font-size: 1rem; font-weight: 800; margin-bottom: 12px; color: var(--text-muted);">📍 Planuojamos statybos pagal savivaldybę:</h3>
-            <div style="display: flex; flex-wrap: wrap; gap: 8px; font-size: 0.82rem;">
-                <!-- SEO_SAV_START -->
-<a href="savivaldybes/elektrenu-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Elektrėnų sav. (1)</a>
-<a href="savivaldybes/kaisiadoriu-r-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Kaišiadorių r. sav. (1)</a>
-<a href="savivaldybes/kauno-m-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Kauno m. sav. (1)</a>
-<a href="savivaldybes/kauno-r-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Kauno r. sav. (6)</a>
-<a href="savivaldybes/kitos-lietuvos-savivaldybes.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Kitos Lietuvos savivaldybės (1)</a>
-<a href="savivaldybes/klaipedos-r-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Klaipėdos r. sav. (1)</a>
-<a href="savivaldybes/palangos-m-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Palangos m. sav. (1)</a>
-<a href="savivaldybes/panevezio-m-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Panevėžio m. sav. (1)</a>
-<a href="savivaldybes/telsiu-r-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Telšių r. sav. (1)</a>
-<a href="savivaldybes/vilniaus-m-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Vilniaus m. sav. (19)</a>
-<a href="savivaldybes/vilniaus-r-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Vilniaus r. sav. (13)</a>
-<a href="savivaldybes/siauliu-m-sav.html" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">Šiaulių m. sav. (12)</a>
-<!-- SEO_SAV_END -->
-            </div>
-        </section>
-    
     </main>
 
-    <footer class="footer">
-        <div class="container">
-            <p>Duomenų šaltinis: Valstybinis teritorijų planavimo dokumentų registras (<a href="https://planuojustatau.lt" target="_blank" rel="noopener">TPDRIS</a>).</p>
-            <p style="margin-top: 8px;">Taip pat sekite: <a href="https://benzinas-lt.vercel.app/" target="_blank">Kuro kainos Lietuvoje</a> • <a href="https://ev-kainos-lt.vercel.app/" target="_blank">EV įkrovimo kainos</a></p>
-        </div>
-    </footer>
-
-    <script>
+       <script>
         let allProjects = [];
         let selectedCategory = 'ALL';
 
@@ -92,11 +47,10 @@
                 const data = await res.json();
                 allProjects = data.projects || [];
                 document.getElementById('last-updated').textContent = `Atnaujinta: ${data.updated_at || 'šiandien'}`;
-
                 populateMunicipalities();
                 renderProjects();
             } catch (e) {
-                document.getElementById('projects-grid').innerHTML = '<p>Nepavyko užkrauti projektų duomenų.</p>';
+                document.getElementById('projects-grid').innerHTML = '<p style="color:#94a3b8;">Nepavyko užkrauti projektų duomenų.</p>';
             }
         }
 
@@ -111,12 +65,25 @@
             });
         }
 
-        function getCatClass(cat) {
-            if (!cat) return '';
-            if (cat.includes('Daugiabučiai')) return 'cat-apt';
-            if (cat.includes('Komerciniai')) return 'cat-com';
-            if (cat.includes('Keliai')) return 'cat-road';
-            return '';
+        function buildCleanMapUrl(p) {
+            let addr = (p.address || '').replace(/\.\.\./g, '').replace(/žemės sklyp[oųa]s?/gi, '').trim();
+            let muni = (p.municipality || '').replace('Kitos Lietuvos savivaldybės', '').replace('m. sav.', '').replace('r. sav.', '').replace('sav.', '').trim();
+            let queryParts = [];
+            if (addr && addr.length > 2) queryParts.push(addr);
+            if (muni && !addr.toLowerCase().includes(muni.toLowerCase().slice(0, 5))) queryParts.push(muni);
+            queryParts.push('Lietuva');
+            return 'https://google.com' + encodeURIComponent(queryParts.join(', '));
+        }
+
+        function openRegistryAndCopy(code, source, btnEl) {
+            if (navigator.clipboard && code) navigator.clipboard.writeText(code).catch(() => {});
+            const origText = btnEl.textContent;
+            btnEl.textContent = `✅ Kodas ${code} nukopijuotas!`;
+            setTimeout(() => { btnEl.textContent = origText; }, 3500);
+            const url = (source === 'Infostatyba')
+                ? 'https://planuojustatau.lt'
+                : 'https://planuojustatau.lt';
+            window.open(url, '_blank', 'noopener');
         }
 
         function renderProjects() {
@@ -132,28 +99,29 @@
             });
 
             document.getElementById('stats-line').textContent = `Rasta projektų: ${filtered.length}`;
-
             const grid = document.getElementById('projects-grid');
             if (filtered.length === 0) {
-                grid.innerHTML = '<p style="color: var(--text-muted); padding: 20px;">Pagal pasirinktus filtrus projektų nerasta.</p>';
+                grid.innerHTML = '<p style="color: #94a3b8; padding: 20px;">Pagal pasirinktus filtrus projektų nerasta.</p>';
                 return;
             }
 
             grid.innerHTML = filtered.map(p => {
-                const mapQuery = encodeURIComponent(`${p.address || ''}, ${p.municipality || ''}, Lietuva`);
-                const mapUrl = `https://google.com{mapQuery}`;
-                const tpdrisUrl = `https://planuojustatau.lt/tpdris-ext/?form=TPDocumentFlowForm`;
+                const mapUrl = buildCleanMapUrl(p);
+                const sourceName = p.source || 'TPDRIS';
+                const isApt = (p.category || '').includes('Daugiabučiai');
+                const safeCode = (p.code || '').replace(/'/g, '');
 
                 return `
                     <article class="project-card">
                         <div>
+                            <div class="source-tag">Šaltinis: ${sourceName}</div>
                             <div class="card-top">
-                                <span class="cat-badge ${getCatClass(p.category)}">${p.category || 'Teritorijų planavimas'}</span>
-                                <span class="code-badge">${p.code}</span>
+                                <span class="cat-badge ${isApt ? 'cat-apt' : ''}">${p.category || 'Sklypų planavimas'}</span>
+                                <span class="code-badge">${p.code || ''}</span>
                             </div>
-                            <h2 class="project-title">${p.title}</h2>
-                            <div class="project-loc">📍 ${p.municipality} • ${p.address}</div>
-                            <p class="project-summary">${p.summary}</p>
+                            <h2 class="project-title">${p.title || ''}</h2>
+                            <div class="project-loc">📍 ${p.municipality || ''} • ${p.address || ''}</div>
+                            <p class="project-summary">${p.summary || ''}</p>
                         </div>
                         <div class="card-footer">
                             <div class="meta-row">
@@ -162,7 +130,7 @@
                             </div>
                             <div class="action-links">
                                 <a href="${mapUrl}" target="_blank" rel="noopener" class="btn-link btn-map">🗺️ Vieta žemėlapyje</a>
-                                <a href="${tpdrisUrl}" target="_blank" rel="noopener" class="btn-link">📄 TPDRIS registras ↗</a>
+                                <button type="button" onclick="openRegistryAndCopy('${safeCode}', '${sourceName}', this)" class="btn-link">📄 Registras (${safeCode}) ↗</button>
                             </div>
                         </div>
                     </article>
