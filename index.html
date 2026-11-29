@@ -106,20 +106,19 @@
         }
 
         function buildCleanMapUrl(p) {
-            let rawLoc = (p.address && p.address.length > 3 && !p.address.toLowerCase().includes('nenurodyt'))
-                ? p.address
-                : (p.title || '');
-
-            let cleanLoc = rawLoc
+            let text = `${p.address || ''} ${p.title || ''}`;
+            
+            // Ištraukiame tik miestą, kaimą, seniūniją ar gatvę (be kadastrinių numerių ir biurokratijos)
+            let clean = text
                 .replace(/\.\.\./g, ' ')
+                .replace(/kad\.?\s*nr\.?[\s\d\-\:\/\.]+/gi, ' ')
                 .replace(/žemės sklyp[oųa]s?/gi, ' ')
-                .replace(/kad\.?\s*nr\.?[\s\d\-\:\/]+/gi, ' ')
                 .replace(/detaliojo plano.*/gi, ' ')
-                .replace(/teritorij[a-ž]+/gi, ' ')
                 .replace(/projektiniai pasiūlymai.*/gi, ' ')
+                .replace(/teritorij[a-ž]+/gi, ' ')
                 .replace(/statybos.*/gi, ' ')
                 .replace(/rekonstravimo.*/gi, ' ')
-                .replace(/[,;]+/g, ' ')
+                .replace(/[^\w\sąčęėįšųūžĄČĘĖĮŠŲŪŽ\-\.]/g, ' ')
                 .replace(/\s+/g, ' ')
                 .trim();
 
@@ -136,16 +135,16 @@
                 .replace('sav.', '')
                 .trim();
 
-            let queryParts = [];
-            if (cleanLoc.length > 3) {
-                queryParts.push(cleanLoc.slice(0, 80));
+            let parts = [];
+            if (clean.length > 3) {
+                parts.push(clean.slice(0, 65));
             }
-            if (muni && (!cleanLoc || !cleanLoc.toLowerCase().includes(muni.toLowerCase().slice(0, 5)))) {
-                queryParts.push(muni);
+            if (muni && (!clean || !clean.toLowerCase().includes(muni.toLowerCase().slice(0, 5)))) {
+                parts.push(muni);
             }
-            queryParts.push('Lietuva');
+            parts.push('Lietuva');
 
-            return 'https://google.com' + encodeURIComponent(queryParts.join(', '));
+            return 'https://google.com' + encodeURIComponent(parts.join(', '));
         }
 
         function openRegistryAndCopy(code, source, btnEl) {
