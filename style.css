@@ -1,16 +1,16 @@
 @import url('https://googleapis.com');
 
 :root {
-    --bg-page: #0b0f17;
-    --bg-card: #131a26;
-    --bg-card-hover: #182130;
-    --bg-header: #080b11;
-    --text-main: #f1f5f9;
-    --text-muted: #94a3b8;
-    --border-dark: #232f42;
+    --bg-page: #1b2432;
+    --bg-card: #243042;
+    --bg-card-hover: #2c3a4f;
+    --bg-header: #131a24;
+    --text-main: #f8fafc;
+    --text-muted: #cbd5e1;
+    --border-dark: #384860;
     --accent-orange: #f97316;
     --accent-green: #10b981;
-    --shadow-md: 0 12px 28px -6px rgba(0, 0, 0, 0.45);
+    --shadow-md: 0 10px 25px -5px rgba(0, 0, 0, 0.35);
 }
 
 * {
@@ -115,7 +115,7 @@ body {
     padding: 12px 16px;
     border-radius: 10px;
     border: 1px solid var(--border-dark);
-    background: #0b0f17;
+    background: #17202e;
     color: #ffffff;
     font-size: 0.94rem;
     font-weight: 500;
@@ -220,7 +220,7 @@ body {
     font-size: 0.75rem;
     font-weight: 700;
     color: #cbd5e1;
-    background: #0b0f17;
+    background: #17202e;
     border: 1px solid var(--border-dark);
     padding: 3px 8px;
     border-radius: 6px;
@@ -253,7 +253,7 @@ body {
 .project-summary {
     font-size: 0.88rem;
     color: #cbd5e1;
-    background: #0b0f17;
+    background: #17202e;
     padding: 12px;
     border-radius: 10px;
     border-left: 3px solid var(--accent-green);
