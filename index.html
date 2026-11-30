@@ -115,9 +115,9 @@
             let rawAddr = p.address || '';
             let muni = p.municipality || '';
 
-            const kadRegex = /(?:kad\.?\s*nr\.?|kadastrinis\s*nr\.?)\s*([\d\-\:\/]+)/i;
+            const kadRegex = /(?:kad\.?\s*nr\.?|kadastrinis\s*nr\.?)\s*([\d\-\:\/\.]+)/i;
             const kadMatch = rawTitle.match(kadRegex) || rawAddr.match(kadRegex);
-            const kadNr = kadMatch ? `Kad. Nr. ${kadMatch[1]}` : '';
+            const kadNr = (kadMatch && kadMatch.length > 1) ? `Kad. Nr. ${kadMatch.at(1)}` : '';
 
             let cleanTitle = rawTitle
                 .replace(/\(?\s*(?:kad\.?\s*nr\.?|kadastrinis\s*nr\.?|reg\.?\s*nr\.?|nr\.?|kodas)\s*[\w\d\-\:\/\.]+(?:\s*,\s*[\w\d\-\:\/\.]+)*\s*\)?/gi, '')
