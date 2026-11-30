@@ -106,7 +106,7 @@ def kviesti_groq(modelis, prompt):
                 "model": modelis,
                 "messages": [{"role": "user", "content": prompt}],
                 "temperature": 0.15,
-                "response_format": {"type": "json_object"}
+                "max_tokens": 1800
             },
             timeout=45
         )
@@ -116,8 +116,11 @@ def kviesti_groq(modelis, prompt):
             if choices:
                 pirmas = next(iter(choices), {})
                 content = pirmas.get("message", {}).get("content", "")
-                parsed = json.loads(content)
-                return parsed.get("projects", [])
+                start = content.find("{")
+                end = content.rfind("}") + 1
+                if start != -1 and end > start:
+                    parsed = json.loads(content[start:end])
+                    return parsed.get("projects", [])
         else:
             print("Groq API klaida:", r.status_code, r.text[:200])
     except Exception as e:
@@ -174,26 +177,28 @@ def analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas, model
     return visi_projektai
 
 def praturtinti_esamus(visi_projektai, modelis):
-    truksta = [p for p in visi_projektai if len((p.get("summary") or "").strip()) < 180 or not p.get("details")]
+    truksta = [p for p in visi_projektai if len((p.get("summary") or "").strip()) < 220 or len((p.get("details") or "").strip()) < 250]
     if not truksta:
+        print("Visi projektai jau turi išsamius aprašymus!")
         return visi_projektai
 
-    print(f"Rasta {len(truksta)} projektų su trumpais aprašymais. Praturtiname pirmus 10...")
+    print(f"Rasta {len(truksta)} projektų su trumpais aprašymais. Praturtiname 12 vnt. (po 2)...")
     pagal_koda = {p["code"]: p for p in visi_projektai if p.get("code")}
 
-    for i in range(0, min(len(truksta), 10), 5):
-        grupe = truksta[i:i+5]
+    for i in range(0, min(len(truksta), 12), 2):
+        grupe = truksta[i:i+2]
         prompt = (
-            "Atnaujink pateiktus Lietuvos statybų/planavimo projektus. Grąžink TIK JSON su raktu 'projects' (masyvas). "
+            "Atnaujink šiuos 2 Lietuvos statybų/planavimo projektus. Grąžink TIK JSON objektą su raktu 'projects' (masyvas). "
             "Kiekvienam objektui grąžink:\n"
             "- 'code': tas pats dokumento kodas\n"
-            "- 'title': trumpas, aiškus objekto esmės pavadinimas BE kadastrinio numerio ir BE savivaldybės dubliavimo (pvz. 'Daugiabučio gyvenamojo namo statyba prie Neries')\n"
+            "- 'title': trumpas, aiškus objekto esmės pavadinimas BE jokių kadastrinių numerių ir BE savivaldybės dubliavimo (gali būti išskirtinė detalė, pvz. 'prie Neries')\n"
             "- 'address': tikslus adresas ir kadastrinis numeris (jei yra)\n"
-            "- 'summary': išsamus 4–5 sakinių aprašymas gyventojui, kas tiksliai planuojama, kokia paskirtis ir ką tai reiškia aplinkiniams\n"
-            "- 'details': išsami 6–8 sakinių detalios kortelės santrauka su visomis žinomomis detalėmis, etapu ir procedūromis.\n\n"
+            "- 'summary': išsamus 4–5 sakinių aprašymas gyventojui, kas tiksliai planuojama, kokia objekto paskirtis ir kokie pokyčiai numatomi kaimynystėje\n"
+            "- 'details': išsami 6–7 sakinių detalios kortelės santrauka su visomis žinomomis detalėmis, planavimo etapu ir procedūromis.\n\n"
             f"Projektai:\n{json.dumps(grupe, ensure_ascii=False)}"
         )
         atnaujinti = kviesti_groq(modelis, prompt)
+        sekmingi = 0
         for item in atnaujinti:
             if isinstance(item, dict) and item.get("code") in pagal_koda:
                 k = item["code"]
@@ -205,7 +210,9 @@ def praturtinti_esamus(visi_projektai, modelis):
                     pagal_koda[k]["summary"] = item["summary"]
                 if item.get("details"):
                     pagal_koda[k]["details"] = item["details"]
-        time.sleep(22)
+                sekmingi += 1
+        print(f"Grupė {i//2 + 1}: sėkmingai praturtinta {sekmingi} vnt.")
+        time.sleep(16)
 
     return list(pagal_koda.values())
 
