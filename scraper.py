@@ -170,6 +170,54 @@ def kviesti_groq(modelis, prompt):
 
     return visi_projektai
 
+def analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas, modelis):
+    if not GROQ_API_KEY:
+        print("ĮSPĖJIMAS: Nerastas GROQ_API_KEY!")
+        return []
+
+    visi_projektai = []
+
+    instrukcija = (
+        "Grąžink TIK validų JSON objektą su raktu 'projects' (masyvas). Kiekvienas elementas PRIVALO būti JSON objektas su šiais laukais:\n"
+        "- 'code': dokumento ar projekto numeris\n"
+        "- 'title': trumpas, aiškus objekto esmės pavadinimas lietuvių kalba BE kadastrinio numerio ir BE savivaldybės dubliavimo\n"
+        "- 'municipality': savivaldybė (pvz. 'Vilniaus m. sav.', 'Kauno m. sav.')\n"
+        "- 'address': tikslus adresas, gatvė, kaimas ar mikrorajonas ir kadastrinis numeris (jei yra)\n"
+        "- 'category': viena iš: 'Daugiabučiai ir kvartalai', 'Komerciniai ir pramoniniai', 'Keliai ir infrastruktūra', 'Sklypų planavimas'\n"
+        "- 'stage': etapas ir būsena\n"
+        "- 'date': data YYYY-MM-DD\n"
+        "- 'summary': išsamus 4–5 sakinių aprašymas gyventojui apie tai, kas tiksliai planuojama šioje vietoje, kokia objekto paskirtis, kokie pokyčiai numatomi kaimynystėje ir koks dabartinis projekto etapas.\n"
+        "- 'details': išsami struktūrizuota santrauka iššokančiam langui (6–8 sakiniai).\n\n"
+    )
+
+    if tpdris_korteles:
+        for i in range(0, min(len(tpdris_korteles), 6), 2):
+            blokas = "\n---\n".join(tpdris_korteles[i:i+2])[:2200]
+            gauti = kviesti_groq(modelis, f"Iš TPDRIS detalių kortelių suformuok išsamius aprašymus.\n{instrukcija}Duomenys:\n{blokas}")
+            tvarkingi = [x for x in gauti if isinstance(x, dict) and x.get("title")]
+            for x in tvarkingi:
+                x["source"] = "TPDRIS"
+            visi_projektai.extend(tvarkingi)
+            time.sleep(16)
+    elif tpdris_sarasas:
+        gauti = kviesti_groq(modelis, f"Iš TPDRIS lentelės suformuok išsamius projektų aprašymus.\n{instrukcija}Duomenys:\n{tpdris_sarasas[:2200]}")
+        tvarkingi = [x for x in gauti if isinstance(x, dict) and x.get("title")]
+        for x in tvarkingi:
+            x["source"] = "TPDRIS"
+        visi_projektai.extend(tvarkingi)
+        time.sleep(16)
+
+    if len(infostatyba_tekstas.strip()) > 300:
+        gauti_is = kviesti_groq(modelis, f"Iš Infostatyba dokumentų paieškos puslapio ištrauk naujausius statybų projektus.\n{instrukcija}Duomenys:\n{infostatyba_tekstas[:2200]}")
+        tvarkingi_is = [x for x in gauti_is if isinstance(x, dict) and x.get("title")]
+        for x in tvarkingi_is:
+            x["source"] = "Infostatyba"
+        visi_projektai.extend(tvarkingi_is)
+        print(f"Infostatyba: ištraukta {len(tvarkingi_is)} projektų")
+        time.sleep(16)
+
+    return visi_projektai
+
 def praturtinti_esamus(visi_projektai, modelis):
     truksta = [p for p in visi_projektai if len((p.get("summary") or "").strip()) < 220 or len((p.get("details") or "").strip()) < 250]
     if not truksta:
