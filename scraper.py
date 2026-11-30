@@ -117,20 +117,14 @@ def kviesti_groq(modelis, prompt):
                 pirmas = next(iter(choices), {})
                 content = pirmas.get("message", {}).get("content", "")
                 start = content.find("{")
-                end = content.rfind("}") + 1
-                if start != -1 and end > start:
-                    parsed = json.loads(content[start:end])
+                if start != -1:
+                    parsed, _ = json.JSONDecoder().raw_decode(content, start)
                     return parsed.get("projects", [])
         else:
             print("Groq API klaida:", r.status_code, r.text[:200])
     except Exception as e:
         print("Klaida jungiantis prie Groq:", e)
     return []
-
-def analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas, modelis):
-    if not GROQ_API_KEY:
-        print("ĮSPĖJIMAS: Nerastas GROQ_API_KEY!")
-        return []
 
     visi_projektai = []
 
