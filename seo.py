@@ -5,7 +5,7 @@ import json
 from urllib.parse import quote
 from datetime import datetime
 
-BASE_URL = "".join(["https://", "kas-statoma-lt.", "vercel.", "app"])
+BASE_URL = "".join(["https://", "kas-statoma-lt-mu.", "vercel.", "app"])
 
 KATEGORIJOS_TVARKA = [
     ("Daugiabučiai ir kvartalai", "daugiabuciai-ir-kvartalai.html"),
