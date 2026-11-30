@@ -111,9 +111,9 @@
         }
 
         function formatProjectDisplay(p) {
-            let rawTitle = p.title || 'Teritorijų planavimo projektas';
-            let rawAddr = p.address || '';
-            let muni = p.municipality || '';
+            let rawTitle = String(p.title || 'Teritorijų planavimo projektas');
+            let rawAddr = String(p.address || '');
+            let muni = String(p.municipality || '');
 
             const kadRegex = /(?:kad\.?\s*nr\.?|kadastrinis\s*nr\.?)\s*([\d\-\:\/\.]+)/i;
             const kadMatch = rawTitle.match(kadRegex) || rawAddr.match(kadRegex);
