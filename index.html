@@ -153,7 +153,10 @@
             }
             if (kadNr) locParts.push(kadNr);
 
-            const cleanLocLine = locParts.join(' • ') || 'Lietuva';
+            const cleanLocLine = locParts
+                .map(part => part.replace(/[,;:\.\-]+$/g, '').trim())
+                .filter(Boolean)
+                .join(' • ') || 'Lietuva';
 
             const detailsText = (p.details && p.details.trim().length > 5) ? p.details.trim() : 'Detali informacija ruošiama.';
             const summaryText = (p.summary && p.summary.trim().length > 5) ? p.summary.trim() : detailsText;
