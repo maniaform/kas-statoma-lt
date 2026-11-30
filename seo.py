@@ -166,7 +166,7 @@ def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at)
     <footer class="footer">
         <div class="container">
             <p>Duomenų šaltiniai: Valstybinis teritorijų planavimo dokumentų registras (TPDRIS) ir IS Infostatyba.</p>
-            <p style="margin-top: 8px;">Taip pat sekite: <a href="https://vercel.app" target="_blank" rel="noopener">Kuro kainos Lietuvoje</a> • <a href="https://vercel.app" target="_blank" rel="noopener">EV įkrovimo kainos</a></p>
+            <p style="margin-top: 8px;">Taip pat sekite: <a href="https://benzinas-lt.vercel.app" target="_blank" rel="noopener">Kuro kainos Lietuvoje</a> • <a href="https://ev-kainos-lt.vercel.app" target="_blank" rel="noopener">EV įkrovimo kainos</a></p>
         </div>
     </footer>
 </body>
