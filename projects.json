@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 00:19",
+  "updated_at": "2026-11-30 00:38",
   "total_count": 79,
   "projects": [
     {
@@ -87,21 +87,27 @@
       "code": "S-VT-41-26-1862",
       "title": "Žemės sklypo detalusis planas",
       "municipality": "Vilniaus r. sav.",
-      "address": "Nenurodyta",
+      "address": "Kadasto nr. 49...",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Planuojamas žemės sklypo detalusis planas. Projektas vykdomas."
+      "summary": "Planuojamas žemės sklypo detalusis planas. Projektas vykdomas.",
+      "details": {
+        "description": "Vilniaus rajono valstybei detalusis planas žemės sklypo detalų plano planavimui. Tačiau, galėtų leisti keisti naudojimo tipą arba statyti ūkinės pastatų. Projektas vyksta."
+      }
     },
     {
       "code": "S-VT-49-26-1866",
-      "title": "Žemės ūkio paskirties žemės sklypo detalaus plano sprendiniai",
+      "title": "Žemės sklypo detalusis planas",
       "municipality": "Vilniaus r. sav.",
-      "address": "Kadastro Nr. 49...",
+      "address": "Kadasto nr. 49...",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Vilniaus rajone rengiamas detalusis planas žemės ūkio paskirties sklypui. Tai gali leisti keisti naudojimo būdą arba statyti ūkinės paskirties pastatus."
+      "summary": "Vilniaus rajone rengiamas detalusis planas žemės ūkio paskirties sklypui. Tai gali leisti keisti naudojimo būdą arba statyti ūkinės paskirties pastatus.",
+      "details": {
+        "description": "Vilniaus rajono valstybei detalusis planas žemės sklypo detalų plano planavimui. Tačiau, galėtų leisti keisti naudojimo tipą arba statyti ūkinės pastatų."
+      }
     },
     {
       "code": "K-VT-66-26-1867",
