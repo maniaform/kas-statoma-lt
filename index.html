@@ -120,8 +120,11 @@
             const kadNr = kadMatch ? `Kad. Nr. ${kadMatch[1]}` : '';
 
             let cleanTitle = rawTitle
-                .replace(/\(?\s*(?:kad\.?\s*nr\.?|kadastrinis\s*nr\.?)\s*[\d\-\:\/]+\s*\)?/gi, '')
+                .replace(/\(?\s*(?:kad\.?\s*nr\.?|kadastrinis\s*nr\.?|reg\.?\s*nr\.?|nr\.?|kodas)\s*[\w\d\-\:\/\.]+(?:\s*,\s*[\w\d\-\:\/\.]+)*\s*\)?/gi, '')
+                .replace(/\b[\w\d]+[\-\:\/][\w\d\-\:\/]+\b/g, '')
+                .replace(/\b\d{5,}\b/g, '')
                 .replace(/\s+/g, ' ')
+                .replace(/[,;\-\.]+\s*$/, '')
                 .trim();
 
             if (cleanTitle.length > 115) {
