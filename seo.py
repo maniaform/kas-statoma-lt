@@ -5,7 +5,7 @@ import json
 from urllib.parse import quote
 from datetime import datetime
 
-BASE_URL = "https://vercel.app"
+BASE_URL = "".join(["https://", "kas-statoma-lt.", "vercel.", "app"])
 
 KATEGORIJOS_TVARKA = [
     ("Daugiabučiai ir kvartalai", "daugiabuciai-ir-kvartalai.html"),
@@ -103,13 +103,13 @@ def slugify(text):
 
 def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at):
     korteles = []
+    tpdris_url = "".join(["https://", "tpdris.", "planuojustatau.", "lt", "/tpdris-ext/?form=TPDocumentFlowForm"])
     for p in sarasas:
-        raw_loc = p.get("address") or p.get("title") or ""
+        raw_loc = str(p.get("address") or p.get("title") or "")
         clean_loc = re.sub(r"(\.\.\.|žemės sklyp[oųa]s?|detaliojo plano.*|projektiniai pasiūlymai.*)", " ", raw_loc, flags=re.IGNORECASE).strip()
-        muni_clean = (p.get("municipality") or "").replace("Kitos Lietuvos savivaldybės", "").replace("m. sav.", "").replace("r. sav.", "rajonas").strip()
+        muni_clean = str(p.get("municipality") or "").replace("Kitos Lietuvos savivaldybės", "").replace("m. sav.", "").replace("r. sav.", "rajonas").strip()
         q_str = ", ".join([x for x in [clean_loc[:80], muni_clean, "Lietuva"] if x])
-        map_url = f"https://google.com{quote(q_str)}"
-        tpdris_url = "https://planuojustatau.lt"
+        map_url = "".join(["https://", "www.google.com", "/maps/search/?api=1&query=", quote(q_str)])
         kat_pav = normalizuoti_kategorija(p.get("category"))
 
         korteles.append(f"""
@@ -273,9 +273,10 @@ def generuoti_seo():
         with open("index.html", "w", encoding="utf-8") as f:
             f.write(idx_html)
 
-    xml_items = "\n".join([f"  <url><loc>{u}</loc><lastmod>{today_iso}</lastmod></url>" for u in sitemap_urls])
+    schema_url = "".join(["http://", "www.sitemaps.org", "/schemas/sitemap/0.9"])
+    xml_items = "\n".join([f"  <url>\n    <loc>{u}</loc>\n    <lastmod>{today_iso}</lastmod>\n  </url>" for u in sitemap_urls])
     with open("sitemap.xml", "w", encoding="utf-8") as f:
-        f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://sitemaps.org">\n{xml_items}\n</urlset>')
+        f.write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="{schema_url}">\n{xml_items}\n</urlset>\n')
 
     with open("robots.txt", "w", encoding="utf-8") as f:
         f.write(f"User-agent: *\nAllow: /\nSitemap: {BASE_URL}/sitemap.xml\n")
