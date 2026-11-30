@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29 23:59",
+  "updated_at": "2026-11-30 00:19",
   "total_count": 79,
   "projects": [
     {
@@ -105,23 +105,23 @@
     },
     {
       "code": "K-VT-66-26-1867",
-      "title": "Žemės sklypo Panevėžyje detalaus plano sprendiniai",
+      "title": "Detalus planas konkrečiam žemės sklypui Panevėžyje",
       "municipality": "Panevėžio m. sav.",
-      "address": "Kadastro Nr. 6655/0002:274",
+      "address": "Kadasto nr. 6655/0002:274",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Panevėžyje planuojamas detalusis planas konkrečiam žemės sklypui. Dokumentas nustatys statybos ir naudojimo reikalavimus."
+      "summary": "Panevėžio m. sav. planuojamas detalusis planas konkrečiam žemės sklypui. Planuojamas galimas statinys ir teritorijos naudojimo būsena."
     },
     {
       "code": "K-VT-55-26-1868",
-      "title": "Žemės sklypų detalaus plano sprendiniai",
+      "title": "Detalus planas konkrečiam žemės sklypui Vilniuose",
       "municipality": "Vilniaus r. sav.",
-      "address": "Kadastro Nr. 5558/0014:122, 5558/0014...",
+      "address": "Kadasto nr. 5558/0014:122, 5558/0014:123",
       "category": "Sklypų planavimas",
       "stage": "Rengimo etapas • Vykstantis",
       "date": "2026-11-26",
-      "summary": "Vilniaus rajone rengiamas detalusis planas keliems žemės sklypams. Tai apibrėš galimus statinius ir teritorijos naudojimo būdą."
+      "summary": "Vilniaus r. sav. planuojamas detalus planas konkrečiam žemės sklypui. Planuojamas galimas statinys ir teritorijos naudojimo būsena."
     },
     {
       "code": "S-VT-47-26-1868",
