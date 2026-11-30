@@ -19,9 +19,9 @@ def gauti_aktyvu_groq_modeli():
         )
         if r.ok:
             visi = [m["id"] for m in r.json().get("data", [])]
-            for pageidaujamas in ["allam-2-7b", "llama-3.1-8b", "gemma2-9b", "openai/gpt-oss-20b"]:
+            for pageidaujamas in ["openai/gpt-oss-120b", "openai/gpt-oss-20b", "allam-2-7b"]:
                 for m in visi:
-                    if pageidaujamas in m.lower():
+                    if pageidaujamas in m.lower() and "safeguard" not in m.lower():
                         print(f"Pasirinktas aktyvus Groq modelis: {m}")
                         return m
     except Exception as e:
@@ -219,42 +219,37 @@ def analizuoti_su_di(tpdris_korteles, tpdris_sarasas, infostatyba_tekstas, model
     return visi_projektai
 
 def praturtinti_esamus(visi_projektai, modelis):
-    truksta = [p for p in visi_projektai if len((p.get("summary") or "").strip()) < 220 or len((p.get("details") or "").strip()) < 250]
+    truksta = [p for p in visi_projektai if len((p.get("summary") or "").strip()) < 200]
     if not truksta:
         print("Visi projektai jau turi išsamius aprašymus!")
         return visi_projektai
 
-    print(f"Rasta {len(truksta)} projektų su trumpais aprašymais. Praturtiname 12 vnt. (po 2)...")
+    print(f"Rasta {len(truksta)} projektų su trumpais aprašymais. Praturtiname pirmus 6...")
     pagal_koda = {p["code"]: p for p in visi_projektai if p.get("code")}
 
-    for i in range(0, min(len(truksta), 12), 2):
-        grupe = truksta[i:i+2]
+    for i, proj in enumerate(truksta[:6]):
         prompt = (
-            "Atnaujink šiuos 2 Lietuvos statybų/planavimo projektus. Grąžink TIK JSON objektą su raktu 'projects' (masyvas). "
-            "Kiekvienam objektui grąžink:\n"
+            "Atnaujink šį Lietuvos statybų/planavimo projektą. Grąžink TIK JSON objektą su raktu 'projects' (masyvas su 1 elementu). "
+            "Laukai:\n"
             "- 'code': tas pats dokumento kodas\n"
-            "- 'title': trumpas, aiškus objekto esmės pavadinimas BE jokių kadastrinių numerių ir BE savivaldybės dubliavimo (gali būti išskirtinė detalė, pvz. 'prie Neries')\n"
+            "- 'title': trumpas objekto esmės pavadinimas BE kadastrinio numerio ir BE savivaldybės\n"
             "- 'address': tikslus adresas ir kadastrinis numeris (jei yra)\n"
-            "- 'summary': išsamus 4–5 sakinių aprašymas gyventojui, kas tiksliai planuojama, kokia objekto paskirtis ir kokie pokyčiai numatomi kaimynystėje\n"
-            "- 'details': išsami 6–7 sakinių detalios kortelės santrauka su visomis žinomomis detalėmis, planavimo etapu ir procedūromis.\n\n"
-            f"Projektai:\n{json.dumps(grupe, ensure_ascii=False)}"
+            "- 'summary': išsamus 4 sakinių aprašymas gyventojui apie tai, kas planuojama ir ką tai reiškia kaimynystėje\n"
+            "- 'details': 5–6 sakinių detalios kortelės santrauka su planavimo etapu ir procedūromis.\n\n"
+            f"Projektas:\n{json.dumps(proj, ensure_ascii=False)}"
         )
         atnaujinti = kviesti_groq(modelis, prompt)
         sekmingi = 0
         for item in atnaujinti:
             if isinstance(item, dict) and item.get("code") in pagal_koda:
                 k = item["code"]
-                if item.get("title"):
-                    pagal_koda[k]["title"] = item["title"]
-                if item.get("address"):
-                    pagal_koda[k]["address"] = item["address"]
-                if item.get("summary"):
-                    pagal_koda[k]["summary"] = item["summary"]
-                if item.get("details"):
-                    pagal_koda[k]["details"] = item["details"]
+                if item.get("title"): pagal_koda[k]["title"] = item["title"]
+                if item.get("address"): pagal_koda[k]["address"] = item["address"]
+                if item.get("summary"): pagal_koda[k]["summary"] = item["summary"]
+                if item.get("details"): pagal_koda[k]["details"] = item["details"]
                 sekmingi += 1
-        print(f"Grupė {i//2 + 1}: sėkmingai praturtinta {sekmingi} vnt.")
-        time.sleep(16)
+        print(f"Projektas {i + 1}/6 ({proj.get('code')}): praturtinta {sekmingi} vnt.")
+        time.sleep(12)
 
     return list(pagal_koda.values())
 
