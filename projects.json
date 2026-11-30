@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30 07:08",
+  "updated_at": "2026-11-30 07:25",
   "total_count": 80,
   "projects": [
     {
@@ -26,14 +26,14 @@
     },
     {
       "code": "K-VT-52-26-1883",
-      "title": "Karkazų kaimo dalies detalusis planas",
+      "title": "Karkazų kaimo kvartalo detalusis planas",
       "municipality": "Kauno r. sav.",
-      "address": "Karkazų kaimo dalis, Šviesos g., kadastro nr. 5260/0003:64 ir 5260/0003:410",
+      "address": "Garliavos apylinkės sen., Karkazų kaimas, Šviesos g., kadastro Nr. 5260/0003:64, 5260/0003:410",
       "category": "Daugiabučiai ir kvartalai",
-      "stage": "Parengiamasis etapas",
+      "stage": "Parengiamasis etapas – vykdomas",
       "date": "2026-11-27",
-      "summary": "Kaune, Garliavos apylinkės Karkazų kaimo dalyje planuojamas detalusis planas, apimantis apie 2,99 ha plotą. Planuojama įrengti infrastruktūros koridorius, naujus žemės sklypus ir atnaujinti esamus gamtinius bei antropogeninius elementus. Šiame kvartale bus numatyti kelių, pėsčiųjų takų, viešųjų erdvių ir galimų daugiabučių statybų plotai. Projektas siekia gerinti gyvenimo kokybę, užtikrinti tvarkingą teritorijos planavimą ir skatinti tvarų vystymąsi. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas detalusis planas ir renkama visuomenės nuomonė.",
-      "details": "Detaliame plane numatytas infrastruktūros koridorių tinklas, kuris sujungs esamus kelių ir viešųjų transporto mazgus su naujomis gyvenamosiomis zonomis. Bus išskirti nauji žemės sklypai, skirti tiek daugiabučių, tiek individualios statybos projektams, atsižvelgiant į vietos topografiją ir aplinkosaugos reikalavimus. Planuojama išsaugoti ir integruoti natūralius elementus, tokius kaip medžių grupės ir vandens telkiniai, siekiant išlaikyti ekosistemos balansą. Infrastruktūros koridoriai apims tiek automobilių, tiek pėsčiųjų takų, dviračių takų ir viešojo transporto maršrutus, gerinančius susisiekimą su kaimyninėmis teritorijomis. Bus sukurtos viešosios erdvės – aikštelės, žaidimų aikštelės ir žaliosios zonos, skatinančios bendruomenės susibūrimus ir aktyvų gyvenimo būdą. Projektas taip pat numato utiliteto tinklų (vandentiekio, kanalizacijos, elektros) atnaujinimą, kad atitiktų augančios gyventojų skaičiaus poreikius. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas detalusis planas, atliekama viešoji konsultacija ir renkama gyventojų nuomonė dėl siūlomų sprendimų.",
+      "summary": "Nuo 2026 metų lapkričio 27 dienos Kauno rajono savivaldybė pradėjo rengti detalųjį planą Karkazų kaimo dalies, Garliavos apylinkės sen., kvartalui, kurio plotas – apie 2,99 ha. Planuojama įrengti naują infrastruktūros koridorių, suskirstyti teritoriją į kelis žemės sklypus ir numatyti viešų erdvių, pavyzdžiui, vaikų žaidimų aikšteles ir žaliosios zonos. Šis planas leis statyti daugiabučius ir kitus gyvenamuosius pastatus, taip praplės gyvenamąją zoną ir suteiks naujas būstas vietos gyventojams. Dėl planuojamų infrastruktūros objektų ir sklypų pertvarkymo gali keistis kelių eismo tvarka, laikinai apriboti prieiga prie kai kurių teritorijų ir įvykti laikinų statybų darbų. Šiuo metu projektas yra parengiamajame etape, atliekama viešoji konsultacija ir rengiamas galutinis planas.",
+      "details": "Detalusis planas apima 2,99 ha plotą, ribojamą Šviesos gatve, gamtiniais elementais (miškų ir vandens telkiniai) bei antropogeniniais komponentais (esamos gyvenamosios struktūros). Planuojama sukurti infrastruktūros koridorius, kurie suskirstys teritoriją į kelis sklypus, nurodytus kadastro numeriais 5260/0003:64 ir 5260/0003:410. Bus numatytos viešosios erdvės – žaliųjų zonų, vaikų žaidimų aikštelių ir takų, siekiant pagerinti gyvenimo kokybę. Projektas numato naujų daugiabučių ir kitų gyvenamųjų pastatų statybą, taip pat galimybę įrengti komercines paslaugų patalpas vietos gyventojams. Infrastruktūros koridoriai apims naujus vandens, kanalizacijos ir elektros tinklus, kurie bus integruoti į esamą tinklą. Perėjimo laikotarpiu gali būti ribojamas transporto srautas Šviesos gatve, o kai kurios teritorijos bus laikinai uždarytos statybų darbų metu. Šiuo metu vyksta parengiamasis etapas, kuriame atliekama duomenų analizė, viešoji konsultacija ir planų rengimas, o galutinis sprendimas bus priimtas artimiausiu metu.",
       "source": "TPDRIS"
     },
     {
@@ -224,53 +224,62 @@
     },
     {
       "code": "14314",
-      "title": "Žvėrybos savivaldybės Jokūbiškų I detaliojo plano sprendimas",
+      "title": "Jokūbiškų I detaliojo plano sprendimas",
       "municipality": "Šilutės r. sav.",
       "address": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4222/0002:202, Šilutės",
       "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis",
       "date": "2026-11-25 17:11",
-      "source": "TPDRIS"
+      "source": "TPDRIS",
+      "summary": "Planuojama parengti detalųjį planą, kuriame numatomi nauji komerciniai ir pramoniniai objektai Jokūbiškų teritorijoje. Tai reiškia, kad netoliese gali atsirasti sandėliai, gamybinės patalpos ar prekybos centrai, kurie padidins darbo vietų skaičių. Gyventojams gali pasikeisti eismo intensyvumas ir triukšmo lygis, todėl bus svarbu atsižvelgti į transporto infrastruktūros patobulinimus. Vietos bendruomenė turės galimybę dalyvauti viešajame svarstymų procese ir išreikšti savo nuomonę dėl projekto poveikio aplinkai ir gyvenimo kokybei.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kai atliekama išsami teritorijos analizė ir rengiamas detalus planas. Vykdomi viešieji svarstymai, kurių metu gyventojai ir suinteresuotosios šalys gali pateikti pastabas. Taip pat atliekamas aplinkosaugos vertinimas, siekiant įvertinti galimą poveikį gamtai ir triukšmui. Po viešųjų svarstymų ir ekspertų įvertinimo planas pateikiamas savivaldybės tarybai patvirtinimui. Patvirtinus planą, bus pradėta leidimų išdavimas statyboms ir infrastruktūros gerinimui, o projekto įgyvendinimas numatomas per artimiausius kelis metus."
     },
     {
       "code": "K-VT-29-26-1862",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2931/0000:290",
+      "title": "Žemės ūkio paskirties sklypo planas",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus m. sav. Vilniaus k. 2931/0000:290",
       "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 17:00",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą į naują komercinį ir pramoninį objektą. Tai reiškia, kad šioje vietoje galės atsirasti gamybinės patalpos, sandėliai ar biurų kompleksas. Gyventojams tai gali sukelti padidėjusį transporto srautą ir triukšmą, tačiau taip pat atsiras naujų darbo vietų ir galimybė naudotis paslaugomis netoliese. Projekto įgyvendinimas turėtų prisidėti prie vietos ekonomikos stiprinimo, tačiau reikės atsižvelgti į aplinkosaugos ir infrastruktūros reikalavimus.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė teritorijos analizė ir parengiami planavimo dokumentai. Vykdomas viešasis informavimas, o gyventojams suteikiama galimybė pateikti pastabas per viešąjį posėdį. Po pastabų įvertinimo rengiamas galutinis planas, kuris patvirtinamas savivaldybės tarybos. Patvirtinus planą, pradedamas leidimų išdavimo procesas, įskaitant statybos leidimą ir aplinkosaugos leidimus. Visi etapai vykdomi pagal Lietuvos Respublikos teritorinio planavimo įstatymą ir susijusius reglamentus."
     },
     {
       "code": "S-VT-48-26-1864",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4832/0000:480",
+      "title": "Žemės ūkio paskirties žemės sklypas",
       "municipality": "Šiaulių m. sav.",
       "address": "Šiaurės m. sav. Šiaurės k. 4832/0000:480",
       "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 16:50",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą į komercinį ar pramoninį naudojimą. Tai reiškia, kad šioje teritorijoje galės atsirasti naujos įmonės, sandėliai ar gamybinės patalpos. Kaimynystėje tai gali padidinti transporto srautą ir triukšmo lygį, tačiau tuo pačiu suteiks naujų darbo vietų ir galimybių vietos gyventojams. Vietos bendruomenė turės galimybę dalyvauti viešajame svarstymų procese ir išreikšti savo nuomonę apie projekto poveikį.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kai atliekama išankstinė vietovės analizė ir parengiami techniniai dokumentai. Vykdomas aplinkosaugos poveikio vertinimas, siekiant įvertinti galimą poveikį oro, vandens ir dirvožemio kokybei. Parengiamajame etape taip pat atliekama viešoji konsultacija, kurioje gyventojai gali pateikti pastabas ir pasiūlymus. Po šio etapo dokumentai pateikiami kompetentingam savivaldybės planavimo skyriui patvirtinimui. Patvirtinus projektą, pradedamas leidimų išdavimo procesas, įskaitant statybos leidimo ir aplinkosaugos leidimo gavimą."
     },
     {
       "code": "K-VT-50-26-1859",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 5032/0000:580",
+      "title": "Žemės ūkio paskirties žemės sklypas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav. Vilniaus k. 5032/0000:580",
+      "address": "Vilniaus k. 5032/0000:580, Vilniaus m. sav.",
       "category": "Komerciniai ir pramoniniai",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-25 15:43",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą į komercinį ir pramoninį naudojimą. Tai reiškia, kad teritorijoje galėtų atsirasti gamybinės ar logistikos patalpos, kurios sukurs naujas darbo vietas. Gyventojams gali padidėti transporto srautas ir triukšmo lygis, tačiau taip pat pagerės infrastruktūra ir galimi paslaugų patobulinimai. Vietos bendruomenė turės galimybę dalyvauti viešajame svarstyme ir išreikšti savo nuomonę apie projekto įtaką aplinkai.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kai atliekama esamos žemės naudojimo plano peržiūra ir rengiamas naujas planas, leidžiantis komercinį ir pramoninį naudojimą. Vykdomas aplinkos poveikio vertinimas, siekiant įvertinti galimas taršos ir ekosistemos pokyčius. Rengiamas viešas informacijos skelbimas ir organizuojami susirinkimai, kur gyventojai gali pateikti pastabas. Po viešų konsultacijų planas bus patvirtintas savivaldybės taryboje ir pateiktas patvirtinimui atitinkamoms valstybės institucijoms. Gauti leidimai leistų pradėti statybos darbus, kurie bus vykdomi pagal galiojančius statybos ir aplinkosaugos reglamentus."
     },
     {
       "code": "K-VT-27-26-1859",
       "title": "Sklypo Sūkurio g. detalusis planas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Sūkurio g.",
+      "address": "Sūkurio g., Vilniaus m. sav.",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-25",
-      "summary": "Planuojamas sklypo Sūkurio gatvėje detalusis planas. Projektas vykdomas."
+      "summary": "Planuojama parengti detalųjį planą sklypui, esančiam Sūkurio gatvėje, Vilniaus mieste. Tai reiškia, kad bus nustatyti pastatų aukščiai, statybų tankis ir lauko erdvės naudojimas. Gyventojai galės geriau suprasti, kaip keisis jų aplinka ir kokios bus naujos infrastruktūros galimybės. Projekto įgyvendinimas siekia užtikrinti tvarkingą teritorijos vystymą ir išsaugoti gyvenamosios aplinkos kokybę.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama detaliojo plano rengimo dokumentacija. Vyksta viešoji konsultacija, kurioje gyventojai gali pateikti savo pastabas ir pasiūlymus dėl planuojamų statybų ir erdvių naudojimo. Po konsultacijų dokumentai bus peržiūrimi savivaldybės planavimo skyriuje ir patvirtinti teisės aktų reikalavimais. Įgyvendinant planą bus atliekama aplinkos poveikio vertinimo analizė, siekiant užtikrinti, kad nauji statiniai nekenktų aplinkai. Galutinis detalusis planas bus patvirtintas savivaldybės tarybos sprendimu ir paskelbtas oficialioje svetainėje."
     },
     {
       "code": "K-VT-25-26-1860",
@@ -280,7 +289,8 @@
       "category": "Daugiabučiai ir kvartalai",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-25",
-      "summary": "Planuojamas Monciškių gyvenvietės detalusis išplanavimas. Projektas vykdomas."
+      "summary": "Planuojama parengti išsamų Monciškių gyvenvietės teritorijos išplanavimą, kuris apims naujų gyvenamųjų blokų, infrastruktūros ir viešųjų erdvių išdėstymą. Projektas numato didesnį gyventojų skaičių ir naujas transporto bei paslaugų galimybes. Tai reiškia, kad kaimynystėje atsiras nauji takai, parkai ir prekybos patalpos, kurie pagerins gyvenimo kokybę. Taip pat bus numatytos priemonės, siekiant išsaugoti esamą žaliosios erdvės dalį ir sumažinti galimą triukšmo poveikį.",
+      "details": "Šiuo metu projektas yra parengiamajame etape, kuriame atliekama išankstinė teritorijos analizė ir duomenų rinkimas. Vyksta viešas konsultavimas, kurio metu gyventojai gali pateikti pastabas ir pasiūlymus. Po konsultacijų bus parengta išplėtota planavimo dokumentacija, įskaitant detalų žemėlapį ir statybos leidimų projektus. Vėliau projektas bus pateiktas patvirtinimui savivaldybės taryboje, o po patvirtinimo prasidės leidimų išdavimas statybų rangovams. Visi etapai vykdomi pagal Lietuvos Respublikos teritorinio planavimo įstatymą ir susijusius reglamentus."
     },
     {
       "code": "K-VT-29-26-1861",
