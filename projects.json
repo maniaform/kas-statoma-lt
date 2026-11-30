@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 08:10",
-  "total_count": 84,
+  "updated_at": "2026-11-30 17:02",
+  "total_count": 85,
   "projects": [
     {
       "code": "K-VT-52-26-1884",
@@ -12,6 +12,18 @@
       "date": "2026-11-30",
       "summary": "Šiame projekte koreguojamas detalusis planas, susijęs su žemės sklypu J. Janonio g. 68B Kačerginės mikrorajone. Pagrindinis tikslas – atnaujinti teritorijos planavimo duomenis pagal Lietuvos Respublikos teritorijų planavimo įstatymo 28 straipsnio 9 dalį. Planas numato naujas statybų ribas, želdynų išsaugojimą ir infrastruktūros patobulinimus. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas projekto dokumentų paketas ir atliekama viešoji konsultacija. Projekto įgyvendinimas turės įtakos kaimynų gyvenimo aplinkai, suteikdamas geresnę infrastruktūrą ir aiškesnę žemės naudojimo schemą.",
       "details": "Projektą administruoja Kauno rajono savivaldybės administracija, o planavimo organiažą įgaliota Justina Pliskauskienė. Detaliojo plano koregavimas yra numatytas pagal sprendimą Nr. 347, priimtą 2002‑12‑03, ir atitinka TPD rūšį – detalųjį planą. Šiame etape rengiamas projekto dokumentų rinkinys, įskaitant naują žemės sklypo ribų schemą ir infrastruktūros planus. Viešoji konsultacija bus skelbiama per oficialius kanalus iki 2026‑12‑15. Po parengiamojo etapo projektas pereis į rengimo etapą, kuriame bus patvirtinami galutiniai planai. Visi suinteresuoti gyventojai kviečiami teikti pastabas ir pasiūlymus per nurodytą terminą. Projekto įgyvendinimas numatomas 2027‑m. pabaigoje, o galutiniai rezultatai bus įtraukti į vietos žemėlapį.",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "K-VT-27-26-1895",
+      "title": "Šiaurės vakarų pramonės rajono detaliojo plano koregavimas",
+      "municipality": "Panevėžio m. sav.",
+      "address": "Panevėžio miesto sav., Panevėžio apskritis",
+      "category": "Komerciniai ir pramoniniai",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-30",
+      "summary": "Šiaurės vakarų pramonės rajono teritorijoje bus atliktas detaliojo plano koregavimas, siekiant atnaujinti teritorijos naudojimo paskirtį ir infrastruktūros planavimą. Projektas numato naujų pramonės ir logistikos objektų įrengimą, taip pat kelių bei techninių tinklų plėtrą. Tai turės įtakos vietos gyventojams, nes padidės transporto srautas ir galimi triukšmo bei teršalų padidėjimai, tačiau taip pat sukurs naujas darbo vietas. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas projekto dokumentacija ir atliekama viešoji konsultacija.",
+      "details": "Detaliojo plano koregavimo projektas (REG65099676) yra priimtas Panevėžio miesto savivaldybės administracijos. Šiame etape rengiamas išsamus planas, kuriame apibrėžiamos naujos pramonės zonos ribos, infrastruktūros plėtros prioritetai ir aplinkos apsaugos priemonės. Projektas apima kelių tinklo plėtrą, techninių tinklų (elektra, vanduo, kanalizacija) atnaujinimą ir logistikos centų įrengimą. Bus atlikta poveikio aplinkai analizė, siekiant sumažinti triukšmo ir oro taršos lygį. Gyventojams bus suteikta galimybė teikti pastabas per viešąją konsultaciją, kuri truks iki 2026-12-15. Po šio etapo planas bus pateiktas patvirtinimui, o vėliau prasidės įgyvendinimo (rengimo) etapas, kai prasidės statybos darbai.",
       "source": "TPDRIS"
     },
     {
@@ -627,27 +639,33 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
-      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius",
+      "summary": "Planuojama 52,6 ha teritorijos detaliojo plano koregavimo Kauno rajone, siekiant atnaujinti žemės naudojimo paskirtį ir infrastruktūros planavimą. Šiame projekte bus peržiūrimi esami žemės sklypai, numatomi nauji statybų leidimai ir patobulinimai viešajam transportui. Gyventojams gali pasikeisti leidžiamų statybų tipai, galimi nauji parkų ar žaliųjų zonų plotai bei geresnis kelių tinklo susiejimas. Projekto įgyvendinimas turėtų pagerinti gyvenimo kokybę ir skatinti vietos ekonominį augimą.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išsami teritorijos analizė ir duomenų rinkimas. Vykdomas viešas informavimas ir konsultacijos su gyventojais bei suinteresuotomis šalimis. Parengiamajame etape taip pat atliekamas aplinkos poveikio vertinimas ir sudaromi preliminarūs planų variantai. Po šio etapo projektas pateikiamas Kauno rajono savivaldybės tarybai patvirtinimui, kur bus priimtas galutinis sprendimas dėl plano koregavimo. Vykdymo procedūros apima leidimų išdavimą, statybų leidimų peržiūrą ir galutinį planų įregistravimą registrų centras."
     },
     {
       "code": "K-VT-41-26-1848",
       "title": "Vilniaus rajono detaliojo plano koregavimas",
       "municipality": "Vilniaus r. sav.",
-      "address": "Vilniaus k. 1, Vilnius",
+      "address": "Vilniaus k. 1, Vilnius (kadastrinis numeris: 1)",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
-      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius",
+      "summary": "Planuojama 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės gatvių detaliojo plano korekcija. Tai reiškia, kad bus peržiūrėti ir atnaujinti žemės naudojimo paskirtys, infrastruktūros projektai ir statybų leidimai. Gyventojai galės matyti, kaip keisis kelių, parkų ir viešųjų erdvių išplanavimas. Projektas siekia gerinti gyvenimo kokybę, skatinti tvarų vystymąsi ir užtikrinti geresnį susisiekimą.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama pradinė duomenų analizė ir teritorijos žemėlapio paruošimas. Vykdomi viešieji konsultacijų posėdžiai, kuriuose gyventojai gali pateikti pastabas ir pasiūlymus. Po to atliekamas aplinkos poveikio vertinimas ir sudaroma detaliojo plano projekto dokumentacija. Parengtas projektas pateikiamas Vilniaus rajono savivaldybės tarybai patvirtinimui, o po patvirtinimo įgyvendinamas per statybų leidimų išdavimą. Visi etapai numatyti iki 2027 metų pabaigos."
     },
     {
       "code": "K-VT-41-26-1849",
       "title": "Vilniaus rajono detaliojo plano koregavimas",
       "municipality": "Vilniaus r. sav.",
-      "address": "Vilniaus k. 1, Vilnius",
+      "address": "Vilniaų k. 1, Vilnius",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
-      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius",
+      "summary": "Planuojama atnaujinti detalųjį planą 52,6 ha teritorijai netoli Mechanikų ir J. S. Žemės gatvių. Tai leis efektyviau paskirstyti žemės naudojimą, įskaitant naujus gyvenamuosius ir komercinius objektus. Gyventojams tai reiškia galimą infrastruktūros gerinimą, pavyzdžiui, kelių ir viešojo transporto plėtrą. Taip pat bus numatyta žaliosios erdvės ir viešųjų paslaugų integracija, kas pagerins gyvenimo kokybę kaimynystėje.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama esamos teritorijos analizė ir duomenų rinkimas. Vykdomi viešieji konsultacijų posėdžiai, kuriuose gyventojai gali išreikšti savo nuomonę ir pasiūlymus. Po konsultacijų bus parengta planavimo dokumentacija, atitinkanti vietos savivaldybės reikalavimus. Dokumentai bus pateikti patvirtinimui įgaliotoms institucijoms, o po patvirtinimo įsigalios naujas detalusis planas. Vykdant šį procesą bus laikomasi Lietuvos Respublikos teritorinio planavimo įstatymo nuostatų ir viešojo informavimo principų."
     },
     {
       "code": "K-VT-25-26-1844",
@@ -657,7 +675,9 @@
       "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-25 09:06",
-      "description": "Preparation of detailed plans for Kaunas district"
+      "description": "Preparation of detailed plans for Kaunas district",
+      "summary": "Planuojama atnaujinti Kauno rajono detaliojo plano teritoriją, kad atitiktų naujausius teritorinio planavimo reikalavimus. Tai reiškia, kad bus peržiūrimos esamos žemės naudojimo ribos ir galimi nauji statybų leidimai. Gyventojai galės matyti, kaip keisis infrastruktūra, pėsčiųjų takai ir žaliosios erdvės. Projekto įgyvendinimas turėtų pagerinti gyvenimo kokybę ir skatinti tvarų rajono vystymąsi.",
+      "details": "Šiuo metu projektas yra „Preparation“ (paruošimo) etape, kuriame rengiamas detalus planas ir atliekama pradinė duomenų analizė. Vykdomi vieši konsultacijų susitikimai, kurių metu gyventojai gali pateikti pastabas ir pasiūlymus dėl planuojamų pokyčių. Parengiamas aplinkosaugos vertinimas, siekiant įvertinti galimą poveikį natūralioms ir kultūrinėms vertybėms. Dokumentai perduodami Kauno rajono savivaldybei patvirtinimui ir koordinuojami su kitomis suinteresuotomis institucijomis. Po patvirtinimo planas bus paskelbtas oficialioje svetainėje ir įgyvendinamas pagal nustatytą laiko grafiką."
     },
     {
       "code": "K-VT-78-26-1849",
@@ -667,17 +687,21 @@
       "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-25 09:06",
-      "description": "Preparation of detailed plans for Kaunas district"
+      "description": "Preparation of detailed plans for Kaunas district",
+      "summary": "Planuojama atnaujinti ir patikslinti detalųjį planą Kauno rajone, siekiant geriau atspindėti esamą žemės naudojimą ir ateities plėtros poreikius. Šis planas reguliuos statybų leidimus, infrastruktūros plėtrą ir želdynų tvarkymą. Gyventojams tai reiškia galimybę gauti aiškesnes gaires dėl statybų ir geresnį kaimynystės planavimą. Taip pat numatomi vieši susirinkimai, kuriuose gyventojai galės išreikšti savo nuomonę ir pasiūlymus.",
+      "details": "Šiuo metu projektas yra pasiruošimo (Preparation) etape, kuriame atliekama esamos informacijos rinkimo ir analizės veikla. Parengiamas detalus planas, įskaitant žemės sklypų ribų, pastatų aukščio, statybų tankio ir infrastruktūros reikalavimus. Vykdomi vieši konsultacijų procesai, kurių metu gyventojai ir suinteresuotosios šalys gali pateikti pastabas. Po konsultacijų periodo planas bus peržiūrimas ir patvirtintas savivaldybės planavimo komiteto. Vėliau planas pateikiamas patvirtinimui vietos savivaldybei ir, jei būtina, nacionaliniam planavimo institucijai. Tikėtina, kad galutinis planas bus priimtas per artimiausius 12–18 mėnesių."
     },
     {
       "code": "K-VT-25-26-1850",
       "title": "Kauno rajono detaliojo plano koregavimas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Žemės k., 4",
+      "address": "Vilnius, Žemės k., 4",
       "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-25 09:06",
-      "description": "Preparation of detailed plans for Kaunas district"
+      "description": "Preparation of detailed plans for Kaunas district",
+      "summary": "Planuojama parengti detalųjį planą Kauno rajonui, kuris apibrėš žemės naudojimo paskirtis, statybų ribas ir infrastruktūros plėtrą. Šiame etape bus surinkti duomenys apie esamus pastatus, kelių tinklus ir žaliąsias zonas. Gyventojai galės teikti pastabas per viešąjį konsultacijų procesą, kuris vyks per ateinančius du mėnesius. Patvirtinus planą, bus galima pradėti statybų leidimų išdavimą ir įgyvendinti numatytus projektus, kas galėtų pakeisti kaimynystės išvaizdą ir paslaugų prieinamumą.",
+      "details": "Šiuo metu projektas yra „Preparation“ (paruošimo) stadijoje, kurioje atliekama išsami vietovės analizė ir duomenų rinkimas. Parengiamas detalus planas, kuriame numatomos naujos statybos zonos, viešosios erdvės ir infrastruktūros patobulinimai. Vykdomas aplinkosaugos poveikio vertinimas, siekiant užtikrinti, kad planas atitiktų nacionalinius ir ES reikalavimus. Po projekto paruošimo, planas pateikiamas viešam svarstymui, o gyventojai kviečiami teikti komentarus ir pasiūlymus. Surinkta informacija ir pastabos įtraukiamos į galutinį planą, kuris vėliau patvirtinamas savivaldybės tarybos sprendimu."
     },
     {
       "code": "K-VT-41-26-1851",
