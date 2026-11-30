@@ -109,12 +109,13 @@ def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at)
         clean_loc = re.sub(r"(\.\.\.|žemės sklyp[oųa]s?|detaliojo plano.*|projektiniai pasiūlymai.*)", " ", raw_loc, flags=re.IGNORECASE).strip()
         muni_clean = str(p.get("municipality") or "").replace("Kitos Lietuvos savivaldybės", "").replace("m. sav.", "").replace("r. sav.", "rajonas").strip()
         q_str = ", ".join([x for x in [clean_loc[:80], muni_clean, "Lietuva"] if x])
-        map_url = "".join(["https://", "www.google.com", "/maps/search/?api=1&query=", quote(q_str)])
+        map_url = "".join(["https://", "://google.com", "/maps/search/?api=1&query=", quote(q_str)])
         kat_pav = normalizuoti_kategorija(p.get("category"))
 
         korteles.append(f"""
         <article class="project-card">
             <div>
+                <div class="source-tag">Šaltinis: {p.get('source', 'TPDRIS')}</div>
                 <div class="card-top">
                     <span class="cat-badge">{kat_pav}</span>
                     <span class="code-badge">{p.get('code', '')}</span>
@@ -129,12 +130,13 @@ def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at)
                     <span>📅 {p.get('date', '')}</span>
                 </div>
                 <div class="action-links">
-                    <a href="{map_url}" target="_blank" rel="noopener" class="btn-link btn-map">🗺️ Vieta žemėlapyje</a>
-                    <a href="{tpdris_url}" target="_blank" rel="noopener" class="btn-link">📄 TPDRIS registras ↗</a>
+                    <a href="{map_url}" target="_blank" rel="noopener noreferrer" class="btn-link btn-map">🗺️ Vieta žemėlapyje</a>
+                    <a href="{tpdris_url}" target="_blank" rel="noopener noreferrer" class="btn-link">📄 Registras ↗</a>
                 </div>
             </div>
         </article>
         """)
+
     html = f"""<!DOCTYPE html>
 <html lang="lt">
 <head>
@@ -147,13 +149,13 @@ def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at)
 <body>
     <header class="header">
         <div class="container header-inner">
-            <a href="../index.html" class="logo" style="text-decoration:none; color:white;">🏗️ Kas <span>statoma</span> Lietuvoje?</a>
+            <a href="../index.html" class="logo" style="text-decoration:none; color:white;">🏗️ Kas <span class="green">statoma</span> <span class="orange">Lietuvoje?</span></a>
             <div class="update-badge">Atnaujinta: {updated_at}</div>
         </div>
     </header>
     <main class="container">
         <section class="hero-box">
-            <a href="../index.html" style="color:#f59e0b; text-decoration:none; font-size:0.85rem; font-weight:700;">← Grįžti į visos Lietuvos paiešką</a>
+            <a href="../index.html" style="color:#f97316; text-decoration:none; font-size:0.85rem; font-weight:700;">← Grįžti į visos Lietuvos paiešką</a>
             <h1 class="hero-title" style="margin-top:10px;">{antraste}</h1>
             <p class="hero-sub" style="margin-bottom:0;">{santrauka}</p>
         </section>
@@ -163,7 +165,8 @@ def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at)
     </main>
     <footer class="footer">
         <div class="container">
-            <p>Duomenų šaltinis: Valstybinis teritorijų planavimo dokumentų registras (TPDRIS).</p>
+            <p>Duomenų šaltiniai: Valstybinis teritorijų planavimo dokumentų registras (TPDRIS) ir IS Infostatyba.</p>
+            <p style="margin-top: 8px;">Taip pat sekite: <a href="https://vercel.app" target="_blank" rel="noopener">Kuro kainos Lietuvoje</a> • <a href="https://vercel.app" target="_blank" rel="noopener">EV įkrovimo kainos</a></p>
         </div>
     </footer>
 </body>
@@ -213,9 +216,7 @@ def generuoti_seo():
         slug = slugify(sav)
         failas = f"savivaldybes/{slug}.html"
         sitemap_urls.append(f"{BASE_URL}/{failas}")
-        sav_nuorodos.append(
-            f'<a href="{failas}" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">{sav} ({len(sarasas)})</a>'
-        )
+        sav_nuorodos.append(f'<a href="{failas}">{sav} ({len(sarasas)})</a>')
 
         kategorijos = list({x.get("category", "Sklypų planavimas") for x in sarasas})
         pirmas = next(iter(sarasas), {})
@@ -237,9 +238,7 @@ def generuoti_seo():
         sarasas = pagal_kat.get(kat, [])
         failas = f"paskirtis/{failo_pav}"
         sitemap_urls.append(f"{BASE_URL}/{failas}")
-        kat_nuorodos.append(
-            f'<a href="{failas}" style="padding:6px 12px; background:white; border:1px solid #cbd5e1; border-radius:8px; text-decoration:none; color:#0f172a;">{kat} ({len(sarasas)})</a>'
-        )
+        kat_nuorodos.append(f'<a href="{failas}">{kat} ({len(sarasas)})</a>')
 
         savivaldybes_sarasas = list({x.get("municipality", "") for x in sarasas if x.get("municipality")})
         pirmas = next(iter(sarasas), {})
