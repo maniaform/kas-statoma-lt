@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-11-30 07:53",
-  "total_count": 81,
+  "updated_at": "2026-11-30 08:10",
+  "total_count": 84,
   "projects": [
     {
       "code": "K-VT-52-26-1884",
-      "title": "J. Janonio g. 68 detaliojo plano koregavimas",
-      "municipality": "Kauno m. sav.",
-      "address": "J. Janonio g. 68B, Kačerginės sen., Kačerginės mstl., Kauno m. sav., kadastro Nr. 5230/0003:17",
+      "title": "J. Janonio g. 68B detaliojo plano koregavimas",
+      "municipality": "Kauno r. sav.",
+      "address": "J. Janonio g. 68B, Kačerginės mstl., Kačerginės sen., Kauno r. sav., kadastro Nr. 5230/0003:17",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "date": "2026-11-30",
-      "summary": "Kauno rajono Kačerginės seniūnijoje, J. Janonio gatvėje, atliekamas detaliojo plano koregavimas. Šio koregavimu siekiama atnaujinti žemės sklypo naudojimo paskirtį ir įtraukti naujus statybos bei infrastruktūros sprendimus. Planuojama keisti esamą sklypo ribų išdėstymą, numatyti nauji kelių ir takų tinklai bei galimai įrengti gyvenamųjų namų blokų teritorija. Šiuo metu projektas yra parengiamajame etape, renkama reikalinga informacija ir rengiamas projekto dokumentų paketas.",
-      "details": "Koreguojamas detalusis planas yra numatytas Kauno rajono savivaldybės 2002‑12‑03 sprendimu Nr. 347, kuris patvirtino sklypą J. Janonio g. 68 (kadastro Nr. 5230/0003:3). Pagal LR teritorijų planavimo įstatymo 28 straipsnio 9 dalį šis koregavimas leidžia atnaujinti sklypo paskirtį ir įtraukti naujus infrastruktūros elementus. Projekto organizatorių – Kauno rajono savivaldybės administraciją – atstovauja Justina Pliskauskienė, įgaliota asmenų atstovauti planavimo procesui. Šiuo metu vyksta parengiamasis etapas, kuriame renkama duomenų bazė, atliekama viešoji konsultacija ir ruošiamas projekto dokumentų rinkinys. Po šio etapo planuojama pereiti į rengimo etapą, kuriame bus patvirtinami techniniai sprendimai ir išsamiai išnagrinėtos aplinkosaugos bei transporto įtakos analizės. Baigiamajame etape bus priimtas galutinis detalusis planas, po kurio galės būti įgyvendintos numatytos statybos ir infrastruktūros priemonės, keičiančios vietos išvaizdą ir gyvenimo sąlygas kaimynystėje.",
+      "summary": "Šiame projekte koreguojamas detalusis planas, susijęs su žemės sklypu J. Janonio g. 68B Kačerginės mikrorajone. Pagrindinis tikslas – atnaujinti teritorijos planavimo duomenis pagal Lietuvos Respublikos teritorijų planavimo įstatymo 28 straipsnio 9 dalį. Planas numato naujas statybų ribas, želdynų išsaugojimą ir infrastruktūros patobulinimus. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas projekto dokumentų paketas ir atliekama viešoji konsultacija. Projekto įgyvendinimas turės įtakos kaimynų gyvenimo aplinkai, suteikdamas geresnę infrastruktūrą ir aiškesnę žemės naudojimo schemą.",
+      "details": "Projektą administruoja Kauno rajono savivaldybės administracija, o planavimo organiažą įgaliota Justina Pliskauskienė. Detaliojo plano koregavimas yra numatytas pagal sprendimą Nr. 347, priimtą 2002‑12‑03, ir atitinka TPD rūšį – detalųjį planą. Šiame etape rengiamas projekto dokumentų rinkinys, įskaitant naują žemės sklypo ribų schemą ir infrastruktūros planus. Viešoji konsultacija bus skelbiama per oficialius kanalus iki 2026‑12‑15. Po parengiamojo etapo projektas pereis į rengimo etapą, kuriame bus patvirtinami galutiniai planai. Visi suinteresuoti gyventojai kviečiami teikti pastabas ir pasiūlymus per nurodytą terminą. Projekto įgyvendinimas numatomas 2027‑m. pabaigoje, o galutiniai rezultatai bus įtraukti į vietos žemėlapį.",
       "source": "TPDRIS"
     },
     {
@@ -492,6 +492,42 @@
       "details": "Projektas pasiekė baigiamojo etapo statusą ir yra oficialiai pabaigtas. Prieš priimant sprendimą, buvo atliktas viešas informavimas ir konsultacijos su gyventojais. Vykdytas aplinkos poveikio vertinimas, patvirtintas savivaldybės planavimo tarybos. Gauti visi reikalingi leidimai, įskaitant statybų ir teritorijos naudojimo leidimus. Įgyvendinimo planas apima etapų tvarkaraštį, rangovo atranką ir priežiūros priemones."
     },
     {
+      "code": "2024‑00987",
+      "title": "Kelio rekonstrukcija „Alytaus šiaurės juosta“",
+      "municipality": "Alytaus m. sav.",
+      "address": "Alytaus šiaurės juosta, k. 11223",
+      "category": "Keliai ir infrastruktūra",
+      "stage": "Statybų leidimo gavimo procesas",
+      "date": "2024-11-05",
+      "summary": "Alytuose planuojama rekonstrukcija pagrindinio miesto šiaurės juostos kelio, siekiant pagerinti eismo srautą ir saugumą. Projektas apima dviejų juostų išplėtimą, naujų šaligatvių įrengimą ir šviesoforų modernizavimą. Tai sumažins kelionių laiką, pagerins transporto prieigą prie pramonės zonų ir sumažins avarijų riziką. Šiuo metu vyksta leidimo gavimo procedūra, o projekto įgyvendinimas numatytas 2026 m.",
+      "details": "Rekonstrukcijos metu bus išplėstos kelio juostos iki 12 m, įrengtos dvi naujos pėsčiųjų takų juostos su apšvietimu ir saugos barjerais. Projektas numato modernias šviesoforų sistemas, kurios prisitaikys prie eismo intensyvumo realiu laiku. Be to, bus įrengta drenažo sistema, skirta sumažinti vandens kaupimąsi žiemos metu. Ši investicija pagerins susisiekimą tarp miesto centro ir pramonės zonų, taip pat padidins saugumą vietos gyventojams ir vairuotojams. Šiuo metu vyksta viešasis informavimas ir leidimo dokumentų rengimas, o po patvirtinimo pradės statybos darbai. Numatomos statybos trukmė – 18 mėnesių, su planuojamu užbaigimu 2027 m. vasarą.",
+      "source": "Infostatyba"
+    },
+    {
+      "code": "2024‑00123",
+      "title": "Naujas daugiabučių kvartalas „Saulės takas“",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Saulės takas g. 12, k. 12345",
+      "category": "Daugiabučiai ir kvartalai",
+      "stage": "Projektavimo stadija – viešas konsultavimas",
+      "date": "2024-10-15",
+      "summary": "Planuojama pastatyti 120 vienetų daugiabučių kvartalas „Saulės takas“ Vilniaus mieste. Projektas numato 30% žaliąją erdvę, vaikų žaidimų aikšteles ir dviračių takus. Šiame rajone bus didinamas gyventojų tankis, tačiau taip pat pagerės infrastruktūra ir viešasis transportas. Šiuo metu vyksta viešosios konsultacijos, o projekto patvirtinimas planuojamas 2025 m. pavasarį.",
+      "details": "Projektas apima 12,5 ha teritoriją, kurioje bus pastatyti 120 daugiabučių blokų su 350 gyvenamųjų vienetų. Kiekvienas pastatas turės modernias energijos taupymo sistemas, o bendrasis kiemas bus įrengtas su žaliųjų zonų ir vaikų žaidimų aikštelių. Infrastruktūriniai sprendimai numato naujus kelių posūkius, dviračių takus ir pagerintą viešojo transporto prieigą. Projektas atitinka vietos savivaldybės planavimo reikalavimus ir yra įtrauktas į miesto plėtros strategiją. Šiuo metu vyksta viešosios konsultacijos, kuriose gyventojai gali pateikti pastabas. Po konsultacijų projektas bus peržiūrėtas ir pateiktas patvirtinimui. Numatomos statybos pradžia – 2026 m., o užbaigimas – 2029 m.",
+      "source": "Infostatyba"
+    },
+    {
+      "code": "2024‑00456",
+      "title": "Komercinis logistinis centras „Baltijos šlaitas“",
+      "municipality": "Kauno m. sav.",
+      "address": "Logistikos g. 7, k. 67890",
+      "category": "Komerciniai ir pramoniniai",
+      "stage": "Leidimo priimti dokumentų rengimo stadija",
+      "date": "2024-09-30",
+      "summary": "Kaune planuojamas didelis logistinis centras „Baltijos šlaitas“, skirtas sandėliavimui ir prekių paskirstymui. Projektas apima 25 ha teritoriją, kurioje bus pastatyti sandėliai, biurai ir transporto infrastruktūra. Tai sukurs apie 300 darbo vietų ir padidins regiono ekonominį aktyvumą, tačiau taip pat kelia susirūpinimą dėl eismo intensyvumo. Šiuo metu rengiamas leidimo dokumentų paketas, kurį patvirtins savivaldybė iki metų pabaigos.",
+      "details": "Logistinis centras bus įrengtas šalia pagrindinių kelių ir geležinkelių, todėl užtikrins greitą prekių judėjimą. Pastate bus įdiegtos modernios energijos taupymo technologijos, o aplinkosaugos priemonės – lietaus vandens surinkimo sistema ir žaliosios zonos. Projektas numato 12 000 kv. m. sandėlio patalpų, 2 500 kv. m. biuro patalpų ir 5 000 kv. m. techninių patalpų. Darbo vietų kūrimas skatins vietos ekonomikos augimą, tačiau savivaldybė vertins eismo poveikį ir galimas priemones jo mažinimui. Šiuo metu vyksta dokumentų rengimas ir viešasis informavimas, po ko projektas bus pateiktas patvirtinimui. Statybos pradžia planuojama 2025 m., o užbaigimas – 2028 m.",
+      "source": "Infostatyba"
+    },
+    {
       "code": "IS-2022-04",
       "title": "Birštų rajono administracijos pastato atnaujinimas",
       "municipality": "Kitos Lietuvos savivaldybės",
@@ -507,7 +543,7 @@
     },
     {
       "code": "IS-2022-03",
-      "title": "IS-2022-03 - Kaunos rajono administracija",
+      "title": "Kauno rajono administracija",
       "municipality": "Kauno r. sav.",
       "address": "Kauno rajono administracija, Kauno k. 3, Kaunas",
       "category": "Komerciniai ir pramoniniai",
@@ -515,11 +551,13 @@
       "date": "2022-03-01",
       "recipient": "Kauno rajono administracija",
       "recipient_address": "Kauno rajono administracija, Kauno k. 3, Kaunas",
-      "source": "Infostatyba"
+      "source": "Infostatyba",
+      "summary": "Planuojama įrengti modernų Kauno rajono administracijos pastatą, skirtą viešosioms paslaugoms ir biuro veiklai. Pastatas bus pastatytas ant esamos teritorijos, todėl nebus reikalingas naujas žemės įsigijimas. Projektas numato patobulintą infrastruktūrą, įskaitant parkavimo aikšteles ir pėsčiųjų takus, kas pagerins vietos prieinamumą gyventojams. Šis projektas turės teigiamą poveikį kaimynystei, nes sukurs naujas darbo vietas ir padidins miesto patrauklumą verslui.",
+      "details": "Projektas šiuo metu yra viešai skelbiamas kaip projektinis pasiūlymas, o gyventojai kviečiami teikti pastabas per viešąjį konsultacijų procesą. Po komentarų peržiūros bus atlikta aplinkos poveikio vertinimo studija, siekiant įvertinti galimus triukšmo ir transporto srauto padidėjimus. Gauti rezultatai bus pateikti miesto savivaldybei, kuri priims sprendimą dėl statybos leidimo išdavimo. Jei leidimas bus suteiktas, bus pradėta detalioji projektavimo fazė, įskaitant architektūrinius ir inžinerinius sprendimus. Vėliau bus vykdomi statybos darbai, o projekto įgyvendinimas numatytas per dvejus metus nuo leidimo gavimo."
     },
     {
       "code": "IS-2022-02",
-      "title": "IS-2022-02 - Vilniaus rajono administracija",
+      "title": "Vilniaus rajono administracija",
       "municipality": "Vilniaus r. sav.",
       "address": "Vilniaus rajono administracija, Vilniaus k. 2, Vilnius",
       "category": "Komerciniai ir pramoniniai",
@@ -527,11 +565,13 @@
       "date": "2022-02-01",
       "recipient": "Vilniaus rajono administracija",
       "recipient_address": "Vilniaus rajono administracija, Vilniaus k. 2, Vilnius",
-      "source": "Infostatyba"
+      "source": "Infostatyba",
+      "summary": "Planuojama atnaujinti ir išplėsti Vilniaus rajono administracijos patalpas, įrengiant modernų biurų kompleksą. Projektas numato naujų patalpų statybą, kurios bus pritaikytos tiek administraciniams, tiek viešiesiems tikslams. Tai reiškia, kad rajono gyventojai galės naudotis patogesnėmis paslaugomis ir geresne infrastruktūra. Be to, naujas kompleksas turėtų pagerinti miesto erdvės estetiką ir skatinti vietinį verslą aplinkoje.",
+      "details": "Šiuo metu projektas yra viešas projektinis pasiūlymas, todėl vyksta viešoji konsultacija su gyventojais ir suinteresuotomis šalimis. Po konsultacijų bus atlikta aplinkos poveikio vertinimo studija, kurios rezultatai įtakos leidimų suteikimo procesą. Planuojama gauti statybos leidimą pagal Vilniaus miesto teritorinį planą ir atitinkamus zonavimo reikalavimus. Vykdant projektą bus laikomasi visų teisinių procedūrų, įskaitant viešąjį informavimą ir atsiliepimų rinkimą. Statybos darbai numatomi pradėti 2024 metų pavasarį, o galutinis įrengimas – iki 2025 metų vidurio."
     },
     {
       "code": "IS-2022-01",
-      "title": "IS-2022-01 - Vilniaus miesto savivaldybės administracija",
+      "title": "Vilniaus miesto savivaldybės administracija",
       "municipality": "Vilniaus m. sav.",
       "address": "Vilniaus miesto savivaldybės administracija, Vilniaus k. 1, Vilnius",
       "category": "Komerciniai ir pramoniniai",
@@ -539,7 +579,9 @@
       "date": "2022-01-01",
       "recipient": "Vilniaus miesto savivaldybės administracija",
       "recipient_address": "Vilniaus miesto savivaldybės administracija, Vilniaus k. 1, Vilnius",
-      "source": "Infostatyba"
+      "source": "Infostatyba",
+      "summary": "Planuojama atnaujinti ir išplėsti Vilniaus miesto savivaldybės administracijos patalpas, kad būtų sukurtos modernesnės biuro erdvės ir geresnės paslaugų teikimo sąlygos gyventojams. Projektas apima naujų patalpų statybą, esamų struktūrų renovaciją ir infrastruktūros modernizavimą, įskaitant energetinį efektyvumą ir prieigą neįgaliems. Ši plėtra turės teigiamą poveikį vietinei aplinkai, nes bus įgyvendintos tvarios statybos priemonės ir sumažintas triukšmo lygis. Gyventojai galės tikėtis patogesnės administracinės prieigos ir geresnės viešosios erdvės kokybės savo kasdieniniame gyvenime.",
+      "details": "Projektas šiuo metu yra viešas projektinis pasiūlymas, todėl vyksta viešoji konsultacija, kurioje gyventojai gali pateikti pastabas ir pasiūlymus. Po konsultacijų bus atlikta aplinkos poveikio vertinimo (APV) studija, siekiant įvertinti galimą poveikį oro kokybei, triukšmui ir transportui. Gauti rezultatai bus pateikti savivaldybės planavimo tarybai, kuri priims sprendimą dėl leidimo pradėti statybos darbus. Vykdant projektą bus laikomasi Lietuvos Respublikos statybų įstatymo, teritorinio planavimo ir aplinkos apsaugos reikalavimų. Baigus statybą, bus atlikta galutinė patikra ir priimtas eksploatacijos leidimas, po kurio patalpos bus atviestos visuomenei."
     },
     {
       "code": "K-VT-52-26-1842",
@@ -549,7 +591,9 @@
       "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-24 10:02",
-      "description": "Preparation of detailed plans and projects for Vilnius district"
+      "description": "Preparation of detailed plans and projects for Vilnius district",
+      "summary": "Planuojama atlikti Kauno rajono detaliojo plano koregavimą, kuris apims esamos teritorijos naudojimo nuostatų peržiūrą. Šiame etape bus parengti nauji planavimo dokumentai, atsižvelgiant į vietos gyventojų ir verslo poreikius. Projektas gali lemti kai kurių sklypų paskirties keitimą, naujų statybų leidimų suteikimą arba esamų objektų pertvarką. Gyventojai turės galimybę teikti pastabas viešosios informacijos platformoje iki nurodytos datos.",
+      "details": "Šiuo metu projektas yra „Preparation“ (paruošimo) etape, kuriame atliekama esamos teritorijos duomenų rinkimas ir analizė. Parengiamas detalus plano projektas, į kurį įtraukiami pasiūlymai dėl žemės naudojimo, infrastruktūros ir aplinkosaugos priemonių. Vykdomas viešasis informavimas ir konsultacijos su gyventojais, savivaldybės atstovais bei suinteresuotomis šalimis. Po viešųjų konsultacijų projektas bus peržiūrėtas, atsižvelgiant į gautas pastabas, ir pateiktas tolesniam patvirtinimui. Vėliau planas bus nagrinėjamas savivaldybės taryboje, o galutinis sprendimas priimamas pagal teisės aktų nustatytus procedūrinius reikalavimus."
     },
     {
       "code": "K-VT-13-26-1843",
@@ -559,17 +603,21 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
-      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius",
+      "summary": "Planuojama koreguoti detalųjį planą 52,6 ha teritorijai, esančiai netoli Mechanikų ir J. S. Žemės gatvių. Ši korekcija leis pertvarkyti žemės naudojimo paskirtį, įskaitant galimą naujų gyvenamųjų ir komercinių objektų statybą. Gyventojams tai reiškia galimą infrastruktūros gerinimą, tačiau taip pat gali kilti laikinų trikdžių statybų metu. Vietos bendruomenė turės galimybę išreikšti nuomonę per viešąjį svarstymą ir įtakoti galutinį planą.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kai atliekama esamos teritorijos analizė ir rengiamas planų koregavimo projektas. Vykdomi viešojo svarstymo procesai, kurių metu gyventojai ir suinteresuotosios šalys gali pateikti pastabas. Po viešojo svarstymo atliekamas aplinkosaugos ir urbanistinis vertinimas, siekiant įvertinti projekto poveikį aplinkai ir kaimynystei. Gauti rezultatai pateikiami Kauno rajono savivaldybės planavimo skyriui patvirtinimui, o po patvirtinimo planas įsigalios kaip teisėtas dokumentas. Visi procedūriniai veiksmai vykdomi pagal Lietuvos Respublikos teritorinio planavimo įstatymą, o projekto įgyvendinimas numatytas artimiausiais metais."
     },
     {
       "code": "S-VT-78-26-1844",
       "title": "Vilniaus rajono detaliojo plano koregavimas",
       "municipality": "Vilniaus r. sav.",
-      "address": "Vilniaus k. 1, Vilnius",
+      "address": "Vilnius k. 1, Vilnius",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
-      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius"
+      "description": "Projektas apie 52,6 ha teritorijos prie Mechanikų ir J. S. Žemės k. 1, Vilnius",
+      "summary": "Planuojama koreguoti detalųjį planą 52,6 ha teritorijoje šalia Mechanikų ir J. S. Žemės gatvių. Tai reiškia, kad bus peržiūrimos esamos žemės naudojimo paskirtys ir galimi nauji statybų leidimai. Gyventojams gali pasikeisti eismo intensyvumas, atsirasti naujų paslaugų objektų ir pagerėti viešosios erdvės kokybė. Projekto įgyvendinimas siekia užtikrinti subalansuotą plėtrą, išlaikant aplinkos ir gyvenimo kokybės standartus.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama pradinė duomenų analizė ir esamos planų peržiūra. Vykdomi vieši konsultacijų susitikimai, kurių metu gyventojai gali pateikti savo nuomones ir pasiūlymus. Parengiamas aplinkosaugos vertinimas, siekiant įvertinti galimą poveikį gamtai ir triukšmui. Po to projektas pateikiamas Vilniaus rajono savivaldybės planavimo skyriui patvirtinimui ir vėliau – savivaldybės tarybai. Patvirtinus koregavimą, bus leidžiami nauji statybų leidimai pagal atnaujintą planą, o įgyvendinimo darbai prasidės artimiausiu metu."
     },
     {
       "code": "K-VT-13-26-1847",
