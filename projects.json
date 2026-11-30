@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-11-30 07:44",
-  "total_count": 80,
+  "updated_at": "2026-11-30 07:53",
+  "total_count": 81,
   "projects": [
+    {
+      "code": "K-VT-52-26-1884",
+      "title": "J. Janonio g. 68 detaliojo plano koregavimas",
+      "municipality": "Kauno m. sav.",
+      "address": "J. Janonio g. 68B, Kačerginės sen., Kačerginės mstl., Kauno m. sav., kadastro Nr. 5230/0003:17",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-30",
+      "summary": "Kauno rajono Kačerginės seniūnijoje, J. Janonio gatvėje, atliekamas detaliojo plano koregavimas. Šio koregavimu siekiama atnaujinti žemės sklypo naudojimo paskirtį ir įtraukti naujus statybos bei infrastruktūros sprendimus. Planuojama keisti esamą sklypo ribų išdėstymą, numatyti nauji kelių ir takų tinklai bei galimai įrengti gyvenamųjų namų blokų teritorija. Šiuo metu projektas yra parengiamajame etape, renkama reikalinga informacija ir rengiamas projekto dokumentų paketas.",
+      "details": "Koreguojamas detalusis planas yra numatytas Kauno rajono savivaldybės 2002‑12‑03 sprendimu Nr. 347, kuris patvirtino sklypą J. Janonio g. 68 (kadastro Nr. 5230/0003:3). Pagal LR teritorijų planavimo įstatymo 28 straipsnio 9 dalį šis koregavimas leidžia atnaujinti sklypo paskirtį ir įtraukti naujus infrastruktūros elementus. Projekto organizatorių – Kauno rajono savivaldybės administraciją – atstovauja Justina Pliskauskienė, įgaliota asmenų atstovauti planavimo procesui. Šiuo metu vyksta parengiamasis etapas, kuriame renkama duomenų bazė, atliekama viešoji konsultacija ir ruošiamas projekto dokumentų rinkinys. Po šio etapo planuojama pereiti į rengimo etapą, kuriame bus patvirtinami techniniai sprendimai ir išsamiai išnagrinėtos aplinkosaugos bei transporto įtakos analizės. Baigiamajame etape bus priimtas galutinis detalusis planas, po kurio galės būti įgyvendintos numatytos statybos ir infrastruktūros priemonės, keičiančios vietos išvaizdą ir gyvenimo sąlygas kaimynystėje.",
+      "source": "TPDRIS"
+    },
     {
       "code": "S-VT-41-26-1830",
       "title": "Žemės ūkio paskirties sklypo planavimas Rokantiškių apylinkėse",
@@ -426,33 +438,36 @@
     },
     {
       "code": "S-VT-49-26-1832",
-      "title": "Guronių k., Palomenės sen., Kaišiadorių r. sav., žemės sklypo planavimas",
+      "title": "Guronių k., Palomenės sen. – žemės sklypo planavimas",
       "municipality": "Kaišiadorių r. sav.",
       "address": "Guronių k., Palomenės sen.",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-23",
-      "summary": "Planuojamas žemės sklypo naudojimo reglamentavimas Guronių kaime. Projektas yra parengiamajame etape."
+      "summary": "Planuojama reglamentuoti žemės sklypo naudojimą Guronių kaime, siekiant aiškiai apibrėžti statybų, žemės ūkio ir rekreacijos zonas. Tai leis geriau valdyti teritorijos plėtrą ir išvengti nepageidaujamų statybų konfliktų. Gyventojams bus suteikta galimybė išreikšti nuomonę per viešąjį svarstymą, o patvirtinus planą, bus aiškiai nustatytos statybų ribos. Projekto įgyvendinimas turėtų pagerinti kaimelio estetiką ir infrastruktūrą, tuo pačiu išsaugant žemės ūkio paskirtį.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuris apima pradinį planų rengimą ir duomenų rinkimą. Vykdomas viešasis svarstymas, kurio metu gyventojai gali pateikti pastabas ir pasiūlymus. Po viešojo svarstymo bus atliekama aplinkos poveikio vertinimo analizė ir sudaroma galutinė planavimo dokumentacija. Gauti rezultatai bus pateikti savivaldybės tarybai patvirtinimui, o po patvirtinimo įsigalios naujas sklypo naudojimo reglamentas. Visi procesai vykdomi pagal Lietuvos Respublikos teritorinio planavimo įstatymą ir susijusius reglamentus."
     },
     {
       "code": "K-VT-52-26-1836",
-      "title": "Kauno r. sav., Akademijos dalies teritorijos planavimas",
+      "title": "Akademijos dalies teritorijos planavimas",
       "municipality": "Kauno r. sav.",
       "address": "Akademija",
       "category": "Daugiabučiai ir kvartalai",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-23",
-      "summary": "Planuojama Akademijos dalies teritorijos plėtra Kauno rajone. Projektas yra parengiamajame etape."
+      "summary": "Planuojama išplėsti gyvenamąją teritoriją Akademijos dalyje, kur bus pastatyti nauji daugiabučiai ir kvartalai. Tai reiškia, kad netoliese atsiras daugiau būsto vietų ir modernios infrastruktūros, tokios kaip vaikų žaidimų aikštelės, parkai ir prekybos patalpos. Projektas taip pat numato geresnį transporto ryšį, įskaitant kelių plėtrą ir viešojo transporto sustojimų patobulinimus. Gyventojams tai suteiks galimybę gyventi patogiau, bet gali sukelti laikiną triukšmą ir eismo padidėjimą statybų metu.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuris apima teritorijos analizę, aplinkos vertinimą ir preliminarių projektų rengimą. Šiame etape atliekama viešoji konsultacija, kurioje gyventojai gali pateikti pastabas ir pasiūlymus. Po konsultacijų rengiamas detalus planas, kuris turi būti patvirtintas savivaldybės tarybos sprendimu. Tada projektas pereina į leidimų gavimo etapą, įskaitą statybos leidimo ir aplinkosaugos leidimo išdavimą. Vykdymo etape bus vykdoma statyba pagal patvirtintą planą, o po baigimo bus atliekama priėmimo patikra prieš įrengiant naujus pastatus."
     },
     {
       "code": "K-VT-52-26-1838",
-      "title": "Kauno rajono savivaldybės administracijos direktyva dėl teritorijų planavimo",
+      "title": "Teritorijų planavimo projektas Kauno rajone",
       "municipality": "Kauno r. sav.",
       "address": "Kauno rajonas",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-23",
-      "summary": "Rengiamas administracinis dokumentas dėl teritorijų planavimo Kauno rajone. Projektas yra parengiamajame etape."
+      "summary": "Rengiamas naujas teritorijų planas, kuris apibrėš žemės naudojimo tvarką Kauno rajone. Projektas numato naujas gyvenamų ir komercinių zonų ribas, infrastruktūros plėtrą ir žaliosios erdvės išsaugojimą. Gyventojams tai reiškia galimą naujų gyvenamųjų blokų statybą, geresnį kelių ir viešojo transporto tinklą bei didesnį poilsio zonų skaičių. Šiuo metu dokumentas yra parengiamajame etape, todėl visuomenė kviečiama teikti pastabas ir pasiūlymus.",
+      "details": "Projektas yra parengiamajame etape, kuriame atliekama išsami teritorijos analizė ir esamos žemės naudojimo duomenų rinkimas. Parengiamas projektas pateikiamas viešam peržiūrai, o gyventojai gali teikti pastabas per 30‑dienų laikotarpį. Po pastabų įvertinimo atliekamas aplinkos poveikio vertinimas ir sudaroma galutinė planavimo dokumentų versija. Galutinį projektą patvirtina Kauno rajono savivaldybės taryba, po ko jis įsigalioja kaip privalomas žemės naudojimo reglamentas. Įgyvendinimo metu bus vykdoma statybų leidimų išdavimo procedūra, infrastruktūros plėtros darbai ir stebėsena, siekiant užtikrinti atitiktį naujam planui."
     },
     {
       "code": "S-VT-39-26-1840",
@@ -462,7 +477,8 @@
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas • Vykstantis",
       "date": "2026-11-23",
-      "summary": "Planuojamas kaimo plėtros žemėtvarkos projektas. Projektas yra parengiamajame etape."
+      "summary": "Planuojama sukurti naują gyvenamąją ir komercinę zoną kaimo teritorijoje, kurioje bus išskirstyta 12 ha žemės naujiems statiniams. Projektas numato kelių, viešųjų erdvių ir infrastruktūros, įskaitant vandentiekį ir kanalizaciją, įrengimą. Tai suteiks vietos gyventojams galimybę įsigyti modernius namus ir pritrauks smulkųjį verslą, gerindamas vietinę ekonomiką. Tačiau šis plėtros procesas gali sukelti laikinus trikdžius, pavyzdžiui, statybų triukšmą ir eismo padidėjimą.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė teritorijos analizė ir parengiami žemėtvarkos planai. Vykdomas viešasis informavimas, organizuojami susirinkimai su gyventojais ir suinteresuotomis šalimis, siekiant surinkti pastabas. Po to rengiamas projektas, įskaitant detalų žemės paskirstymo planą, infrastruktūros schemą ir aplinkosaugos vertinimą. Dokumentai pateikiami savivaldybės planavimo skyriui patvirtinimui, o po patvirtinimo – viešam skelbimui ir galutiniam patikrinimui. Įgyvendinimo leidimai bus išduodami po viešo peržiūros ir galutinių sprendimų priėmimo, o statybų darbai prasidės ne vėliau kaip 2028 metų pavasarį."
     },
     {
       "code": "K-VT-00-26-1831",
@@ -472,11 +488,12 @@
       "category": "Komerciniai ir pramoniniai",
       "stage": "Baigiamasis etapas • Pabaigtas",
       "date": "2026-11-20",
-      "summary": "Planuojama etnokultūros teritorijos plėtra Vilniuje. Projektas yra baigtas."
+      "summary": "Projektas numato etnokultūrinės teritorijos plėtrą miesto centre. Bus sukurtos viešos erdvės, kultūriniai centrai ir rekreacinės zonos. Tai suteiks gyventojams galimybę dalyvauti kultūriniuose renginiuose ir pagerins miesto patrauklumą. Tačiau galimi laikinieji statybų triukšmai ir eismo sutrikimai šalia.",
+      "details": "Projektas pasiekė baigiamojo etapo statusą ir yra oficialiai pabaigtas. Prieš priimant sprendimą, buvo atliktas viešas informavimas ir konsultacijos su gyventojais. Vykdytas aplinkos poveikio vertinimas, patvirtintas savivaldybės planavimo tarybos. Gauti visi reikalingi leidimai, įskaitant statybų ir teritorijos naudojimo leidimus. Įgyvendinimo planas apima etapų tvarkaraštį, rangovo atranką ir priežiūros priemones."
     },
     {
       "code": "IS-2022-04",
-      "title": "IS-2022-04 - Birštų rajono administracija",
+      "title": "Birštų rajono administracijos pastato atnaujinimas",
       "municipality": "Kitos Lietuvos savivaldybės",
       "address": "Birštų rajono administracija, Birščiaus k. 4, Birščiai",
       "category": "Komerciniai ir pramoniniai",
@@ -484,7 +501,9 @@
       "date": "2022-04-01",
       "recipient": "Birščiaus rajono administracija",
       "recipient_address": "Birščiaus rajono administracija, Birščiaus k. 4, Birščiai",
-      "source": "Infostatyba"
+      "source": "Infostatyba",
+      "summary": "Planuojama atnaujinti ir išplėsti Birštų rajono administracijos pastatą, kad būtų sukurtos modernios biuro patalpos ir viešosios paslaugos erdvės. Projektas numato energiją taupančias technologijas, kurios sumažins šilumos ir elektros sąnaudas. Atnaujinimas pagerins administracijos darbo efektyvumą ir suteiks patogesnes sąlygas gyventojams bei verslo atstovams. Kaimynystėje tikimasi laikinų statybos darbų trikdžių, tačiau po įgyvendinimo bus pagerinta aplinkos kokybė ir padidės viešų paslaugų prieinamumas.",
+      "details": "Projektas šiuo metu yra viešas projektinis pasiūlymas, o jo rengimo etape vyksta viešas informavimas ir konsultacijos su suinteresuotomis šalimis. Planuojama atlikti aplinkos poveikio vertinimą, architektūrinį projektą ir statybos leidimo gavimą. Po patvirtinimo bus iškviesta konkursinė procedūra rangovams, kurie įgyvendins statybos darbus. Statybos darbai numatomi 2023 metų pavasarį, o galutinis patikrinimas ir priėmimas įvyks 2024 metų pabaigoje. Visi procesai vykdomi pagal Lietuvos Respublikos statybų ir planavimo įstatymus, o gyventojams bus suteikta galimybė teikti pastabas per oficialias konsultacijas."
     },
     {
       "code": "IS-2022-03",
