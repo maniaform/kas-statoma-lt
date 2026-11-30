@@ -121,7 +121,7 @@ def sukurti_puslapi(failas, antraste, meta_desc, santrauka, sarasas, updated_at)
                     <span class="code-badge">{p.get('code', '')}</span>
                 </div>
                 <h2 class="project-title">{p.get('title', '')}</h2>
-                <div class="project-loc">📍 {p.get('municipality', '')} • {p.get('address', '')}</div>
+                <div class="project-loc">📍 {str(p.get('municipality', '')).rstrip(',;. ')} • {str(p.get('address', '')).rstrip(',;. ')}</div>
                 <p class="project-summary">{p.get('summary', '')}</p>
             </div>
             <div class="card-footer">
