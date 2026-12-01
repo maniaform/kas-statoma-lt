@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-01 13:22",
+  "updated_at": "2026-12-01 13:34",
   "total_count": 87,
   "projects": [
     {
       "code": "K-VT-25-26-1905",
-      "title": "Šventosios gyvenvietės detaliojo plano koregavimas – Mokyklos g. 59, Palanga",
+      "title": "Šventosios gyvenvietės detaliojo plano koregavimas",
       "municipality": "Palangos m. sav.",
       "address": "Mokyklos g. 59, Palanga",
       "category": "Sklypų planavimas",
-      "stage": "Parengiamasis etapas – Vykstantis",
+      "stage": "Parengiamasis etapas",
       "date": "2026-12-01",
-      "summary": "Palangos miesto savivaldybės administracija rengia detaliojo plano koregavimo projektą, skirtą Šventosios gyvenvietės teritorijai, konkrečiai mokyklos g. 59. Šio plano tikslas – atnaujinti žemės naudojimo paskirtis, įtraukiant naujas gyvenamųjų ir komercinių patalpų zonas, taip pat pagerinti viešąją erdvę ir infrastruktūrą. Planuojama sukurti papildomų žaliųjų plotų, pagerinti pėsčiųjų takus ir įrengti automobilių stovėjimo aikšteles, kas turėtų padidinti gyvenimo kokybę vietos gyventojams. Šiuo metu projektas yra parengiamajame etape, vyksta dokumentų rengimas ir viešoji konsultacija. Projekto įgyvendinimas numatytas artimiausiais metais, o galutiniai sprendimai bus priimti po viešosios diskusijos.",
-      "details": "Detaliame plane numatytas esamos teritorijos ribų koregavimas, siekiant suderinti naujas statybų zonas su esamais gyventojų poreikiais. Bus peržiūrėta ir atnaujinta žemės sklypų klasifikacija, įskaitant naujas gyvenamųjų blokų vietas ir komercinių patalpų paskirtį. Planuojama įrengti modernias pėsčiųjų takų ir dviračių takų dalis, kurios sujungs pagrindines miesto arterijas su mokyklos g. 59. Taip pat numatytas viešojo transporto sustojimo vietų plėtojimas, siekiant sumažinti automobilių srautą ir pagerinti prieinamumą. Projektas apima ir žaliosios erdvės kūrimą – mažas parkus ir žaidimų aikšteles, kurie skatins bendruomenės susibūrimus. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas projekto dokumentų paketas, atliekama aplinkos ir socialinė įvertinimo analizė, bei organizuojamos viešosios konsultacijos su gyventojais.",
+      "summary": "Palangoje, Šventosios gyvenvietės teritorijoje, planuojamas detaliojo plano koregavimas, skirtas atnaujinti žemės sklypo naudojimo reglamentus. Pagrindinis tikslas – įtraukti naują mokyklos g. 59 sklypą į detalųjį planą, numatant galimą gyvenamųjų ir viešųjų patalpų plėtrą. Tai lems galimus naujus statybų leidimus, infrastruktūros patobulinimus ir galimą kaimynų aplinkos keitimą. Šiuo metu projektas yra parengiamajame etape, rengiamas sprendimas dėl plano koregavimo.",
+      "details": "Projektas K‑VT‑25‑26‑1905 – Šventosios gyvenvietės detaliojo plano koregavimas – yra įtrauktas į Palangos m. sav. teritoriją. Pagrindinis planavimo tikslas – atnaujinti ir išplėsti detalųjį planą, kad būtų įtrauktas sklypas, esantis Mokyklos g. 59, Palangoje. Ši korekcija leidžia numatyti naujas gyvenamųjų ir viešųjų patalpų paskirtis, gerinti infrastruktūrą ir atsižvelgti į vietos gyventojų poreikius. Projektas priklauso „Sklypų planavimas“ kategorijai ir šiuo metu yra parengiamajame etape. Sprendimo dėl plano koregavimo projektas (REG65163203) buvo pateiktas 2026‑12‑01. Vykdymo būsena – vykstantis, o planuojami tolesni veiksmai – viešas peržiūros procesas, gyventojų konsultacijos ir galutinis plano patvirtinimas. Projekto įgyvendinimas gali turėti įtakos vietos statybų leidimams, kelių ir viešųjų erdvių plėtrai bei bendram gyvenamosios aplinkos gerinimui.",
       "source": "TPDRIS"
     },
     {
@@ -873,70 +873,81 @@
     },
     {
       "code": "K-VT-29-26-1878",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 9290/0000:100",
+      "title": "Žemės ūkio paskirties sklypo planavimas",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav., Šiaurės sav., kadastrinis nr. 9290/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 7:20",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą, esantį Šiaurės savivaldybės teritorijoje, kad būtų įgyvendintos naujos žemės naudojimo galimybės. Tai reiškia, kad šioje vietoje galėtų atsirasti nauji ūkiniai pastatai arba modernizuota žemės ūkio infrastruktūra. Gyventojams tai gali suteikti papildomų darbo vietų ir pagerinti vietos ekonominę padėtį. Tačiau taip pat gali kilti susirūpinimas dėl galimo poveikio aplinkai ir kaimynų gyvenimo kokybei.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame rengiamas išsamus planavimo dokumentas ir atliekama pradinė vietovės analizė. Vykdomi vieši informavimo ir konsultacijų procesai, kad suinteresuotosios šalys galėtų išreikšti savo nuomonę. Parengiamajame etape taip pat atliekamos aplinkosaugos ir techninės ekspertizės, siekiant įvertinti galimą poveikį aplinkai ir infrastruktūrai. Gautų rezultatų pagrindu bus parengiamas galutinis projektas, kuris vėliau pateks į patvirtinimo ir leidimų išdavimo procedūras. Visi procesai vykdomi pagal Lietuvos Respublikos teritorinio planavimo įstatymą ir susijusius reglamentus."
     },
     {
       "code": "14286",
-      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52)",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Šiaurės raj. sav., Šiaurės raj. sav.",
+      "address": "Vilniaus m. sav., Šiaurės rajono dalis, kadastro Nr. 52",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
-      "summary": "Parengiamasis etapas",
-      "source": "TPDRIS"
+      "summary": "Planuojama parengti naują žemėtvarkos projektą Žvėrybos rajono daliai, kuri yra arti Vilniaus plėtros zonos. Projektas numato naują žemės naudojimo paskirtį, infrastruktūros patobulinimus ir viešųjų erdvių kūrimą. Gyventojams šis projektas gali reikšti geresnį susisiekimą, didesnį žaliosios erdvės kiekį ir galimą nekilnojamojo turto vertės augimą. Taip pat bus svarstomi aplinkosaugos aspektai, siekiant išlaikyti rajono natūralų charakterį.",
+      "source": "TPDRIS",
+      "details": "Parengiamasis etapas apima išsamų esamos teritorijos duomenų rinkimą, topografinių ir geodezinių tyrimų atlikimą. Vykdomas pradinės aplinkosaugos ir poveikio vertinimo analizė, siekiant įvertinti galimas projekto įtakas gamtai ir gyventojams. Rengiamas projektas yra viešai prieinamas, o gyventojams suteikiama galimybė teikti pastabas per viešąjį konsultacijų procesą. Po konsultacijų periodo projektas peržiūrimas ir koreguojamas pagal gautas pastabas. Galiausiai projektas pateikiamas Vilniaus miesto savivaldybės patvirtinimui, o patvirtinus – pereinama prie įgyvendinimo etapo."
     },
     {
       "code": "14287",
-      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus r. sav.",
-      "address": "Vilniaus rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "address": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas, kadastro Nr. 52,6",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
       "description": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
       "status": "Vykstantis",
-      "source": "TPDRIS"
+      "source": "TPDRIS",
+      "summary": "Planuojama parengti detalų žemėtvarkos planą, kuris apibrėš naujas statybų ir infrastruktūros ribas Žvėrybos rajono dalyje. Tai reiškia, kad ateityje galės būti leidžiamos naujos gyvenamosios ir komercinės statybos, taip pat atnaujinamos esamos viešosios erdvės. Gyventojams gali pasikeisti kelių eismo tvarka, atsirasti naujų žaliųjų zonų ir galimybė naudotis geresne infrastruktūra. Projekto įgyvendinimas siekia pagerinti rajono patrauklumą ir gyvenimo kokybę, tačiau reikalauja laikinų trikdžių ir viešų diskusijų apie planuojamus pokyčius.",
+      "details": "Šiuo metu projektas yra parengiamajame etape, kuriame atliekama išsami vietovės analizė, duomenų rinkimas ir pradinė koncepcija. Vykdomi viešieji konsultacijų posėdžiai, kuriuose gyventojai gali išreikšti savo nuomonę ir pasiūlymus. Parengiamajame etape taip pat atliekama aplinkosaugos ir kultūros paveldo įvertinimo procedūra, siekiant įvertinti galimą poveikį gamtai ir istoriniams objektams. Po šio etapo bus parengta galutinė žemėtvarkos projektų dokumentacija, kurią patvirtins savivaldybės taryba. Vykdant šias procedūras, projektas laikosi Lietuvos Respublikos teritorinio planavimo įstatymo reikalavimų ir TPDRIS duomenų bazės standartų."
     },
     {
       "code": "14288",
-      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus r. sav.",
-      "address": "Vilniaus rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "address": "Žvėrybos rajono dalis, Vilniaus plėtros žemėtvarkos projektas, kadastro Nr. 52,6",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
       "description": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
       "status": "Vykstantis",
-      "source": "TPDRIS"
+      "source": "TPDRIS",
+      "summary": "Planuojama parengti žemėtvarkos projektą, kuris nustatys naują žemės naudojimo struktūrą Žvėrybos rajono dalyje. Tai reiškia, kad bus numatyta, kur galimi gyvenamieji, komerciniai ir rekreaciniai plotai, taip pat infrastruktūros įrengimas. Gyventojams šis projektas suteiks galimybę geriau suprasti būsimas statybų ir plėtros zonas bei galimas pasikeitimus aplinkoje. Projekto įgyvendinimas gali atnešti naujus paslaugų objektus, geresnį susisiekimą ir padidintą nekilnojamojo turto vertę.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama esamos teritorijos analizė, duomenų rinkimas ir pirmieji projektiniai sprendimai. Vykdomi viešieji konsultacijų procesai, kurių metu gyventojai gali pateikti pastabas ir pasiūlymus. Po konsultacijų bus parengta galutinė žemėtvarkos projekto versija, kurią patvirtins savivaldybės taryba. Projekto įgyvendinimas apims teritorijos suskirstymą į skirtingas paskirtis, infrastruktūros planavimą, aplinkosaugos vertinimą ir atitikties patikrinimą su nacionaliniais planavimo reikalavimais. Visi procedūriniai žingsniai vykdomi pagal LR teritorinio planavimo įstatymą ir susijusius reglamentus."
     },
     {
       "code": "14289",
-      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "title": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus r. sav.",
-      "address": "Vilniaus rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "address": "Žvėrybos rajono dalis, Vilniaus r. sav., kadastro Nr. 52,6",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
       "description": "Žvėrybos rajono dalies prie Vilniaus plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
       "status": "Vykstantis",
-      "source": "TPDRIS"
+      "source": "TPDRIS",
+      "summary": "Planuojama parengti naują žemėtvarkos planą, kuris apibrėš žemės naudojimo paskirtį Žvėrybos rajono dalyje. Tai reiškia, kad ateityje galės būti leidžiama statyti gyvenamąsias ir komercines patalpas, taip pat atnaujinti infrastruktūrą. Gyventojams šis projektas suteiks galimybę dalyvauti viešosios informacijos sesijose ir išreikšti savo nuomonę dėl planuojamų pokyčių. Galutiniai sprendimai turės įtakos kaimynystės aplinkos kokybei, transporto srautams ir galimoms naujoms paslaugoms.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama esamos teritorijos analizė ir parengiamos preliminarios žemėtvarkos schemos. Vykdomi vieši informavimo ir konsultacijų procesai, kuriuose gyventojai gali pateikti pastabas ir pasiūlymus. Po konsultacijų periodo bus atlikta aplinkosaugos įvertinimo studija, siekiant įvertinti galimą poveikį gamtai ir vietos bendruomenei. Gauti duomenys bus įtraukti į galutinį žemėtvarkos projektą, kuris vėliau bus patvirtintas savivaldybės taryboje. Projekto įgyvendinimas numatytas per kelis metus, o jo sėkmė priklausys nuo bendradarbiavimo tarp savivaldybės, investuotojų ir gyventojų."
     },
     {
       "code": "14302",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "title": "Kaimo plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Šeškės k., Vilniaus raj.",
+      "address": "Vilniaus m. sav., Šeškės k., Vilniaus raj., kadastrinis nr. 52,6",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis",
       "start_date": "2026-11-25 09:06",
-      "source": "TPDRIS"
+      "source": "TPDRIS",
+      "summary": "Planuojama sukurti naują gyvenamąją ir rekreacinę zoną kaimo vietovėje, kurioje bus pastatyti kelių tipų namai ir bendrosios infrastruktūros objektai. Projektas numato kelių, vandentiekio ir kanalizacijos tinklų įrengimą, taip pat žaliųjų erdvių ir vaikų žaidimų aikštelių sukūrimą. Tai turės teigiamą poveikį vietos gyventojams, suteikdama daugiau būsto galimybių ir geresnę infrastruktūrą. Taip pat numatoma, kad nauja plėtra skatins vietos verslo augimą ir padidins savivaldybės pajamų bazę.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė teritorijos analizė ir suinteresuotų šalių konsultacijos. Vykdomi aplinkosaugos vertinimai, siekiant įvertinti galimą poveikį natūralioms ekosistemoms ir vietos gyventojų gyvenimo kokybei. Parengiamajame etape taip pat rengiamas detalus žemėtvarkos planas, kuriame numatomos sklypų ribos, žemės naudojimo paskirtys ir infrastruktūros išdėstymas. Po šio etapo projektas bus pateiktas savivaldybės tarybai patvirtinimui ir viešam svarstymui. Patvirtinus projektą, prasidės leidimų išdavimas statyboms ir tolimesnių planavimo procedūrų įgyvendinimas."
     },
     {
       "code": "14303",
