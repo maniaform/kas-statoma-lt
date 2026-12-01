@@ -26,12 +26,14 @@ jobs:
           playwright install chromium
           playwright install-deps chromium
 
-      - name: Surinkti projektus ir sugeneruoti SEO
+      - name: Surinkti projektus, sugeneruoti SEO ir išsiųsti pranešimus
         env:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
         run: |
           python scraper.py
           python seo.py
+          python telegram_notify.py
 
       - name: Išsaugoti duomenis ir SEO puslapius
         run: |
