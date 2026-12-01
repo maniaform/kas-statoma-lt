@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01 13:34",
-  "total_count": 87,
+  "updated_at": "2026-12-01 14:05",
+  "total_count": 88,
   "projects": [
     {
       "code": "K-VT-25-26-1905",
@@ -12,6 +12,18 @@
       "date": "2026-12-01",
       "summary": "Palangoje, Šventosios gyvenvietės teritorijoje, planuojamas detaliojo plano koregavimas, skirtas atnaujinti žemės sklypo naudojimo reglamentus. Pagrindinis tikslas – įtraukti naują mokyklos g. 59 sklypą į detalųjį planą, numatant galimą gyvenamųjų ir viešųjų patalpų plėtrą. Tai lems galimus naujus statybų leidimus, infrastruktūros patobulinimus ir galimą kaimynų aplinkos keitimą. Šiuo metu projektas yra parengiamajame etape, rengiamas sprendimas dėl plano koregavimo.",
       "details": "Projektas K‑VT‑25‑26‑1905 – Šventosios gyvenvietės detaliojo plano koregavimas – yra įtrauktas į Palangos m. sav. teritoriją. Pagrindinis planavimo tikslas – atnaujinti ir išplėsti detalųjį planą, kad būtų įtrauktas sklypas, esantis Mokyklos g. 59, Palangoje. Ši korekcija leidžia numatyti naujas gyvenamųjų ir viešųjų patalpų paskirtis, gerinti infrastruktūrą ir atsižvelgti į vietos gyventojų poreikius. Projektas priklauso „Sklypų planavimas“ kategorijai ir šiuo metu yra parengiamajame etape. Sprendimo dėl plano koregavimo projektas (REG65163203) buvo pateiktas 2026‑12‑01. Vykdymo būsena – vykstantis, o planuojami tolesni veiksmai – viešas peržiūros procesas, gyventojų konsultacijos ir galutinis plano patvirtinimas. Projekto įgyvendinimas gali turėti įtakos vietos statybų leidimams, kelių ir viešųjų erdvių plėtrai bei bendram gyvenamosios aplinkos gerinimui.",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "K-VT-13-26-1906",
+      "title": "Linkmenų g. 17A detaliojo plano koregavimas",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Linkmenų g. 17A, kadastrinis Nr. 0101/0032:1058",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-12-01",
+      "summary": "Vilniaus miesto Šnipiškių seniūnijoje, Linkmenų g. 17A sklype planuojamas detaliojo plano koregavimas. Šio koregavimo tikslas – atnaujinti žemės naudojimo paskirtį ir įtraukti naujus statybos leidimus, siekiant geriau integruoti teritoriją į esamą miesto struktūrą. Planuojama sukurti naujas gyvenamų daugiabučių ir komercinių patalpų zonas, kas galėtų pakeisti esamą žemės naudojimą ir padidinti gyventojų skaičių. Šiuo metu projektas yra parengiamajame etape, vyksta dokumentų rengimas ir viešasis konsultavimas.",
+      "details": "Detalusis plano koregavimas apima esamos teritorijos ribų peržiūrą ir naujų funkcinių zonų nustatymą. Bus įvertinta esamos infrastruktūros būklė, įskaitant kelių, vandentiekio ir elektros tinklus, siekiant užtikrinti tinkamą techninį aprūpinimą. Naujose zonose numatomi daugiabučiai pastatai su žemės lygiu ir komercinės patalpos, kurios skatins vietos verslo plėtrą. Projektas taip pat numato žaliosios erdvės ir viešųjų erdvų kūrimą, siekiant pagerinti gyvenimo kokybę. Visos planuojamos statybos bus suderintos su miesto architektūriniais reikalavimais ir aplinkos apsaugos standartais. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas projekto dokumentų paketas ir organizuojamas viešasis informavimas.",
       "source": "TPDRIS"
     },
     {
@@ -951,66 +963,75 @@
     },
     {
       "code": "14303",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "title": "Kaimo plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Šeškės k., Kaunos r. sav.",
+      "address": "Vilniaus m. sav., Šeškės k., Kaunos r. sav., kadastro Nr. 52,6",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis",
       "start_date": "2026-11-25 09:06",
-      "source": "TPDRIS"
+      "source": "TPDRIS",
+      "summary": "Planuojama įgyvendinti kaimo plėtros žemėtvarkos projektą, kuris numato naujų gyvenamųjų ir bendruomeninių patalpų statybą Šeškės kaime. Projektas apima kelių, infrastruktūros ir žaliosios erdvės kūrimą, siekiant pagerinti gyvenimo kokybę vietos gyventojams. Tai reiškia, kad netolimoje aplinkoje atsiras papildomų paslaugų, tokių kaip vaikų žaidimų aikštelės ir bendruomenės centras. Tačiau laikinai gali būti ribojamas eismo srautas ir vykdomi statybų darbai, kurie gali sukelti triukšmą.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išsami vietovės analizė ir parengiama žemėtvarkos schema. Vykdomi vieši konsultacijų posėdžiai, kuriuose gyventojai gali išreikšti savo nuomonę ir pasiūlymus. Po konsultacijų atliekamas aplinkos poveikio vertinimas ir parengiami reikiami techniniai dokumentai. Gauti rezultatai pateikiami savivaldybei patvirtinimui ir leidimų gavimui. Tik po visų patvirtinimų projektas pereina į įgyvendinimo fazę."
     },
     {
       "code": "14304",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "title": "Kaimo plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Šeškės k., Vilniaus r. sav.",
+      "address": "Vilniaus m. sav., Šeškės k., Vilniaus r. sav., kadastro Nr. 52,6",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis",
       "start_date": "2026-11-25 09:06",
-      "source": "TPDRIS"
+      "source": "TPDRIS",
+      "summary": "Planuojama sukurti naują gyvenamąją zoną, kurioje bus statomi individualūs ir daugiabutiai namai. Projektas numato infrastruktūros plėtrą – kelių, vandentiekio, kanalizacijos ir elektros tinklus. Tai suteiks vietos gyventojams geresnį susisiekimą, didesnį paslaugų prieinamumą ir galimybę įsigyti naujus būsto plotus. Kaimynystėje gali padidėti gyventojų tankis, todėl reikės spręsti susijusius triukšmo, eismo ir aplinkosaugos iššūkius.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kai atliekama vietovės analizė ir parengiama žemėtvarkos schema. Vykdomas viešasis informavimas ir konsultacijos su gyventojais, siekiant įtraukti jų nuomones į planą. Vykdoma aplinkos poveikio vertinimo (APV) procedūra, kuri įvertina galimą poveikį gamtai ir bendruomenei. Po APV patvirtinimo projektas pateikiamas savivaldybės teritorijos planavimo tarybai patvirtinimui. Tolesnis etapas – leidimų gavimas statybai, įskaitant statybos leidimą ir infrastruktūros įrengimo leidimus."
     },
     {
       "code": "14305",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52,6)",
+      "title": "Kaimo plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Šeškės k., Kauno r. sav.",
+      "address": "Vilniaus m. sav., Šeškės k., Kauno r. sav., kadastro Nr. 52,6",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis",
       "start_date": "2026-11-25 09:06",
-      "source": "TPDRIS"
+      "source": "TPDRIS",
+      "summary": "Planuojama parengti kaimo plėtros žemėtvarkos projektą, kuris apibrėš naujų statinių, infrastruktūros ir žemės naudojimo zonas. Projektas yra ankstyvoje parengiamojoje stadijoje, todėl dar vyksta duomenų rinkimas ir pirminė analizė. Gyventojams šis projektas reiškia galimą naujų gyvenamųjų ir komercinių patalpų atsiradimą, taip pat geresnę kelių ir komunikacijų infrastruktūrą. Taip pat bus vertinamas poveikis aplinkai ir kaimynystės gyvenimo kokybei, siekiant išlaikyti kaimo charakterį.",
+      "details": "Parengiamojoje stadijoje atliekama esamos teritorijos analizė, įskaitant žemės savininkų duomenis, topografiją ir aplinkosaugos reikalavimus. Rengiama projektinė dokumentacija, kurioje numatomos naujos gyvenamųjų blokų, žemės ūkio ir rekreacinių zonų ribos. Vykdomi viešieji konsultacijų posėdžiai, kuriuose gyventojai gali pateikti pastabas ir pasiūlymus. Po viešųjų konsultacijų projektas peržiūrimas ir koreguojamas, po ko jį patvirtina savivaldybės taryba. Galiausiai projektas pateikiamas įregistravimui ir įgyvendinimo leidimų išdavimui, o visos procedūros vykdomos pagal Lietuvos teritorinio planavimo teisės aktus."
     },
     {
       "code": "14292",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52)",
+      "title": "Kaimo plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Šiaurės raj. sav., Šiaurės raj. sav.",
+      "address": "Vilniaus m. sav., Šiaurės rajonas, Žemaitės g. 12, kadastrinis nr. 52",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
-      "summary": "Parengiamasis etapas",
-      "source": "TPDRIS"
+      "summary": "Planuojama įgyvendinti kaimo plėtros žemėtvarkos projektą, kuris numato naujų gyvenamųjų namų ir infrastruktūros statybą šioje vietovėje. Projektas siekia sukurti modernią, bet gamtą išsaugojančią gyvenamąją erdvę, praturtinti vietos bendruomenę ir padidinti nekilnojamojo turto vertę. Gyventojams tai reiškia galimybę gauti naujus būstus, geresnį kelių ir viešųjų paslaugų tinklą bei didesnį patogumą kasdieniniame gyvenime. Taip pat numatomi žaliosios zonos išsaugojimo ir rekreacijos plotų įrengimas, kurie pagerins gyvenimo kokybę.",
+      "source": "TPDRIS",
+      "details": "Šiuo metu projektas yra parengiamajame etape, kuriame atliekama išankstinė teritorijos analizė, aplinkos poveikio vertinimas ir vietos gyventojų konsultavimas. Parengiamajame etape rengiamas žemėtvarkos planas, kuriame numatomos sklypo ribos, statybų tankis, infrastruktūros vietos ir žaliosios erdvės. Po planų paruošimo dokumentai pateikiami savivaldybės teritorinio planavimo skyriui patvirtinimui ir viešam svarstymui. Visi suinteresuoti asmenys kviečiami dalyvauti viešajame posėdyje, kur galės išreikšti savo nuomonę ir pasiūlymus. Patvirtinus žemėtvarkos projektą, jį priims savivaldybės taryba, o vėliau bus leidžiami statybų leidimai atitinkamoms įmonėms. Vykdant projektą bus laikomasi ES ir nacionalinių aplinkosaugos bei statybų reglamentų."
     },
     {
       "code": "14293",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52)",
+      "title": "Kaimo plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Šiaurės raj. sav., Šiaurės raj. sav.",
+      "address": "Vilniaus m. sav., Šiaurės raj. sav., kadastro Nr. 52",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
-      "summary": "Parengiamasis etapas",
-      "source": "TPDRIS"
+      "summary": "Planuojama sukurti naują gyvenamąją ir rekreacinę zoną šioje kaimo teritorijoje, kurioje bus įrengti kelių tinklai, viešasis transportas ir infrastruktūra. Projektas numato statybą kelių, pėsčiųjų takų, žaliųjų erdvių ir nedidelių komercinių patalpų. Tai suteiks vietos gyventojams geresnį susisiekimą, didesnį darbo vietų skaičių ir galimybę naudotis naujomis paslaugomis. Tačiau kaimynystėje gali atsirasti laikinų statybų triukšmo, eismo padidėjimo ir laikinų statybų aikštelių, kuriuos planuojama valdyti pagal aplinkosaugos ir triukšmo kontrolės priemones.",
+      "source": "TPDRIS",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išsami teritorijos analizė ir duomenų rinkimas. Vykdomi vieši konsultacijų susitikimai su gyventojais, siekiant išgirsti jų nuomones ir pasiūlymus. Parengiamajame etape taip pat atliekama aplinkosaugos įvertinimo studija, kad būtų įvertintas galimas poveikis gamtai ir vietos bendruomenei. Po šio etapo bus parengta išsami žemėtvarkos schema, kurią patvirtins savivaldybės planavimo komitetas. Vykdant projektą bus laikomasi visų teisinių reikalavimų, įskaitant statybų leidimų išdavimą ir viešųjų pirkimų procedūras."
     },
     {
       "code": "14294",
-      "title": "Kaimo plėtros žemėtvarkos projektas (kadastro Nr. 52)",
+      "title": "Kaimo plėtros žemėtvarkos projektas",
       "municipality": "Vilniaus m. sav.",
-      "address": "Vilniaus m. sav., Šiaurės raj. sav., Šiaurės raj. sav.",
+      "address": "Vilniaus miesto savivaldybė, Šiaurės rajonas, kadastrinis numeris 52",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 09:06",
-      "summary": "Parengiamasis etapas",
-      "source": "TPDRIS"
+      "summary": "Planuojama išplėsti kaimo teritoriją, įrengiant naujus gyvenamuosius ir komercinius pastatus. Projektas numato infrastruktūros atnaujinimą – kelių, vandentiekio ir elektros tinklus. Tai suteiks vietos gyventojams geresnį susisiekimą ir prieigą prie paslaugų, tačiau laikinai gali sukelti eismo sutrikimus. Kaimynystėje tikimasi padidėjusio gyventojų skaičiaus, naujų darbo vietų ir geresnės bendruomenės infrastruktūros.",
+      "source": "TPDRIS",
+      "details": "Šiuo metu vyksta parengiamasis etapas, kuriame atliekama vietovės analizė ir parengiamos projekto koncepcijos. Vykdomi vieši konsultacijų susitikimai, kurių metu gyventojai gali išreikšti savo nuomonę ir pasiūlymus. Parengiamas aplinkosaugos vertinimas, siekiant įvertinti galimą poveikį gamtai ir aplinkai. Dokumentacija pateikiama savivaldybės planavimo skyriui patvirtinimui ir leidimų gavimui. Po patvirtinimo projektas pereis į projektavimo ir leidimų gavimo fazę, kur bus išsamiai išnagrinėtos statybos detalės."
     },
     {
       "code": "REG64991393",
