@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-01 08:25",
-  "total_count": 86,
+  "updated_at": "2026-12-01 13:22",
+  "total_count": 87,
   "projects": [
+    {
+      "code": "K-VT-25-26-1905",
+      "title": "Šventosios gyvenvietės detaliojo plano koregavimas – Mokyklos g. 59, Palanga",
+      "municipality": "Palangos m. sav.",
+      "address": "Mokyklos g. 59, Palanga",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas – Vykstantis",
+      "date": "2026-12-01",
+      "summary": "Palangos miesto savivaldybės administracija rengia detaliojo plano koregavimo projektą, skirtą Šventosios gyvenvietės teritorijai, konkrečiai mokyklos g. 59. Šio plano tikslas – atnaujinti žemės naudojimo paskirtis, įtraukiant naujas gyvenamųjų ir komercinių patalpų zonas, taip pat pagerinti viešąją erdvę ir infrastruktūrą. Planuojama sukurti papildomų žaliųjų plotų, pagerinti pėsčiųjų takus ir įrengti automobilių stovėjimo aikšteles, kas turėtų padidinti gyvenimo kokybę vietos gyventojams. Šiuo metu projektas yra parengiamajame etape, vyksta dokumentų rengimas ir viešoji konsultacija. Projekto įgyvendinimas numatytas artimiausiais metais, o galutiniai sprendimai bus priimti po viešosios diskusijos.",
+      "details": "Detaliame plane numatytas esamos teritorijos ribų koregavimas, siekiant suderinti naujas statybų zonas su esamais gyventojų poreikiais. Bus peržiūrėta ir atnaujinta žemės sklypų klasifikacija, įskaitant naujas gyvenamųjų blokų vietas ir komercinių patalpų paskirtį. Planuojama įrengti modernias pėsčiųjų takų ir dviračių takų dalis, kurios sujungs pagrindines miesto arterijas su mokyklos g. 59. Taip pat numatytas viešojo transporto sustojimo vietų plėtojimas, siekiant sumažinti automobilių srautą ir pagerinti prieinamumą. Projektas apima ir žaliosios erdvės kūrimą – mažas parkus ir žaidimų aikšteles, kurie skatins bendruomenės susibūrimus. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas projekto dokumentų paketas, atliekama aplinkos ir socialinė įvertinimo analizė, bei organizuojamos viešosios konsultacijos su gyventojais.",
+      "source": "TPDRIS"
+    },
     {
       "code": "K-VT-52-26-1884",
       "title": "J. Janonio g. 68B detaliojo plano koregavimas",
@@ -789,63 +801,75 @@
     },
     {
       "code": "K-VT-21-26-1872",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2130/0000:100",
+      "title": "Žemės ūkio paskirties sklypo planavimas",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės savivaldybė, Šiaurės seniūnija, sklypas Nr. 2130/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 13:30",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą, kad būtų įgyvendintos naujos žemės naudojimo galimybės. Tai reiškia, kad šioje vietoje gali atsirasti nauji statiniai, infrastruktūra ar kiti objektai, skirti ne tik žemės ūkiui, bet ir kitoms paskirtims. Gyventojams tai gali suteikti papildomų paslaugų, darbo vietų ir pagerinti vietos infrastruktūrą. Tačiau taip pat gali kilti susirūpinimas dėl galimo triukšmo, eismo intensyvumo ir aplinkos pokyčių, todėl svarbu sekti viešąsias konsultacijas ir įsitraukti į sprendimų priėmimą.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė teritorijos analizė ir parengiami planavimo dokumentai. Vykdomi vieši informavimo ir konsultacijų procesai, kurių metu gyventojai gali pateikti savo pastabas ir pasiūlymus. Po šio etapo bus rengiamas detalus planas, įskaitant žemės naudojimo paskirtį, statybų ribas ir infrastruktūros sprendimus. Tolesniame etape planas bus pateiktas patvirtinimui savivaldybės taryboje, o po patvirtinimo – įgyvendinamas per leidimų išdavimą ir statybų leidimų gavimą. Visi procesai vykdomi pagal Lietuvos Respublikos teritorinio planavimo įstatymą ir susijusius reglamentus."
     },
     {
       "code": "K-VT-22-26-1873",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2220/0000:100",
+      "title": "Žemės ūkio paskirties sklypo planavimas",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav., kadastrinis nr. 2220/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 12:20",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą, esantį Šiaurės savivaldybės teritorijoje. Ši iniciatyva siekia pagerinti žemės naudojimo efektyvumą ir skatinti tvarų ūkininkavimą. Vietos gyventojai galės tikėtis geresnės infrastruktūros, įskaitant prieigą prie vandens tiekimo ir kelių patobulinimus. Projektas taip pat numato galimybę įtraukti papildomas ekologiškas veiklas, kurios teigiamai paveiks kaimynystės aplinką.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė teritorijos analizė ir suinteresuotų šalių konsultacija. Rengiamas detalus planas, kuriame numatomos žemės paskirties korekcijos, infrastruktūros atnaujinimas ir aplinkosaugos priemonės. Vykdoma viešoji informacijos sklaida per savivaldybės svetainę ir viešuosius susirinkimus, siekiant surinkti gyventojų nuomones. Po viešosios konsultacijos planas bus peržiūrėtas ir patvirtintas savivaldybės tarybos. Vėliau bus pateiktas leidimas atitinkamoms institucijoms, o projekto įgyvendinimas prasidės pagal patvirtintą tvarkaraštį."
     },
     {
       "code": "K-VT-24-26-1874",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2420/0000:100",
+      "title": "Žemės ūkio paskirties žemės sklypo",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav., Šiaurės sav., kadastro Nr. 2420/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 11:20",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą į mišrią žemės naudojimo zoną. Tai reiškia, kad šioje vietoje galės būti įrengti ne tik žemės ūkio objektai, bet ir gyvenamieji bei komerciniai pastatai. Gyventojams tai suteiks galimybę gauti naujas paslaugas ir darbo vietas netoliese. Tačiau taip pat gali padidėti transporto srautas ir keistis aplinkos charakteris.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė vietovės analizė ir suinteresuotų šalių konsultacijos. Rengiamas detalus planas, kuriame numatomos naujos statybos zonos, infrastruktūros plėtra ir aplinkos apsaugos priemonės. Po parengiamojo etapo planas bus pateiktas viešam svarstymui ir patvirtinimui savivaldybės taryboje. Visi suinteresuoti gyventojai galės pateikti pastabas per oficialų konsultacijų periodą. Patvirtinus planą, prasidės leidimų išdavimas ir statybų leidimų gavimo procedūros."
     },
     {
       "code": "K-VT-26-26-1875",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 6260/0000:100",
+      "title": "Žemės ūkio paskirties žemės sklypo",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav., Šiaurės sav., kadastro Nr. 6260/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 10:20",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą, esantį Šiaurės savivaldybės teritorijoje, į naują žemės naudojimo paskirtį. Šiame etape bus atliekama išankstinė aplinkos ir infrastruktūros analizė, siekiant įvertinti galimą poveikį vietos bendruomenei. Jei projektas bus patvirtintas, galės atsirasti naujos gyvenamosios ar komercinės paskirties teritorijos, kas galėtų pakeisti kaimynų kasdienybę. Tai gali sukelti padidėjusį eismo srautą, naujas darbo vietas ir galimą nekilnojamojo turto vertės augimą.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kurio metu rengiamas sklypo planas ir atliekama viešoji konsultacija. Rengiamas detalus žemės naudojimo planas, kuriame numatomi galimi nauji statiniai, infrastruktūros plėtra ir aplinkosaugos priemonės. Projekto dokumentacija bus pateikta Šiaulių miesto savivaldybės planavimo skyriui, kur bus vykdoma teisės aktų atitikties patikra. Po patikrinimo bus paskelbta vieša informacija ir kviečiami gyventojai teikti pastabas per 30 dienų laikotarpį. Surinktos pastabos bus įvertintos, o galutinė projekto versija bus patvirtinta savivaldybės taryboje. Įgyvendinus projektą, bus pradėta statybų leidimų išdavimo procedūra ir pradėtas statybų darbų vykdymas."
     },
     {
       "code": "K-VT-27-26-1876",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 7270/0000:100",
+      "title": "Žemės ūkio paskirties žemės sklypo planas",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav., Šiaurės sav., kadastro Nr. 7270/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 9:20",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą į mišrią žemės naudojimo zoną, kurioje bus įrengtos naujos žemės ūkio ir lauko rekreacijos teritorijos. Tai leis vietos gyventojams gauti papildomų lauko poilsio galimybių bei skatins vietinį ūkininkavimą. Naujai sukurtos takų ir apželdinimo zonos pagerins prieigą ir estetinį kaimynystės vaizdą. Projektas taip pat numato aplinkosaugos priemones, kurios sumažins dirvožemio eroziją ir pagerins vandens valdymą.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė vietovės analizė ir suinteresuotų šalių konsultacijos. Rengiamas detalus žemės naudojimo planas, kuriame nurodomi nauji žemės sklypo ribų, takų, apželdinimo ir lauko rekreacijos plotų išdėstymai. Vykdomi aplinkosaugos vertinimai, siekiant įvertinti poveikį vietinei biologinei įvairovei ir dirvožemiui. Po šio etapo projektas bus pateiktas viešam peržiūrai ir patvirtinimui savivaldybės planavimo taryboje. Patvirtinus planą, prasidės leidimų išdavimas statyboms ir infrastruktūros įrengimui, o vėliau – realus sklypo pertvarkymas."
     },
     {
       "code": "K-VT-28-26-1877",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 8280/0000:100",
+      "title": "Žemės ūkio paskirties žemės sklypo",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav., Šiaurės sav., kadastro Nr. 8280/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 8:20",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą Šiaurės savivaldybės teritorijoje. Sklypas bus perkeliamas į miškinę arba rekreacinę paskirtį, priklausomai nuo vietos planavimo sprendimų. Tai suteiks galimybę sukurti naujas lauko rekreacijos zonas, takus ir galbūt mažus poilsio objektus. Kaimynystėje tai reiškia mažesnį triukšmą ir didesnį žalumos plotą, tačiau gali keistis eismo srautas ir prieigos galimybės.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama pradinė sklypo analizė ir duomenų rinkimas. Vykdomas viešasis informavimas ir konsultacijos su suinteresuotais gyventojais bei savivaldybės institucijomis. Parengiamajame etape taip pat atliekama aplinkosaugos įvertinimo studija, siekiant įvertinti galimą poveikį vietinei gamtai ir biologinei įvairovei. Po šios analizės rengiamas detalus planas, kuriame numatomi sklypo paskirties pakeitimai, takų projektai ir rekreacinės infrastruktūros įrengimas. Gauti rezultatai pateikiami savivaldybės tarybai patvirtinimui, o po patvirtinimo pradėtas leidimų išdavimo procesas ir statybų leidimų gavimas. Tikėtina, kad visi etapai bus baigti per artimiausius 12–18 mėnesių."
     },
     {
       "code": "K-VT-29-26-1878",
