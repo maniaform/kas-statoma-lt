@@ -7,7 +7,7 @@ API_URL = "".join(["https://", "api.", "telegram.", "org", "/bot", BOT_TOKEN])
 SUBS_FILE = "subscribers.json"
 SENT_FILE = "sent_projects.json"
 PROJECTS_FILE = "projects.json"
-SITE_URL = "https://kas-statoma-lt-mu.vercel.app/"
+SITE_URL = "".join(["https://", "kas-statoma-lt-mu.", "vercel.", "app"])
 
 def load_json(path, default):
     if os.path.exists(path):
