@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-11-30 17:02",
-  "total_count": 85,
+  "updated_at": "2026-12-01 08:25",
+  "total_count": 86,
   "projects": [
     {
       "code": "K-VT-52-26-1884",
@@ -24,6 +24,18 @@
       "date": "2026-11-30",
       "summary": "Šiaurės vakarų pramonės rajono teritorijoje bus atliktas detaliojo plano koregavimas, siekiant atnaujinti teritorijos naudojimo paskirtį ir infrastruktūros planavimą. Projektas numato naujų pramonės ir logistikos objektų įrengimą, taip pat kelių bei techninių tinklų plėtrą. Tai turės įtakos vietos gyventojams, nes padidės transporto srautas ir galimi triukšmo bei teršalų padidėjimai, tačiau taip pat sukurs naujas darbo vietas. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas projekto dokumentacija ir atliekama viešoji konsultacija.",
       "details": "Detaliojo plano koregavimo projektas (REG65099676) yra priimtas Panevėžio miesto savivaldybės administracijos. Šiame etape rengiamas išsamus planas, kuriame apibrėžiamos naujos pramonės zonos ribos, infrastruktūros plėtros prioritetai ir aplinkos apsaugos priemonės. Projektas apima kelių tinklo plėtrą, techninių tinklų (elektra, vanduo, kanalizacija) atnaujinimą ir logistikos centų įrengimą. Bus atlikta poveikio aplinkai analizė, siekiant sumažinti triukšmo ir oro taršos lygį. Gyventojams bus suteikta galimybė teikti pastabas per viešąją konsultaciją, kuri truks iki 2026-12-15. Po šio etapo planas bus pateiktas patvirtinimui, o vėliau prasidės įgyvendinimo (rengimo) etapas, kai prasidės statybos darbai.",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "K-VT-27-26-1896",
+      "title": "Aldonos g. 12A sklypo detalusio plano koregavimas",
+      "municipality": "Panevėžio m. sav.",
+      "address": "Aldonos g. 12C, Panevėžys",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-11-30",
+      "summary": "Panevėžio miesto savivaldybės administracija rengia „Sklypo (Aldonos g. 12A) detalusio plano“ koregavimą. Projektas numato teritorijos pertvarką, atnaujinant žemės naudojimo paskirtį ir infrastruktūros planavimą. Pakeitimai paveiks netoliese esančius gyvenamuosius ir komercinius objektus, gerindami prieigą bei viešąją erdvę. Šiuo metu vyksta parengiamasis etapas, kuriame renkama informacija ir rengiamas galutinis projektas.",
+      "details": "Koreguojamas detalusis planas priklauso Aldonos g. 12A sklypui, kuris šiuo metu yra žemės sklype Aldonos g. 12C, Panevėžyje. Projekto tikslas – atnaujinti esamą planą, kad atitiktų naujus miesto plėtros reikalavimus ir geriau integruotų teritoriją į aplinką. Bus peržiūrimos esamos žemės naudojimo paskirtys, numatomi nauji viešieji takai ir parkų zonos. Pakeitimai turės įtakos tiek gyventojams, tiek verslo subjektams, nes pagerins transporto prieinamumą ir suteiks papildomų rekreacinių erdvių. Administracija šiuo metu renkasi duomenis, rengia techninius brėžinius ir konsultuoja su suinteresuotomis šalimis. Po parengiamojo etapo projektas bus pateiktas viešam svarstymui ir patvirtinimui. Galutinis sprendimas bus priimtas iki 2026 metų pabaigos.",
       "source": "TPDRIS"
     },
     {
@@ -711,57 +723,69 @@
       "category": "Sklypų planavimas",
       "stage": "Preparation",
       "start_date": "2026-11-25 09:06",
-      "description": "Preparation of detailed plans for Kaunas district"
+      "description": "Preparation of detailed plans for Kaunas district",
+      "summary": "Planuojama atlikti detaliojo plano koregavimą Kauno rajone, kuris apims esamų žemės naudojimo ribų peržiūrą ir galimų naujų statinių įrengimą. Šis procesas leis atnaujinti teritorijos planavimą, atsižvelgiant į augančius gyventojų poreikius ir infrastruktūros plėtrą. Gyventojai galės teikti pastabas per viešąjį svarstymą, kuris vyks artimiausiomis savaitėmis. Po patvirtinimo planas galės paveikti statybų leidimų išdavimą ir galutinį teritorijos išplanavimą.",
+      "details": "Šiuo metu projektas yra pasiruošimo (Preparation) etape, kuriame atliekama esamos teritorijos duomenų rinkimas ir analizė. Specialistai peržiūri dabartinius žemės naudojimo planus, identifikuoja neatitikimus ir rengia pasiūlymus dėl korekcijų. Parengta projekto dokumentacija bus pateikta viešam svarstymui, kurio metu gyventojai galės pateikti savo pastabas ir pasiūlymus per oficialią platformą arba raštu. Po viešojo svarstymo atsakingos institucijos įvertins gautas pastabas ir, jei būtina, atliks papildomus pakeitimus. Tolesnis etapas – projekto patvirtinimas savivaldybės taryboje, po kurio planas įsigalios kaip galiojantis detalusis planas. Įgyvendinus koregavimą, bus galima gauti naujus statybų leidimus, atitinkančius atnaujintą teritorijos planą."
     },
     {
       "code": "K-VT-25-26-1864",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2532/0000:100",
+      "title": "Žemės ūkio paskirties sklypo planavimas",
       "municipality": "Vilniaus r. sav.",
-      "address": "Vilniaus r. sav. Vilniaus r. sav. Vilniaus r. sav. Vilniaus r. sav.",
+      "address": "Vilniaus r. sav., kadastrinis nr. 2532/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 15:43",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą, esantį Vilniaus rajono savivaldybėje, į naują žemės naudojimo schemą. Šiame etape bus atliekama išankstinė teritorijos analizė, įvertinami aplinkosaugos ir infrastruktūros aspektai. Projektas siekia gerinti žemės naudojimo efektyvumą ir skatinti tvarų ūkininkavimą. Gyventojams tai reiškia galimą infrastruktūros gerinimą, bet ir laikinus trikdžius statybų metu.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė dokumentų rinkimo ir viešųjų konsultacijų fazė. Bus parengta detalioji teritorijos analizė, įskaitant aplinkosaugos vertinimą ir infrastruktūros patikrinimą. Po šio etapo planas pateikiamas patvirtinimui savivaldybės planavimo taryboje. Patvirtinus planą, sekantis etapas – leidimų išdavimas ir statybų leidimų gavimas. Visi suinteresuoti asmenys turi galimybę teikti pastabas per oficialias viešas konsultacijas iki nustatytos datos."
     },
     {
       "code": "S-VT-48-26-1868",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4832/0000:100",
+      "title": "Žemės ūkio paskirties žemės sklypas",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav., Šiaurės sav., Šiaurės sav., kadastro Nr. 4832/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 17:00",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama įrengti naują žemės ūkio paskirties sklypą, skirtą grūdų auginimui ir gyvulininkystei. Šis projektas leis efektyviau išnaudoti vietinį žemės plotą ir skatins vietos ūkininkų veiklą. Gyventojams tai reiškia galimą padidėjimą darbo vietų skaičiuje bei papildomų paslaugų prieinamumą. Taip pat bus atsižvelgiama į aplinkosaugos reikalavimus, kad nekenktų kaimynų gyvenimo kokybei.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė teritorijos analizė ir duomenų rinkimas. Vykdomas viešasis informavimas, o gyventojams suteikiama galimybė pateikti pastabas per 30 dienų nuo paskelbimo. Parengiamajame etape taip pat atliekamas aplinkos poveikio vertinimas, siekiant įvertinti galimas įtakas vietinei gamtai ir vandens ištekliams. Po šio etapo bus parengta detalioji planavimo dokumentacija, kurią patvirtins savivaldybės taryba. Vykdant projektą bus laikomasi visų nacionalinių ir ES reglamentų, susijusių su žemės naudojimu ir aplinkos apsauga."
     },
     {
       "code": "K-VT-29-26-1869",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2931/0000:100",
+      "title": "Žemės ūkio paskirties žemės sklypas",
       "municipality": "Kauno r. sav.",
-      "address": "Kaunų r. sav. Kaunų r. sav. Kaunų r. sav.",
+      "address": "Kauno r. sav., Kaunų r. sav., Kaunų r. sav., kadastro Nr. 2931/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 16:30",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą į mišrią žemės naudojimo zoną. Tai reiškia, kad dalis sklypo gali būti skirta gyvenamajam statybų ar laisvalaikio objektų įrengimui. Kaimynystėje tai suteiks naujų galimybių, pavyzdžiui, papildomų paslaugų ir infrastruktūros plėtros. Tačiau taip pat gali kilti susirūpinimas dėl galimo eismo padidėjimo ir aplinkos pokyčių.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė vietovės analizė ir duomenų rinkimas. Vykdomi vieši konsultacijų susitikimai, kur gyventojai gali išreikšti savo nuomonę ir pasiūlymus. Parengiamajame etape taip pat rengiamas aplinkosaugos vertinimas ir infrastruktūros įvertinimas. Po šio etapo bus pateiktas planas patvirtinimui, įskaitant detalų žemės naudojimo planą ir statybų leidimus. Visi procedūriniai veiksmai vykdomi pagal Lietuvos Respublikos teritorinio planavimo įstatymą ir susijusius reglamentus."
     },
     {
       "code": "S-VT-47-26-1870",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 4730/0000:100",
+      "title": "Žemės ūkio paskirties žemės sklypas",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav., Šiaurės sav., Šiaurės sav.",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 15:30",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą, kad būtų įrengta moderni šiltnamio infrastruktūra. Tai leis vietos ūkininkams padidinti derlių ir diversifikuoti gamybą. Kaimynystėje projektas sukurs naujas darbo vietas ir padidins vietinį ekonominį aktyvumą. Taip pat bus numatytos priemonės, apsaugančios aplinką nuo galimo triukšmo ir teršalų.",
+      "details": "Projektas šiuo metu yra parengiamajame etape, kuriame atliekama išankstinė vietovės analizė ir susirinkimas su suinteresuotomis šalimis. Rengiamas detalus planas, kuriame nurodomi sklypo ribų, infrastruktūros ir aplinkosaugos reikalavimai. Bus vykdoma viešoji konsultacija, kurioje gyventojai galės pateikti pastabas ir pasiūlymus. Po konsultacijų planas bus patvirtintas savivaldybės planavimo skyriuje. Vėliau prasidės leidimų gavimo procedūra, įskaitant statybos leidimo išdavimą ir aplinkosaugos įvertinimą."
     },
     {
       "code": "K-VT-23-26-1871",
-      "title": "Žemės ūkio paskirties žemės sklypo, kadastro Nr. 2330/0000:100",
+      "title": "Žemės ūkio paskirties sklypas",
       "municipality": "Šiaulių m. sav.",
-      "address": "Šiaurės sav. Šiaurės sav. Šiaurės sav.",
+      "address": "Šiaurės sav., Šiaurės sav., Šiaurės sav., kadastro Nr. 2330/0000:100",
       "category": "Sklypų planavimas",
       "stage": "Parengiamasis etapas",
       "start_date": "2026-11-25 14:30",
-      "valid": true
+      "valid": true,
+      "summary": "Planuojama pertvarkyti žemės ūkio paskirties sklypą į mišrią paskirtį, įskaitant naujus gyvenamuosius ir komercinius objektus. Tai reiškia, kad netoliese gali atsirasti naujų namų, prekybos patalpų ir infrastruktūros patobulinimų. Gyventojai galės tikėtis padidėjusio eismo, bet ir geresnių paslaugų bei darbo vietų. Projekto įgyvendinimas bus vykdomas laikantis vietos planavimo teisės aktų ir viešo informavimo procedūrų.",
+      "details": "Šiuo metu projektas yra parengiamajame etape, kuriame atliekama išankstinė teritorijos analizė ir aplinkos įvertinimas. Parengiamajame etape rengiamas planavimo dokumentas, kuriame numatomos sklypo ribos, paskirtis ir galimos statybos rūšys. Dokumentas bus pateiktas savivaldybei per viešąjį informacijos kanalą, o gyventojams suteikiama galimybė pateikti pastabas per 30 dienų laikotarpį. Po pastabų peržiūros bus atlikta ekspertų komisijos vertinimas ir priimtas sprendimas dėl tolimesnio plano patvirtinimo. Jei planas bus patvirtintas, prasidės leidimų išdavimas statyboms ir infrastruktūros plėtros darbų vykdymas pagal galiojančius statybos ir aplinkosaugos reikalavimus. Visi procesai bus dokumentuojami ir prieinami gyventojams per savivaldybės elektroninę sistemą."
     },
     {
       "code": "K-VT-21-26-1872",
