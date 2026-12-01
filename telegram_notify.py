@@ -63,7 +63,7 @@ def main():
 
                 if text.startswith("/start"):
                     parts = text.split(maxsplit=1)
-                    param = parts[1].strip() if len(parts) > 1 else "ALL"
+                    param = parts[-1].strip() if len(parts) > 1 else "ALL"
                     if param == "stop":
                         if chat_id in subs:
                             del subs[chat_id]
@@ -76,7 +76,6 @@ def main():
                             chat_id,
                             f"✅ <b>Prenumerata aktyvuota!</b>\n\nNuo šiol informuosime, kai registre atsiras naujų projektų iš {vieta_txt}.\n\nNorėdami sustabdyti, parašykite /stop."
                         )
-                        # Iškart atsiunčiame iki 3 naujausių projektų iš pasirinktos vietovės kaip pavyzdį
                         atitinkantys = [
                             p for p in projects
                             if sav_pav == "ALL" or sav_pav.lower() in (p.get("municipality") or "").lower()
