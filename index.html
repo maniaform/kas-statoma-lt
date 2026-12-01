@@ -316,13 +316,17 @@
         document.getElementById('municipality-filter').addEventListener('change', renderProjects);
         document.getElementById('search-input').addEventListener('input', renderProjects);
 
-        document.querySelectorAll('.cat-btn').forEach(btn => {
-            btn.addEventListener('click', () => {
-                document.querySelectorAll('.cat-btn').forEach(b => b.classList.remove('active'));
-                btn.classList.add('active');
-                selectedCategory = btn.dataset.cat;
-                renderProjects();
-            });
+        document.getElementById('municipality-filter').addEventListener('change', (e) => {
+            const val = e.target.value;
+            const tgBtn = document.getElementById('tg-sub-btn');
+            if (tgBtn) {
+                const param = val === 'ALL' ? 'ALL' : val.replace(/\s+/g, '_');
+                tgBtn.href = `https://t.me{encodeURIComponent(param)}`;
+                tgBtn.textContent = val === 'ALL'
+                    ? '✈️ Gauti pranešimus į Telegram (Visos savivaldybės)'
+                    : `✈️ Gauti pranešimus į Telegram (${val})`;
+            }
+            renderProjects();
         });
 
         loadProjects();
