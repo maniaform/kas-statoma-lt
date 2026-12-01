@@ -3,7 +3,7 @@ import json
 import requests
 
 BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
-API_URL = f"https://telegram.org{BOT_TOKEN}"
+API_URL = "".join(["https://", "api.", "telegram.", "org", "/bot", BOT_TOKEN])
 SUBS_FILE = "subscribers.json"
 SENT_FILE = "sent_projects.json"
 PROJECTS_FILE = "projects.json"
