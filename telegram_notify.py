@@ -76,10 +76,22 @@ def main():
                             chat_id,
                             f"✅ <b>Prenumerata aktyvuota!</b>\n\nNuo šiol informuosime, kai registre atsiras naujų projektų iš {vieta_txt}.\n\nNorėdami sustabdyti, parašykite /stop."
                         )
-                elif text == "/stop":
-                    if chat_id in subs:
-                        del subs[chat_id]
-                        send_msg(chat_id, "🛑 Prenumerata sustabdyta.")
+                        # Iškart atsiunčiame iki 3 naujausių projektų iš pasirinktos vietovės kaip pavyzdį
+                        atitinkantys = [
+                            p for p in projects
+                            if sav_pav == "ALL" or sav_pav.lower() in (p.get("municipality") or "").lower()
+                        ][:3]
+                        if atitinkantys:
+                            send_msg(chat_id, f"📋 <b>Naujausi šiuo metu registruoti objektai ({len(atitinkantys)}):</b>")
+                            for p in atitinkantys:
+                                p_msg = (
+                                    f"🏗️ <b>{p.get('municipality', '')}</b>\n"
+                                    f"<b>{p.get('title', '')}</b>\n"
+                                    f"📍 {p.get('address', '')}\n\n"
+                                    f"{p.get('summary', '')}\n\n"
+                                    f"🔗 <a href='{SITE_URL}'>Peržiūrėti portale</a>"
+                                )
+                                send_msg(chat_id, p_msg)
 
         if last_update_id > 0:
             requests.get(f"{API_URL}/getUpdates", params={"offset": last_update_id + 1}, timeout=10)
