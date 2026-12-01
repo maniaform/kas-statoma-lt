@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-01 14:05",
-  "total_count": 88,
+  "updated_at": "2026-12-01 14:17",
+  "total_count": 89,
   "projects": [
     {
       "code": "K-VT-25-26-1905",
@@ -24,6 +24,18 @@
       "date": "2026-12-01",
       "summary": "Vilniaus miesto Šnipiškių seniūnijoje, Linkmenų g. 17A sklype planuojamas detaliojo plano koregavimas. Šio koregavimo tikslas – atnaujinti žemės naudojimo paskirtį ir įtraukti naujus statybos leidimus, siekiant geriau integruoti teritoriją į esamą miesto struktūrą. Planuojama sukurti naujas gyvenamų daugiabučių ir komercinių patalpų zonas, kas galėtų pakeisti esamą žemės naudojimą ir padidinti gyventojų skaičių. Šiuo metu projektas yra parengiamajame etape, vyksta dokumentų rengimas ir viešasis konsultavimas.",
       "details": "Detalusis plano koregavimas apima esamos teritorijos ribų peržiūrą ir naujų funkcinių zonų nustatymą. Bus įvertinta esamos infrastruktūros būklė, įskaitant kelių, vandentiekio ir elektros tinklus, siekiant užtikrinti tinkamą techninį aprūpinimą. Naujose zonose numatomi daugiabučiai pastatai su žemės lygiu ir komercinės patalpos, kurios skatins vietos verslo plėtrą. Projektas taip pat numato žaliosios erdvės ir viešųjų erdvų kūrimą, siekiant pagerinti gyvenimo kokybę. Visos planuojamos statybos bus suderintos su miesto architektūriniais reikalavimais ir aplinkos apsaugos standartais. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas projekto dokumentų paketas ir organizuojamas viešasis informavimas.",
+      "source": "TPDRIS"
+    },
+    {
+      "code": "S-VT-42-26-1907",
+      "title": "Kaimo plėtros žemėtvarkos projektas – Mitkiškių kaimas",
+      "municipality": "Elektrėnų sav.",
+      "address": "Mitkiškių k., Kazokiškių sen., Elektrėnų sav., kad. Nr. 7942/0001:250",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-12-01",
+      "summary": "Planuojama atlikti kaimo plėtros žemėtvarkos projektą Mitkiškių kaime, kuriame bus perkelta žemės ūkio paskirties žemė į naują naudojimą. Projektas numato žemės paskirties keitimą, infrastruktūros gerinimą ir naujų gyvenamųjų bei laisvalaikio objektų įrengimą. Šiame teritorijos segmente galėtų atsirasti nauji kelių tinklai, vandens ir kanalizacijos linijos, taip pat galimi nauji statiniai, kurie pakeis esamą kaimo aplinką. Šiuo metu projektas yra parengiamajame etape, ruošiamos planavimo priemonės ir atliekama viešoji konsultacija.",
+      "details": "Projektas yra inicijuotas Nacionalinės žemės tarnybos prie Aplinkos ministerijos, kurios pagrindinis tikslas – parengti išsamų žemėtvarkos planą, atsižvelgiant į vietos gyventojų poreikius ir aplinkosaugos reikalavimus. Planuojama keisti žemės paskirtį iš žemės ūkio į mišrią, įskaitant gyvenamąją, rekreacinę ir nedidelę komercinę dalį. Infrastruktūros atnaujinimas apims naujus kelių, vandens tiekimo ir kanalizacijos tinklus, kurie pagerins susisiekimą ir gyvenimo kokybę. Projekto metu bus vykdoma viešoji konsultacija, kurioje gyventojai galės pateikti pastabas ir pasiūlymus. Po parengiamojo etapo planuojama pereiti prie rengimo etapo, kuriame bus parengti detalūs planai ir techninės specifikacijos. Baigiamajame etape projektas bus patvirtintas ir pradėtas įgyvendinti, o vietos bendruomenė gaus informacijos apie statybų grafiką ir galimus laikinus trikdžius.",
       "source": "TPDRIS"
     },
     {
@@ -1035,7 +1047,7 @@
     },
     {
       "code": "REG64991393",
-      "title": "TPD rengimo pradžios ir planavimo tikslų projektas (Nr. REG64991393; 2026-11-27)",
+      "title": "TPD rengimo pradžios ir planavimo tikslų projektas",
       "description": "TPD rengimo pradžios ir planavimo tikslų projektas (Nr. REG64991393; 2026-11-27)",
       "status": "Galiojantis",
       "author": "Dokumento autorius",
@@ -1048,7 +1060,10 @@
       },
       "source": "TPDRIS",
       "municipality": "Kitos Lietuvos savivaldybės",
-      "category": "Sklypų planavimas"
+      "category": "Sklypų planavimas",
+      "address": "Adresas nenurodytas, kadastrinis numeris nenurodytas",
+      "summary": "Šiame projekte numatoma pradėti TPD (Teritorijų planavimo dokumentų) rengimą, siekiant apibrėžti ateities plėtros kryptis. Bus nustatyti pagrindiniai planavimo tikslai, įskaitant infrastruktūros plėtrą ir žemės naudojimo tvarką. Projektas padės geriau koordinuoti statybų leidimus ir užtikrins, kad nauji objektai atitiktų vietos bendruomenės poreikius. Kaimynystėje tai reiškia galimą infrastruktūros gerinimą, tačiau taip pat gali sukelti laikinų nepatogumų dėl planavimo darbų.",
+      "details": "Projektas įgyvendinamas keliais etapai: pirmiausia atliekama išankstinė analizė ir duomenų rinkimas apie esamą teritorijos būklę. Tuomet rengiamas preliminarus planas, kuriame išdėstomi pagrindiniai planavimo tikslai ir priemonės. Šis planas peržiūrimas ir patvirtinamas atitinkamų institucijų, įskaitant savivaldybės planavimo skyrių. Vėliau vyksta viešas konsultavimas, kurio metu gyventojai gali pateikti pastabas ir pasiūlymus. Po konsultacijų planas koreguojamas ir pateikiamas galutiniam patvirtinimui. Galiausiai, patvirtintas TPD tampa pagrindu tolimesniems statybų leidimų išdavimams ir teritorijos plėtros projektams."
     }
   ]
 }
