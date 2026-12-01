@@ -1,0 +1,126 @@
+import os
+import json
+import requests
+
+BOT_TOKEN = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+API_URL = f"https://telegram.org{BOT_TOKEN}"
+SUBS_FILE = "subscribers.json"
+SENT_FILE = "sent_projects.json"
+PROJECTS_FILE = "projects.json"
+SITE_URL = "https://kas-statoma-lt-mu.vercel.app/"
+
+def load_json(path, default):
+    if os.path.exists(path):
+        try:
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        except Exception:
+            pass
+    return default
+
+def save_json(path, data):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(data, f, ensure_ascii=False, indent=2)
+
+def send_msg(chat_id, text):
+    try:
+        requests.post(
+            f"{API_URL}/sendMessage",
+            json={
+                "chat_id": chat_id,
+                "text": text,
+                "parse_mode": "HTML",
+                "disable_web_page_preview": True
+            },
+            timeout=15
+        )
+    except Exception as e:
+        print(f"Klaida siunčiant į {chat_id}:", e)
+
+def main():
+    if not BOT_TOKEN:
+        print("Nerastas TELEGRAM_BOT_TOKEN. Praleidžiama.")
+        return
+
+    subs = load_json(SUBS_FILE, {})
+    sent_codes = set(load_json(SENT_FILE, []))
+    projects_data = load_json(PROJECTS_FILE, {})
+    projects = projects_data.get("projects", [])
+
+    # 1. Patikriname naujus vartotojus ir jų pasirinktas savivaldybes
+    last_update_id = 0
+    try:
+        r = requests.get(f"{API_URL}/getUpdates", timeout=15)
+        if r.ok:
+            for upd in r.json().get("result", []):
+                last_update_id = max(last_update_id, upd.get("update_id", 0))
+                msg = upd.get("message", {})
+                chat_id = str(msg.get("chat", {}).get("id", ""))
+                text = (msg.get("text") or "").strip()
+
+                if not chat_id:
+                    continue
+
+                if text.startswith("/start"):
+                    parts = text.split(maxsplit=1)
+                    param = parts[1].strip() if len(parts) > 1 else "ALL"
+                    if param == "stop":
+                        if chat_id in subs:
+                            del subs[chat_id]
+                            send_msg(chat_id, "🛑 Prenumerata sustabdyta. Pranešimų apie statybas nebegausite.")
+                    else:
+                        sav_pav = param.replace("_", " ") if param != "ALL" else "ALL"
+                        subs[chat_id] = sav_pav
+                        vieta_txt = "visos Lietuvos" if sav_pav == "ALL" else f"savivaldybės: <b>{sav_pav}</b>"
+                        send_msg(
+                            chat_id,
+                            f"✅ <b>Prenumerata aktyvuota!</b>\n\nNuo šiol informuosime, kai registre atsiras naujų projektų iš {vieta_txt}.\n\nNorėdami sustabdyti, parašykite /stop."
+                        )
+                elif text == "/stop":
+                    if chat_id in subs:
+                        del subs[chat_id]
+                        send_msg(chat_id, "🛑 Prenumerata sustabdyta.")
+
+        if last_update_id > 0:
+            requests.get(f"{API_URL}/getUpdates", params={"offset": last_update_id + 1}, timeout=10)
+    except Exception as e:
+        print("Klaida tikrinant Telegram žinutes:", e)
+
+    save_json(SUBS_FILE, subs)
+
+    # 2. Jei tai pirmas paleidimas, pažymime esamus projektus kaip matytus, kad neužtvindytume vartotojų
+    if not sent_codes and projects:
+        sent_codes = {p.get("code") for p in projects if p.get("code")}
+        save_json(SENT_FILE, list(sent_codes))
+        print(f"Pirmas paleidimas: užfiksuota {len(sent_codes)} esamų projektų.")
+        return
+
+    # 3. Išsiunčiame pranešimus apie naujus projektus
+    nauji = [p for p in projects if p.get("code") and p.get("code") not in sent_codes]
+    print(f"Rasta naujų projektų pranešimams: {len(nauji)}. Prenumeratorių: {len(subs)}")
+
+    for p in nauji:
+        code = p.get("code")
+        muni = p.get("municipality", "Kita")
+        title = p.get("title", "Naujas objektas")
+        addr = p.get("address", "")
+        summary = p.get("summary", "")
+
+        zinute = (
+            f"🏗️ <b>Naujas projektas: {muni}</b>\n\n"
+            f"<b>{title}</b>\n"
+            f"📍 {addr}\n\n"
+            f"{summary}\n\n"
+            f"🔗 <a href='{SITE_URL}'>Peržiūrėti portale</a>"
+        )
+
+        for chat_id, filter_muni in subs.items():
+            if filter_muni == "ALL" or filter_muni.lower() in muni.lower():
+                send_msg(chat_id, zinute)
+
+        sent_codes.add(code)
+
+    save_json(SENT_FILE, list(sent_codes))
+
+if __name__ == "__main__":
+    main()
