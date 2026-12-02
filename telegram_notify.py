@@ -67,7 +67,7 @@ def main():
 
                 if text.startswith("/start"):
                     parts = text.split(maxsplit=1)
-                    param = parts[-1].strip() if len(parts) > 1 else "ALL"
+                    param = parts[-1].strip() if len(parts) > 1  "ALL"
                     if param == "stop":
                         if chat_id in subs:
                             del subs[chat_id]
@@ -75,17 +75,30 @@ def main():
                     else:
                         sav_pav = param.replace("_", " ") if param != "ALL" else "ALL"
                         subs[chat_id] = sav_pav
-                        vieta_txt = "visos Lietuvos" if sav_pav == "ALL" else f"savivaldybės: <b>{sav_pav}</b>"
+
+                        tikras_pav = sav_pav
+                        if sav_pav != "ALL":
+                            for p in projects:
+                                m = p.get("municipality") or ""
+                                if norm_lt(sav_pav) == norm_lt(m):
+                                    tikras_pav = m
+                                    break
+
+                        vieta_txt = "🇱🇹 Visa Lietuva" if tikras_pav == "ALL" else f"📍 {tikras_pav}"
                         send_msg(
                             chat_id,
-                            f"✅ <b>Prenumerata aktyvuota!</b>\n\nNuo šiol informuosime, kai registre atsiras naujų projektų iš {vieta_txt}.\n\nNorėdami sustabdyti, parašykite /stop."
+                            f"✅ <b>Prenumerata sėkmingai priimta!</b>\n\n"
+                            f"<b>Pasirinkta teritorija:</b> {vieta_txt}\n"
+                            f"🔔 Automatiškai atsiųsime pranešimą, kai tik registruose atsiras naujų projektų šioje vietovėje.\n\n"
+                            f"Norėdami atšaukti, parašykite /stop."
                         )
+
                         atitinkantys = [
                             p for p in projects
                             if sav_pav == "ALL" or norm_lt(sav_pav) in norm_lt(p.get("municipality") or "")
                         ][:3]
                         if atitinkantys:
-                            send_msg(chat_id, f"📋 <b>Naujausi šiuo metu registruoti objektai ({len(atitinkantys)}):</b>")
+                            send_msg(chat_id, f"📋 <b>Naujausi registruoti objektai ({vieta_txt}):</b>")
                             for p in atitinkantys:
                                 p_msg = (
                                     f"🏗️ <b>{p.get('municipality', '')}</b>\n"
