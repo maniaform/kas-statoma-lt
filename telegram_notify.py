@@ -22,6 +22,10 @@ def save_json(path, data):
     with open(path, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
 
+def norm_lt(text):
+    lt_map = str.maketrans("ąčęėįšųūžĄČĘĖĮŠŲŪŽ", "aceeisuuzACEEISUUZ")
+    return " ".join(text.translate(lt_map).lower().replace("_", " ").replace(".", " ").split())
+
 def send_msg(chat_id, text):
     try:
         requests.post(
@@ -78,7 +82,7 @@ def main():
                         )
                         atitinkantys = [
                             p for p in projects
-                            if sav_pav == "ALL" or sav_pav.lower() in (p.get("municipality") or "").lower()
+                            if sav_pav == "ALL" or norm_lt(sav_pav) in norm_lt(p.get("municipality") or "")
                         ][:3]
                         if atitinkantys:
                             send_msg(chat_id, f"📋 <b>Naujausi šiuo metu registruoti objektai ({len(atitinkantys)}):</b>")
@@ -126,7 +130,7 @@ def main():
         )
 
         for chat_id, filter_muni in subs.items():
-            if filter_muni == "ALL" or filter_muni.lower() in muni.lower():
+            if filter_muni == "ALL" or norm_lt(filter_muni) in norm_lt(muni):
                 send_msg(chat_id, zinute)
 
         sent_codes.add(code)
