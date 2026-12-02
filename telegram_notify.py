@@ -76,49 +76,58 @@ def main():
                 if not chat_id:
                     continue
 
+                if text in ["/stop", "🛑 Sustabdyti (/stop)"]:
+                    if chat_id in subs:
+                        del subs[chat_id]
+                    send_msg(chat_id, "🛑 Prenumerata sustabdyta. Pranešimų apie statybas nebegausite.")
+                    continue
+
+                # Nustatome pasirinktą savivaldybę tiek iš /start nuorodos, tiek iš tiesioginio teksto/mygtuko
+                pasirinkimas = None
                 if text.startswith("/start"):
                     parts = text.split(maxsplit=1)
                     param = parts[-1].strip() if len(parts) > 1 else "ALL"
-                    if param == "stop":
-                        if chat_id in subs:
-                            del subs[chat_id]
-                            send_msg(chat_id, "🛑 Prenumerata sustabdyta. Pranešimų apie statybas nebegausite.")
-                    else:
-                        sav_pav = param.replace("_", " ") if param != "ALL" else "ALL"
-                        subs[chat_id] = sav_pav
+                    pasirinkimas = "ALL" if param == "ALL" else param.replace("_", " ")
+                elif "visa lietuva" in norm_lt(text) or text.lower() == "all":
+                    pasirinkimas = "ALL"
+                elif len(text) >= 4 and not text.startswith("/"):
+                    pasirinkimas = text.replace("📍", "").strip()
 
-                        tikras_pav = sav_pav
-                        if sav_pav != "ALL":
-                            for p in projects:
-                                m = p.get("municipality") or ""
-                                if norm_lt(sav_pav) == norm_lt(m):
-                                    tikras_pav = m
-                                    break
+                if pasirinkimas:
+                    subs[chat_id] = pasirinkimas
+                    tikras_pav = pasirinkimas
+                    if pasirinkimas != "ALL":
+                        for p in projects:
+                            m = p.get("municipality") or ""
+                            if norm_lt(pasirinkimas) in norm_lt(m):
+                                tikras_pav = m
+                                subs[chat_id] = m
+                                break
 
-                        vieta_txt = "🇱🇹 Visa Lietuva" if tikras_pav == "ALL" else f"📍 {tikras_pav}"
-                        send_msg(
-                            chat_id,
-                            f"✅ <b>Prenumerata sėkmingai priimta!</b>\n\n"
-                            f"<b>Pasirinkta teritorija:</b> {vieta_txt}\n"
-                            f"🔔 Automatiškai atsiųsime pranešimą, kai tik registruose atsiras naujų projektų šioje vietovėje.\n\n"
-                            f"Norėdami atšaukti, parašykite /stop."
-                        )
+                    vieta_txt = "🇱🇹 Visa Lietuva" if tikras_pav == "ALL" else f"📍 {tikras_pav}"
+                    send_msg(
+                        chat_id,
+                        f"✅ <b>Prenumerata atnaujinta!</b>\n\n"
+                        f"<b>Aktyvi teritorija:</b> {vieta_txt}\n"
+                        f"🔔 Informuosime, kai tik registruose atsiras naujų projektų šioje vietovėje.\n\n"
+                        f"<i>Norėdami pakeisti rajoną bet kada, tiesiog įrašykite jo pavadinimą (pvz., „Šiaulių r.“) arba paspauskite mygtuką apačioje.</i>"
+                    )
 
-                        atitinkantys = [
-                            p for p in projects
-                            if sav_pav == "ALL" or norm_lt(sav_pav) in norm_lt(p.get("municipality") or "")
-                        ][:3]
-                        if atitinkantys:
-                            send_msg(chat_id, f"📋 <b>Naujausi registruoti objektai ({vieta_txt}):</b>")
-                            for p in atitinkantys:
-                                p_msg = (
-                                    f"🏗️ <b>{p.get('municipality', '')}</b>\n"
-                                    f"<b>{p.get('title', '')}</b>\n"
-                                    f"📍 {p.get('address', '')}\n\n"
-                                    f"{p.get('summary', '')}\n\n"
-                                    f"🔗 <a href='{SITE_URL}'>Peržiūrėti portale</a>"
-                                )
-                                send_msg(chat_id, p_msg)
+                    atitinkantys = [
+                        p for p in projects
+                        if tikras_pav == "ALL" or norm_lt(tikras_pav) in norm_lt(p.get("municipality") or "")
+                    ][:3]
+                    if atitinkantys:
+                        send_msg(chat_id, f"📋 <b>Naujausi registruoti objektai ({vieta_txt}):</b>")
+                        for p in atitinkantys:
+                            p_msg = (
+                                f"🏗️ <b>{p.get('municipality', '')}</b>\n"
+                                f"<b>{p.get('title', '')}</b>\n"
+                                f"📍 {p.get('address', '')}\n\n"
+                                f"{p.get('summary', '')}\n\n"
+                                f"🔗 <a href='{SITE_URL}'>Peržiūrėti portale</a>"
+                            )
+                            send_msg(chat_id, p_msg)
 
         if last_update_id > 0:
             requests.get(f"{API_URL}/getUpdates", params={"offset": last_update_id + 1}, timeout=10)
