@@ -27,17 +27,28 @@ def norm_lt(text):
     return " ".join(text.translate(lt_map).lower().replace("_", " ").replace(".", " ").split())
 
 def send_msg(chat_id, text):
+    klaviatura = {
+        "keyboard": [
+            [{"text": "🇱🇹 Visa Lietuva"}, {"text": "📍 Vilniaus m. sav."}],
+            [{"text": "📍 Kauno m. sav."}, {"text": "📍 Klaipėdos m. sav."}],
+            [{"text": "📍 Vilniaus r. sav."}, {"text": "🛑 Sustabdyti (/stop)"}]
+        ],
+        "resize_keyboard": True
+    }
     try:
-        requests.post(
+        r = requests.post(
             f"{API_URL}/sendMessage",
             json={
                 "chat_id": chat_id,
                 "text": text,
                 "parse_mode": "HTML",
-                "disable_web_page_preview": True
+                "disable_web_page_preview": True,
+                "reply_markup": klaviatura
             },
             timeout=15
         )
+        if not r.ok:
+            print(f"Telegram API klaida siunčiant {chat_id}:", r.text)
     except Exception as e:
         print(f"Klaida siunčiant į {chat_id}:", e)
 
