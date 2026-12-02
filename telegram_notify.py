@@ -67,7 +67,7 @@ def main():
 
                 if text.startswith("/start"):
                     parts = text.split(maxsplit=1)
-                    param = parts[-1].strip() if len(parts) > 1  "ALL"
+                    param = parts[-1].strip() if len(parts) > 1 else "ALL"
                     if param == "stop":
                         if chat_id in subs:
                             del subs[chat_id]
