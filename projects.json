@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-02 14:04",
-  "total_count": 89,
+  "updated_at": "2026-12-02 17:52",
+  "total_count": 90,
   "projects": [
+    {
+      "code": "K-VT-73-26-1908",
+      "title": "Aušrinės g. 16 – detaliojo plano koregavimas",
+      "municipality": "Rokiškio r. sav.",
+      "address": "Aušrinės g. 16, Parokiškės k., Rokiškio r. sav.",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-12-02",
+      "summary": "Rokiškio miesto teritorijoje, Parokiškės kaime, planuojamas detaliojo plano koregavimas, kurio objektas – Aušrinės gatvės 16 numeris. Šio projekto tikslas – atnaujinti teritorijos planavimo duomenis, įtraukiant naujus statybos ir žemės naudojimo reikalavimus, atsižvelgiant į augančius gyventojų poreikius. Koreguojant planą bus numatyta nauja gyvenamųjų ir komercinių patalpų paskirtis, taip pat pagerintas viešojo transporto priėjimas ir infrastruktūros tinklai. Šiuo metu projektas yra parengiamajame etape, vyksta dokumentų rengimas ir viešasis konsultavimas. Projekto įgyvendinimas turės įtakos vietos gyventojų gyvenimo kokybei, suteikdamas daugiau paslaugų ir geresnę aplinką.",
+      "details": "Projektas yra detaliojo plano koregavimo rūšies, kurio numeris – REG65247680, ir yra priskiriamas Rokiškio rajono savivaldybės administracijai. Šiuo metu vyksta parengiamasis etapas, kuriame rengiamas projekto dokumentų paketas ir atliekama viešoji informacija gyventojams. Pagrindinis planavimo pagrindas – dalinis koregavimas, skirtas atitikti naujus miesto plėtros reikalavimus. Projekto teritorija apima Aušrinės gatvės 16, kur planuojama atnaujinti žemės naudojimo paskirtį, įskaitant daugiabučių ir komercinių patalpų integravimą. Tai leis geriau išnaudoti esamą infrastruktūrą ir skatins vietos ekonomikos augimą. Projekto įgyvendinimas numatytas per kelis etapus: parengiamąjį, rengimo ir baigiamąjį, o šiuo metu vyksta dokumentų rengimas ir pirmasis viešasis konsultavimas. Baigus šį etapą, bus priimtas sprendimas dėl plano patvirtinimo ir pradėtas statybų įgyvendinimas.",
+      "source": "TPDRIS"
+    },
     {
       "code": "K-VT-25-26-1905",
       "title": "Šventosios gyvenvietės detaliojo plano koregavimas",
