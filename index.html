@@ -322,7 +322,7 @@
                 const param = val === 'ALL'
                     ? 'ALL'
                     : normalizeLt(val).replace(/[^a-z0-9]+/g, '_').replace(/^_|_$/g, '');
-                tgBtn.href = 'https://t.me' + 'kas_statoma_lt' + '?start=' + param;
+                tgBtn.href = 'https://t.me/' + 'kas_statoma_lt' + '?start=' + param;
                 tgBtn.textContent = val === 'ALL'
                     ? '✈️ Gauti pranešimus į Telegram (Visos savivaldybės)'
                     : `✈️ Gauti pranešimus į Telegram (${val})`;
