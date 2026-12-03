@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-02 17:52",
-  "total_count": 90,
+  "updated_at": "2026-12-03 08:23",
+  "total_count": 91,
   "projects": [
+    {
+      "code": "S-VT-42-26-1911",
+      "title": "Kaimo plėtros žemėtvarkos projektas",
+      "municipality": "Elektrėnų sav.",
+      "address": "Žemės ūkio paskirties žemės sklypas, kadastrinis nr. 7914/0001:1270, Vievio sen., Elektrėnų sav., Vilniaus apskritis",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-12-03",
+      "summary": "Planuojamas naujas kaimo plėtros žemėtvarkos projektas, skirtas pertvarkyti žemės ūkio paskirties sklypą, esantį Vievio seniūnijoje, Elektrėnų savivaldybėje. Projekto tikslas – sukurti gyvenamąją ir rekreacinę zoną, įskaitant kelių tinklą, infrastruktūrą ir bendruomenės patogumus. Numatomos naujos gyvenvietės dalys, lauko rekreacijos plotai ir atnaujinta elektros bei vandens tiekimo sistema. Šiuo metu projektas yra parengiamajame etape, kuriame atliekama vietovės analizė ir pradinės planavimo studijos. Projekto įgyvendinimas turėtų pagerinti vietos gyventojų gyvenimo kokybę ir skatinti vietos ekonomikos augimą.",
+      "details": "Projektas yra kaimo plėtros žemėtvarkos rūšies, kurio pagrindinis tikslas – pertvarkyti esamą žemės ūkio paskirties sklypą į mišrią gyvenamąją ir rekreacinę zoną. Parengiamajame etape atliekama detalios vietovės analizės, įskaitant topografijos, dirvožemio ir aplinkosaugos aspektus. Planuojama įrengti pagrindinius infrastruktūros elementus: vidaus ir išorinius kelius, vandens tiekimo ir kanalizacijos sistemas, bei elektros tinklą. Be to, projekte numatomi bendruomenės patogumų objektai, tokie kaip vaikų žaidimų aikštelės, poilsio zonos ir mažos prekybos erdvės. Ši iniciatyva turėtų skatinti vietos gyventojų skaičiaus augimą ir suteikti naujas galimybes verslui. Visi planai yra suderinti su Nacionaline žemės tarnyba ir atitinka vietos planavimo reikalavimus. Šiuo metu vyksta viešoji konsultacija, o galutiniai sprendimai bus priimti artimiausiu metu.",
+      "source": "TPDRIS"
+    },
     {
       "code": "K-VT-73-26-1908",
       "title": "Aušrinės g. 16 – detaliojo plano koregavimas",
