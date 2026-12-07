@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-06 16:45",
-  "total_count": 93,
+  "updated_at": "2026-12-07 07:32",
+  "total_count": 94,
   "projects": [
+    {
+      "code": "S-VT-41-26-1922",
+      "title": "Pikeliškių kaimo plėtros žemėtvarkos projektas",
+      "municipality": "Vilniaus r. sav.",
+      "address": "Pikeliškių k., Riešės sen., Vilniaus r. sav., kadastro Nr. 4170/0200:0155",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas – Vykstantis",
+      "date": "2026-12-07",
+      "summary": "Planuojama įgyvendinti kaimo plėtros žemėtvarkos projektas Pikeliškių kaime, Riešės seniūnijoje, Vilniaus rajone. Projekto tikslas – paskirstyti ir reglamentuoti žemės naudojimą, skatinti gyvenamųjų ir paslaugų objektų statybą bei gerinti infrastruktūrą. Numatomos naujos gyvenamosios teritorijos, kelių ir viešųjų paslaugų tinklai, kas turėtų padidinti vietos gyventojų gyvenimo kokybę ir pritraukti naujus gyventojus. Šiuo metu projektas yra parengiamajame etape, rengiamas teritorijos planas ir renkama visuomenės nuomonė.",
+      "details": "Projektas yra klasifikuojamas kaip specialusis TPD, skirtas kaimo plėtros žemėtvarkai. Jo pagrindinis planavimo pagrindas – sprendimo dėl TPD rengimo pradžios ir planavimo tikslų projektas (REG65448725). Nacionalinė žemės tarnyba prie Aplinkos ministerijos veikia kaip planavimo organizatorius. Planuojama teritorija patenka į Vilniaus apskr. Vilniaus rajono savivaldybę. Šiame etape rengiamas išsamus žemės naudojimo planas, įskaitant gyvenamųjų blokų, komercinių patalpų ir infrastruktūros elementų išdėstymą. Bus numatyti nauji kelių tinklai, vandens ir kanalizacijos sistemos, taip pat viešosios erdvės, tokios kaip parkai ir vaikų žaidimų aikštelės. Projekto įgyvendinimas siekia skatinti vietos ekonomikos augimą ir gerinti gyventojų gyvenimo sąlygas. Po parengiamojo etapo planuojama pereiti prie rengimo ir baigiamojo etapų, kai bus priimti galutiniai sprendimai ir pradėtas statybų darbas.",
+      "source": "TPDRIS"
+    },
     {
       "code": "S-VT-46-26-1921",
       "title": "Rizgonių III smėlio ir žvyro telkinio žemės gelmių naudojimo planas",
