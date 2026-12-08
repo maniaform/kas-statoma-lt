@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-08 07:12",
-  "total_count": 95,
+  "updated_at": "2026-12-08 17:07",
+  "total_count": 96,
   "projects": [
+    {
+      "code": "K-VT-52-26-1938",
+      "title": "Detaliojo plano koregavimas – Gluosnių g. 14",
+      "municipality": "Kauno r. sav.",
+      "address": "Gluosnių g. 14, Neveronių sen., Kauno r. sav., kadastro Nr. 5233/0016:1152",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-12-08",
+      "summary": "Šiame projekte planuojamas detaliojo plano koregavimas 14‑oje Gluosnių gatvėje, Neveronių seniūnijoje, Kauno rajone. Pakeitimai siekia atnaujinti žemės sklypo ribas ir paskirtį, atsižvelgiant į naujausius teritorijų planavimo reikalavimus. Tai gali lemti kai kurių esamų statinių ar infrastruktūros objektų pertvarkymą, galimą naujų statybų leidimą ir geresnį sklypo išnaudojimą. Gyventojams šiuo metu vyksta parengiamasis etapas, kuriame renkama informacija, atliekami matavimai ir rengiamas projekto dokumentas. Baigiamasis etapas bus pradėtas po viešųjų konsultacijų ir patvirtinimo.",
+      "details": "Projektas – detaliojo plano koregavimas – yra sudėtingas planavimo procesas, kurio tikslas – atnaujinti ir tiksliai apibrėžti žemės sklypo ribas bei paskirtį. Šiuo metu vykdomas parengiamasis etapas: atliekami topografiniai matavimai, renkama informacija apie esamą infrastruktūrą ir savininkų nuomones. Parengiamasis etapas apima ir viešąjį informavimą bei galimas konsultacijas su gyventojais, siekiant išgirsti jų pastabas. Gauti duomenys bus įtraukti į naują detalųjį planą, kuris atitiks Lietuvos Respublikos teritorijų planavimo įstatymo 28 straipsnio 9 dalį. Projekto įgyvendinimas gali sukelti kai kurių esamų pastatų pertvarkymą arba naujų statybų leidimą, todėl gyventojai turėtų būti pasiruošę galimiems pakeitimams aplinkoje. Baigiamasis etapas prasidės po to, kai parengiamasis etapas bus patvirtintas Kauno rajono savivaldybės tarybos sprendimu, o galutinis planas bus paskelbtas viešai.",
+      "source": "TPDRIS"
+    },
     {
       "code": "S-VT-41-26-1922",
       "title": "Pikeliškių kaimo plėtros žemėtvarkos projektas",
