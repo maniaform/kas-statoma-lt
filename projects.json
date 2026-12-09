@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-09 07:42",
-  "total_count": 96,
+  "updated_at": "2026-12-09 17:27",
+  "total_count": 97,
   "projects": [
+    {
+      "code": "K-VT-52-26-1944",
+      "title": "Detaliojo plano koregavimas Digrių k., Gandrų g. 38",
+      "municipality": "Kauno r. sav.",
+      "address": "Gandrų g. 38, Digrių k., Alšėnų sen., Kauno r. sav., kadastro Nr. 5247/0018:398",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas – vykstantis",
+      "date": "2026-12-09",
+      "summary": "Kauno rajono savivaldybės administracija rengia detaliojo plano koregavimą žemės sklype, esančiame Digrių kaime, Gandrų gatvės 38. Šio plano koregavimas yra būtinas siekiant atnaujinti žemės naudojimo paskirtį ir įtraukti naujus statybos leidimus. Planuojama išplėsti gyvenamąją zoną, įrengti infrastruktūrą ir sukurti viešąsias erdves, kurios pagerins vietos gyventojų gyvenimo kokybę. Šiuo metu vyksta parengiamasis etapas, kuriame atliekama duomenų analizė, konsultacijos su gyventojais ir techninių sprendimų paruošimas. Projekto įgyvendinimas turės įtakos kaimynystės aplinkai, tačiau numatomi atitinkami aplinkos apsaugos priemonės.",
+      "details": "Detaliojo plano koregavimas yra sudėtingas procesas, kurio metu peržiūrimi esami žemės sklypo duomenys ir patikrinama jų atitiktis naujausiems teisės aktams. Projektas apima teritorijos ribų patikslinimą, naujų statybų leidimų įtraukimą ir esamų infrastruktūros elementų (pvz., vandentiekio, kanalizacijos) atnaujinimą. Konsultacijos su vietos gyventojais vykdomos viešų susirinkimų forma, siekiant išgirsti jų nuomones ir pasiūlymus dėl planuojamų pokyčių. Techniniai sprendimai bus parengti atsižvelgiant į aplinkosaugos reikalavimus ir siekiant sumažinti neigiamą poveikį gamtai. Po parengiamojo etapo bus pateiktas galutinis detalusis planas, kurį patvirtins Kauno rajono savivaldybės taryba. Projekto įgyvendinimas numatomas per kelis metus, o pirmieji statybų darbai gali prasidėti po planų patvirtinimo. Gyventojams bus suteikta galimybė stebėti projekto eigą per oficialią TPDRIS sistemą ir gauti naujausią informaciją apie bet kokius pakeitimus.",
+      "source": "TPDRIS"
+    },
     {
       "code": "K-VT-52-26-1938",
       "title": "Detaliojo plano koregavimas – Gluosnių g. 14",
