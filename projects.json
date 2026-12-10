@@ -1,7 +1,19 @@
 {
-  "updated_at": "2026-12-09 17:27",
-  "total_count": 97,
+  "updated_at": "2026-12-10 07:51",
+  "total_count": 98,
   "projects": [
+    {
+      "code": "K-VT-13-26-1946",
+      "title": "Detalusis planas prie Salininkų gatvės (21,09 ha)",
+      "municipality": "Vilniaus m. sav.",
+      "address": "Salininkų gatvė, Vilnius",
+      "category": "Sklypų planavimas",
+      "stage": "Parengiamasis etapas",
+      "date": "2026-12-10",
+      "summary": "Vilniaus miesto savivaldybės administracija rengia 21,09 ha teritorijos detalųjį planą šalia Salininkų gatvės. Šio plano tikslas – numatyti naują gyvenamąją ir komercinę infrastruktūrą, įskaitant daugiabučius, paslaugų patalpas ir viešąsias erdves. Planuojama sukurti modernų kvartalą, kuris pagerins vietos gyvenimo kokybę, suteiks naujas darbo vietas ir skatins vietos verslumą. Šiuo metu projektas yra parengiamajame etape, atliekamas strateginio poveikio aplinkai vertinimas, o galutiniai sprendimai bus priimti artimiausiu metu. Gyventojai gali tikėtis geresnės infrastruktūros, parkų ir vaikų žaidimų aikščių, tačiau taip pat gali susidurti su laikinomis statybų sukeltomis nepatogumais.",
+      "details": "Projektas apima 21,09 ha teritorijos, kurios ribos apibrėžtos Salininkų gatve, šalia esančiais gyvenamaisiais blokais ir pramonės zonomis. Detalusis planas numato daugiabučių kvartalų statybą, prekybos centrus, mokyklas, sveikatos priežiūros įstaigas ir viešąsias erdves, įskaitant parkus bei vaikų žaidimų aikštes. Planuojama įgyvendinti modernias transporto priemones, gerinti pėsčiųjų takus ir sukurti dviračių takų tinklą. Aplinkos poveikio vertinimas (SPAV) šiuo metu vykdomas, siekiant užtikrinti, kad projektas atitiktų aplinkosaugos reikalavimus. Gyventojų informavimas ir konsultacijos vykdomos per viešas susirinkimus bei internetines platformas. Po parengiamojo etapo planas bus pateiktas patvirtinimui, o vėliau prasidės statybų darbai, kurie truks kelis metus. Projekto įgyvendinimas turėtų prisidėti prie miesto plėtros, padidinti gyvenimo kokybę ir skatinti ekonominį augimą regione.",
+      "source": "TPDRIS"
+    },
     {
       "code": "K-VT-52-26-1944",
       "title": "Detaliojo plano koregavimas Digrių k., Gandrų g. 38",
